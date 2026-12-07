@@ -117,7 +117,7 @@
           ${link ? `<a class="botao" href="${esc(link)}" target="_blank" rel="noopener noreferrer nofollow">Ver vaga e candidatar-se</a>` : ""}
         </div>
       </article>`;
-    }).join("") : `<p class="vazio">Nenhuma vaga com esses filtros.</p>`;
+    }).join("") : `<p class="vazio">${vagas.length ? "Nenhuma vaga com esses filtros." : "Ainda não há vagas publicadas. A próxima busca acontece às 07:00 ou às 18:00."}</p>`;
   }
 
   fetch("vagas.json", { cache: "no-store" })
