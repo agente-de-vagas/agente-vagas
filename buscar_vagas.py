@@ -63,7 +63,12 @@ from pydantic import BaseModel, Field, ValidationError
 # CONFIGURAÇÃO FIXA (o dia a dia se ajusta em filtros.json)
 # =============================================================================
 
-MODELO_GEMINI = "gemini-2.5-flash"
+# Modelos do plano gratuito, em ordem de preferência. Se o Google aposentar um
+# (erro 404), o agente passa sozinho para o próximo. O gemini-2.5-flash não está mais
+# disponível para contas novas desde 2026; fica no fim para contas antigas.
+MODELOS_GEMINI = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
+                              "gemini-3.5-flash-lite", "gemini-3.5-flash",
+                              "gemini-2.5-flash"] if m]
 PAUSA_ENTRE_CHAMADAS_IA = 7  # segundos; o plano gratuito limita pedidos por minuto
 
 PASTA = Path(__file__).resolve().parent
@@ -256,15 +261,20 @@ def chamar_gemini(cliente: genai.Client, conteudo, instrucoes: str, schema: type
     config = types.GenerateContentConfig(system_instruction=instrucoes,
                                          response_mime_type="application/json",
                                          response_schema=schema, temperature=0.2)
-    for tentativa in range(1, 4):
+    for tentativa in range(1, 4 + len(MODELOS_GEMINI)):
         try:
-            resp = cliente.models.generate_content(model=MODELO_GEMINI, contents=conteudo,
+            resp = cliente.models.generate_content(model=MODELOS_GEMINI[0], contents=conteudo,
                                                    config=config)
             if isinstance(resp.parsed, schema):
                 return resp.parsed
             return schema.model_validate_json(resp.text or "")
         except genai_errors.APIError as e:
             codigo = getattr(e, "code", None) or 0
+            if codigo == 404 and len(MODELOS_GEMINI) > 1:
+                log(f"    Modelo {MODELOS_GEMINI[0]} indisponível; trocando para "
+                    f"{MODELOS_GEMINI[1]}.")
+                MODELOS_GEMINI.pop(0)
+                continue
             if codigo == 429 or codigo >= 500:
                 espera = 30 * tentativa
                 log(f"    Gemini ocupado/limite (HTTP {codigo}); nova tentativa em {espera}s…")
