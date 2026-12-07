@@ -643,7 +643,11 @@ def atualizar_pagina_publica(aprovadas: list[AnaliseVaga]) -> None:
             pass
 
     agora = datetime.now(FUSO_BRASILIA)
+    ja_na_pagina = {(normalizar(h.get("cargo", "")), normalizar(h.get("empresa", "")))
+                    for h in historico}
     for v in aprovadas:
+        if (normalizar(v.cargo), normalizar(v.empresa)) in ja_na_pagina:
+            continue
         historico.append({
             "data": agora.isoformat(timespec="minutes"), "cargo": v.cargo, "empresa": v.empresa,
             "local_modelo": v.local_modelo, "modelo": v.modelo_trabalho.value,
@@ -669,8 +673,10 @@ def main() -> int:
     dry_run = os.environ.get("DRY_RUN", "").strip().lower() in ("1", "true", "sim")
     serpapi_key = ler_env("SERPAPI_KEY")
     gemini_key = ler_env("GEMINI_API_KEY")
-    gmail_user = ler_env("GMAIL_USER", obrigatorio=not dry_run)
-    gmail_senha = ler_env("GMAIL_APP_PASSWORD", obrigatorio=not dry_run)
+    # E-mail é opcional: sem GMAIL_USER/GMAIL_APP_PASSWORD as vagas vão só para a página.
+    gmail_user = ler_env("GMAIL_USER", obrigatorio=False)
+    gmail_senha = ler_env("GMAIL_APP_PASSWORD", obrigatorio=False)
+    email_ligado = bool(gmail_user and gmail_senha)
     email_destino = ler_env("EMAIL_DESTINO", obrigatorio=False) or gmail_user
 
     filtros = carregar_filtros()
@@ -763,6 +769,11 @@ def main() -> int:
         log(f"Nenhuma vaga nova aprovada (nota >= {filtros['nota_minima']}). Sem e-mail.")
     elif dry_run:
         log("DRY_RUN: e-mail NÃO enviado. Conteúdo:\n" + montar_texto(lista))
+    elif not email_ligado:
+        log(f"{len(lista)} vaga(s) aprovada(s). E-mail não configurado "
+            "(faltam GMAIL_USER/GMAIL_APP_PASSWORD): publicando só na página.")
+        for _, vaga in aprovadas:
+            marcar_vista(vistas, vaga)
     else:
         try:
             enviar_email(lista, avaliacao, filtros["nota_minima"], gmail_user, gmail_senha,
