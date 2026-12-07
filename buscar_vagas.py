@@ -686,7 +686,13 @@ def main() -> int:
         log("Modo discreto: detalhes do seu perfil não aparecem neste log público.")
 
     # 1) Avaliação do currículo
-    avaliacao = avaliar_curriculo(cliente, perfil)
+    try:
+        avaliacao = avaliar_curriculo(cliente, perfil)
+    except genai_errors.ClientError as e:
+        if getattr(e, "code", 0) in (400, 401, 403):
+            raise SystemExit("ERRO: o Google recusou a GEMINI_API_KEY (chave inválida). Gere uma "
+                             "nova em https://aistudio.google.com/apikey e atualize o Secret.")
+        raise
     aceitos = niveis_aceitos(filtros, avaliacao)
     log_privado(f"Nível avaliado: {NOMES_NIVEIS[avaliacao.nivel.value]} — "
                 f"{avaliacao.justificativa_nivel}")
