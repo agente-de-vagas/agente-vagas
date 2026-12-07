@@ -287,14 +287,13 @@ class CotaGeminiEsgotada(Exception):
 # =============================================================================
 
 def carregar_perfil() -> str:
-    """Ordem: Secret PERFIL > perfil_pessoal.txt (local) > perfil.txt (modelo)."""
+    """Ordem: Secret PERFIL > perfil_pessoal.txt (local). O perfil.txt do repositório é
+    só um modelo em branco e nunca é usado (atrapalharia a IA com [colchetes])."""
     if os.environ.get("PERFIL", "").strip():
         return os.environ["PERFIL"]
-    for arquivo in (ARQUIVO_PERFIL_PESSOAL, ARQUIVO_PERFIL_MODELO):
-        if arquivo.exists() and arquivo.read_text(encoding="utf-8").strip():
-            if arquivo is ARQUIVO_PERFIL_MODELO:
-                log("AVISO: usando o perfil.txt de MODELO. Cadastre o Secret PERFIL.")
-            return arquivo.read_text(encoding="utf-8")
+    if ARQUIVO_PERFIL_PESSOAL.exists() and ARQUIVO_PERFIL_PESSOAL.read_text(encoding="utf-8").strip():
+        return ARQUIVO_PERFIL_PESSOAL.read_text(encoding="utf-8")
+    log("Sem Secret PERFIL: a avaliação usa só o currículo em PDF.")
     return ""
 
 
