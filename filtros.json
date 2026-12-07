@@ -1,0 +1,18 @@
+{
+  "_ajuda": "Edite os valores abaixo. A explicação de cada campo está no README.md.",
+
+  "termos_busca": [],
+  "localizacoes": ["São Paulo SP", "remoto"],
+
+  "nota_minima": 75,
+  "niveis_aceitos": "auto",
+  "modelos_trabalho_aceitos": ["remoto", "hibrido", "presencial"],
+  "max_dias_publicacao": 7,
+
+  "palavras_excluidas_no_titulo": ["vendedor", "telemarketing", "operador de caixa"],
+  "empresas_excluidas": [],
+
+  "limite_buscas_por_execucao": 4,
+  "paginas_por_busca": 1,
+  "max_vagas_analisadas": 25
+}

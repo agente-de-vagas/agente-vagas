@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# ===== Dados pessoais: NUNCA vão para o GitHub =====
+curriculo.pdf
+*.pdf
+!curriculo.pdf.enc
+perfil_pessoal.txt
+avaliacao_curriculo.json

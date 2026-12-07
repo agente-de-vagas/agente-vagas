@@ -1,0 +1,61 @@
+============================================================
+PERFIL PROFISSIONAL – usado pela IA para dar nota às vagas
+============================================================
+Dicas:
+- Substitua tudo que está entre [colchetes] pelos seus dados.
+- Escreva com sinceridade: a IA compara cada vaga com este texto.
+- Quanto mais específico (tecnologias, nível, cidade, salário
+  desejado), melhor fica a nota.
+- Pode apagar estas dicas depois.
+
+------------------------------------------------------------
+1. RESUMO PROFISSIONAL
+------------------------------------------------------------
+[Ex.: Profissional de [área] com [X] anos de experiência em
+[principais atividades]. Busco vagas de [cargo desejado], nível
+[júnior/pleno/sênior].]
+
+------------------------------------------------------------
+2. PREFERÊNCIAS DE VAGA
+------------------------------------------------------------
+Cargos de interesse: [Ex.: Analista de Dados, Desenvolvedor Python]
+Nível: [Júnior / Pleno / Sênior]
+Cidade/Estado: [Ex.: São Paulo - SP]
+Modelo de trabalho aceito: [Remoto / Híbrido / Presencial]
+Pretensão salarial: [Ex.: a partir de R$ 5.000]
+Tipo de contrato: [CLT / PJ / Estágio / Indiferente]
+Não tenho interesse em: [Ex.: vagas de vendas, call center, viagens]
+
+------------------------------------------------------------
+3. EXPERIÊNCIAS
+------------------------------------------------------------
+[Empresa] – [Cargo] ([mês/ano] a [mês/ano ou atual])
+- [Principal atividade / resultado]
+- [Ferramentas usadas]
+
+[Empresa] – [Cargo] ([mês/ano] a [mês/ano])
+- [Principal atividade / resultado]
+- [Ferramentas usadas]
+
+------------------------------------------------------------
+4. FORMAÇÃO
+------------------------------------------------------------
+[Curso] – [Instituição] ([ano de conclusão ou "em andamento"])
+[Certificações relevantes]
+Idiomas: [Ex.: Inglês intermediário]
+
+------------------------------------------------------------
+5. HABILIDADES TÉCNICAS
+------------------------------------------------------------
+Domino bem: [Ex.: Excel avançado, SQL, Power BI]
+Conhecimento intermediário: [Ex.: Python, Git]
+Conhecimento básico: [Ex.: Docker, AWS]
+
+------------------------------------------------------------
+6. O QUE ESTOU ESTUDANDO ATUALMENTE
+------------------------------------------------------------
+(A IA considera isto como ponto positivo: vagas que pedem o que
+você está aprendendo também ganham nota.)
+- [Ex.: Curso de Python para Dados – Alura (60% concluído)]
+- [Ex.: Estudando para certificação AWS Cloud Practitioner]
+- [Ex.: Projetos pessoais no GitHub com pandas e APIs]

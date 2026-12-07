@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vagas encontradas pelo Agente de Vagas</title>
+<meta name="description" content="Vagas de emprego encontradas automaticamente, atualizadas duas vezes por dia.">
+<style>
+  :root {
+    --fundo: #f6f7f9; --cartao: #ffffff; --texto: #1d2127; --suave: #5b6470;
+    --borda: #e2e5ea; --destaque: #1f5fd6; --destaque-texto: #ffffff; --etiqueta: #eef2f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #0f1216; --cartao: #171b21; --texto: #e6e9ee; --suave: #9aa3af;
+      --borda: #262c35; --destaque: #4c8dff; --destaque-texto: #0b1020; --etiqueta: #1f2630;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .topo { max-width: 920px; margin: 0 auto; padding: 32px 20px 8px; }
+  h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--suave); margin: 0 0 20px; }
+  .barra { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+  .barra input, .barra select {
+    font: inherit; color: var(--texto); background: var(--cartao);
+    border: 1px solid var(--borda); border-radius: 8px; padding: 9px 12px; }
+  .barra input { flex: 1 1 260px; }
+  .contagem { color: var(--suave); font-size: 13px; margin: 6px 0 0; }
+  main { max-width: 920px; margin: 0 auto; padding: 12px 20px 40px; display: grid; gap: 14px; }
+  .vaga { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 18px 20px; }
+  .vaga h2 { font-size: 17px; margin: 0; }
+  .empresa { color: var(--suave); margin: 2px 0 10px; }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .etiquetas span { background: var(--etiqueta); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+  .vaga p { margin: 6px 0; }
+  .rotulo { font-weight: 600; }
+  .rodape-vaga { display: flex; justify-content: space-between; align-items: center;
+                 gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  .data { color: var(--suave); font-size: 13px; }
+  a.botao { background: var(--destaque); color: var(--destaque-texto); text-decoration: none;
+            padding: 9px 16px; border-radius: 8px; font-weight: 600; }
+  a.botao:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+  .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
+  .convite { max-width: 920px; margin: 0 auto 40px; padding: 0 20px; color: var(--suave); font-size: 14px; }
+  .convite a { color: var(--destaque); }
+</style>
+</head>
+<body>
+<header class="topo">
+  <h1>Vagas encontradas</h1>
+  <p class="sub" id="atualizado">Carregando…</p>
+  <div class="barra" role="search">
+    <input id="busca" type="search" placeholder="Buscar por cargo, empresa, cidade, tecnologia…" aria-label="Buscar vagas">
+    <select id="modelo" aria-label="Modelo de trabalho">
+      <option value="">Todos os modelos</option>
+      <option value="remoto">Remoto</option>
+      <option value="hibrido">Híbrido</option>
+      <option value="presencial">Presencial</option>
+    </select>
+    <select id="nivel" aria-label="Nível">
+      <option value="">Todos os níveis</option>
+    </select>
+  </div>
+  <p class="contagem" id="contagem" aria-live="polite"></p>
+</header>
+
+<main id="lista"></main>
+
+<p class="convite">
+  Quer receber vagas como estas para o <strong>seu</strong> currículo, de graça, no seu e-mail?
+  <a id="link-modelo" href="#">Crie o seu Agente de Vagas</a>.
+</p>
+
+<script>
+  const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const linkSeguro = (u) => /^https?:\/\//i.test(u || "") ? u : "";
+  const normal = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+  // Link do repositório-modelo, deduzido do endereço do GitHub Pages
+  const [dono] = location.hostname.split(".");
+  const repo = location.pathname.split("/").filter(Boolean)[0];
+  if (location.hostname.endsWith("github.io") && repo) {
+    document.getElementById("link-modelo").href = `https://github.com/${dono}/${repo}`;
+  }
+
+  let vagas = [];
+
+  function desenhar() {
+    const termo = normal(document.getElementById("busca").value);
+    const modelo = document.getElementById("modelo").value;
+    const nivel = document.getElementById("nivel").value;
+    const filtradas = vagas.filter((v) =>
+      (!modelo || v.modelo === modelo) &&
+      (!nivel || v.nivel === nivel) &&
+      (!termo || normal([v.cargo, v.empresa, v.local_modelo, v.resumo].join(" ")).includes(termo)));
+
+    document.getElementById("contagem").textContent =
+      `${filtradas.length} de ${vagas.length} vaga(s)`;
+
+    document.getElementById("lista").innerHTML = filtradas.length ? filtradas.map((v) => {
+      const link = linkSeguro(v.link);
+      const data = v.data ? new Date(v.data).toLocaleDateString("pt-BR") : "";
+      return `<article class="vaga">
+        <h2>${esc(v.cargo)}</h2>
+        <div class="empresa">${esc(v.empresa)}</div>
+        <div class="etiquetas">
+          <span>${esc(v.local_modelo)}</span><span>Nível: ${esc(v.nivel)}</span>
+        </div>
+        <p><span class="rotulo">Salário:</span> ${esc(v.salario)}</p>
+        <p><span class="rotulo">Benefícios:</span> ${esc((v.beneficios || []).join(", "))}</p>
+        <p>${esc(v.resumo)}</p>
+        <div class="rodape-vaga">
+          <span class="data">Encontrada em ${esc(data)}</span>
+          ${link ? `<a class="botao" href="${esc(link)}" target="_blank" rel="noopener noreferrer nofollow">Ver vaga e candidatar-se</a>` : ""}
+        </div>
+      </article>`;
+    }).join("") : `<p class="vazio">Nenhuma vaga com esses filtros.</p>`;
+  }
+
+  fetch("vagas.json", { cache: "no-store" })
+    .then((r) => r.json())
+    .then((dados) => {
+      vagas = (dados.vagas || []).slice().reverse();  // mais novas primeiro
+      const quando = dados.atualizado_em ? new Date(dados.atualizado_em).toLocaleString("pt-BR") : "—";
+      document.getElementById("atualizado").textContent =
+        `Atualizado automaticamente duas vezes por dia · última atualização: ${quando}`;
+      const niveis = [...new Set(vagas.map((v) => v.nivel).filter(Boolean))].sort();
+      document.getElementById("nivel").insertAdjacentHTML("beforeend",
+        niveis.map((n) => `<option>${esc(n)}</option>`).join(""));
+      desenhar();
+    })
+    .catch(() => {
+      document.getElementById("atualizado").textContent = "Ainda não há vagas publicadas.";
+      desenhar();
+    });
+
+  ["busca", "modelo", "nivel"].forEach((id) =>
+    document.getElementById(id).addEventListener("input", desenhar));
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+name: Agente de Vagas
+
+on:
+  schedule:
+    # O GitHub usa UTC. Brasília = UTC-3.
+    - cron: "0 10 * * *"   # 07:00 em Brasília
+    - cron: "0 21 * * *"   # 18:00 em Brasília
+  workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write           # commitar vagas_vistas.json e docs/vagas.json
+  pages: write              # atualizar a página pública
+
+concurrency:
+  group: agente-vagas       # nunca roda duas execuções ao mesmo tempo
+  cancel-in-progress: false
+
+jobs:
+  buscar-vagas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Conferir se as chaves foram cadastradas
+        id: chaves
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$SERPAPI_KEY" ] || [ -z "$GEMINI_API_KEY" ]; then
+            echo "::notice::Cadastre os Secrets (veja o README) para o agente começar a rodar."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Baixar o repositório
+        if: steps.chaves.outputs.ok == 'true'
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        if: steps.chaves.outputs.ok == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        if: steps.chaves.outputs.ok == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Buscar, avaliar e enviar vagas
+        if: steps.chaves.outputs.ok == 'true'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
+          PERFIL: ${{ secrets.PERFIL }}
+          CURRICULO_SENHA: ${{ secrets.CURRICULO_SENHA }}
+        run: python buscar_vagas.py
+
+      - name: Salvar memória e página (commit automático)
+        if: always() && steps.chaves.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in vagas_vistas.json docs/vagas.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nada novo para salvar."
+          else
+            git commit -m "chore: atualiza vagas [skip ci]"
+            git pull --rebase
+            git push
+            # Garante que a página pública seja republicada (ignora se Pages estiver desligado)
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
+          fi
