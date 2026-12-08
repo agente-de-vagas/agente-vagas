@@ -468,16 +468,25 @@
     if (extrator) return extrator;
     const { pipeline, env } = await import(TRANSFORMERS);
     env.allowLocalModels = false;
+    // Já está guardada neste navegador? Então só carrega da memória, sem baixar nada.
+    let guardada = false;
+    try {
+      const cache = await caches.open("transformers-cache");
+      guardada = (await cache.keys()).some((r) => /model_quantized\.onnx/.test(r.url));
+    } catch (e) { /* navegador sem Cache Storage */ }
+    // Pede ao navegador para não apagar a IA guardada quando faltar espaço
+    try { navigator.storage?.persist?.(); } catch (e) { /* opcional */ }
+    if (guardada) status("Carregando a IA que já está no seu navegador…");
     const arquivos = new Map();
     extrator = await pipeline("feature-extraction", MODELO_IA, {
       dtype: "q8",
       progress_callback: (ev) => {
-        if (ev.status !== "progress" || !ev.total) return;
+        if (guardada || ev.status !== "progress" || !ev.total) return;
         arquivos.set(ev.file, [ev.loaded, ev.total]);
         let feito = 0, total = 0;
         for (const [l, t] of arquivos.values()) { feito += l; total += t; }
         progresso(100 * feito / total);
-        status(`Baixando a IA (só na primeira vez)… ${(feito / 1e6).toFixed(0)} de ${(total / 1e6).toFixed(0)} MB`);
+        status(`Baixando a IA (só desta primeira vez)… ${(feito / 1e6).toFixed(0)} de ${(total / 1e6).toFixed(0)} MB`);
       },
     });
     return extrator;
