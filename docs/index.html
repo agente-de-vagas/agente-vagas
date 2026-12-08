@@ -81,13 +81,14 @@
                       padding: 10px 16px; cursor: pointer; font-weight: 600; }
   button.secundario:hover { border-color: var(--destaque); }
   button:disabled { opacity: .6; cursor: wait; }
-  details { margin: 14px 0 0; }
-  summary { cursor: pointer; font-weight: 600; color: var(--destaque); }
-  .chave { display: grid; gap: 8px; margin-top: 10px; }
   .campo { background: var(--fundo); border: 1px solid var(--borda); border-radius: 10px; padding: 10px 12px; width: 100%; }
   .pequeno { font-size: 13px; color: var(--suave); }
   .status { margin-top: 12px; font-size: 14px; }
   .status.erro { color: #cf222e; }
+  .aviso-ia { margin: 10px 2px 0; font-size: 13px; color: var(--suave); }
+  .progresso { height: 8px; border-radius: 999px; background: var(--etiqueta); overflow: hidden; margin-top: 10px; }
+  .progresso > div { height: 100%; width: 0%; border-radius: 999px; transition: width .2s;
+                     background: linear-gradient(90deg, var(--destaque), var(--destaque-2)); }
   .perfil { display: none; margin-top: 16px; padding: 16px 18px; border-radius: 12px; background: var(--etiqueta); }
   .perfil h3 { margin: 0 0 8px; font-size: 15px; }
   .perfil dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
@@ -195,22 +196,13 @@
 
     <div class="soltar" id="soltar">
       <input id="arquivo-cv" type="file" accept="application/pdf,.pdf" aria-label="Seu currículo em PDF">
-      <button class="principal" id="analisar" type="button">Analisar currículo</button>
+      <button class="principal" id="analisar-ia" type="button">✨ Analisar com IA</button>
+      <button class="secundario" id="analisar" type="button">Leitura rápida</button>
       <button class="secundario" id="limpar" type="button" hidden>Limpar</button>
     </div>
-
-    <details id="opcao-ia">
-      <summary>✨ Análise mais precisa com IA (opcional e gratuita)</summary>
-      <div class="chave">
-        <span class="pequeno">Use a <strong>sua</strong> chave grátis do Gemini
-          (<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">pegue aqui em 1 minuto</a>).
-          A IA do Google lê o currículo e explica a nota de cada vaga. O currículo e a chave vão
-          <strong>só para o Google</strong>, nunca para este site.</span>
-        <input class="campo" id="chave-gemini" type="password" autocomplete="off" spellcheck="false"
-               placeholder="Cole sua chave do Gemini (opcional)" aria-label="Sua chave do Gemini">
-        <label class="pequeno"><input type="checkbox" id="lembrar-chave"> Lembrar a chave neste navegador</label>
-      </div>
-    </details>
+    <p class="aviso-ia">✨ A IA roda <strong>no seu navegador</strong>, sem cadastro e sem custo. Na primeira vez ela baixa
+       cerca de <strong>118 MB</strong> (depois fica guardada). No celular ou com internet fraca, prefira a <strong>Leitura rápida</strong>.</p>
+    <div class="progresso" id="progresso" hidden><div id="progresso-barra"></div></div>
 
     <div class="status" id="status" role="status" aria-live="polite"></div>
 
@@ -281,9 +273,6 @@
   const normal = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
   const PDFJS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/";
-  const MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"];
-  const MAX_VAGAS_IA = 60;
-  const CHAVE_LOCAL = "agente-vagas:chave-gemini";
 
   // Link do repositório-modelo, deduzido do endereço do GitHub Pages
   const [dono] = location.hostname.split(".");
@@ -294,7 +283,6 @@
 
   let vagas = [];          // vagas publicadas
   let compat = null;       // Map índice -> {score, motivo} depois de analisar o currículo
-  let modoIA = false;      // true = notas da IA; false = estimativa por palavras-chave
 
   // ---------------------------------------------------------------------------
   // Lista de vagas
@@ -347,7 +335,7 @@
       const data = v.data ? new Date(v.data).toLocaleDateString("pt-BR") : "";
       const selo = ehNova(v) ? `<span class="nova">Nova</span>` : "";
       const c = compat?.get(v.i);
-      const nota = c ? `<span class="nota ${classeNota(c.score)}" title="${modoIA ? "Nota da IA" : "Estimativa por palavras em comum"}">${c.score}% ${modoIA ? "compatível" : "estimado"}</span>` : "";
+      const nota = c ? `<span class="nota ${classeNota(c.score)}" title="Estimativa pelas palavras em comum entre o seu currículo e a vaga">${c.score}% compatível</span>` : "";
       const motivo = c?.motivo ? `<p class="motivo"><span class="rotulo">Para você:</span> ${esc(c.motivo)}</p>` : "";
       if (/^(confidential|confidencial|n[aã]o informad[oa]|)$/i.test(String(v.empresa || "").trim())) {
         v = { ...v, empresa: "Empresa confidencial" };
@@ -464,68 +452,6 @@
   }
 
   // ---------------------------------------------------------------------------
-  // Análise com IA (chave do próprio visitante, chamada direto ao Google)
-  // ---------------------------------------------------------------------------
-  const SCHEMA = {
-    type: "OBJECT",
-    properties: {
-      nivel: { type: "STRING", description: "Estágio, Júnior, Pleno, Sênior, Especialista ou Gestão" },
-      anos_experiencia: { type: "INTEGER" },
-      area: { type: "STRING" },
-      experiencias: { type: "ARRAY", items: { type: "STRING" }, description: "Até 4 experiências principais, curtas" },
-      o_que_procura: { type: "STRING", description: "O que a pessoa procura (objetivo), em 1-2 frases" },
-      vagas: { type: "ARRAY", items: { type: "OBJECT", properties: {
-        indice: { type: "INTEGER" }, score: { type: "INTEGER" }, motivo: { type: "STRING" } },
-        required: ["indice", "score", "motivo"] } },
-    },
-    required: ["nivel", "anos_experiencia", "area", "experiencias", "o_que_procura", "vagas"],
-  };
-
-  function paraBase64(buffer) {
-    let binario = "";
-    const bytes = new Uint8Array(buffer);
-    for (let i = 0; i < bytes.length; i += 0x8000) binario += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-    return btoa(binario);
-  }
-
-  async function analisarComIA(arquivo, chave) {
-    const lista = vagas.slice(0, MAX_VAGAS_IA).map((v, i) =>
-      `[${i}] ${v.cargo} | ${v.empresa} | ${v.local_modelo} | nível ${v.nivel} | ${v.resumo}`).join("\n");
-    const instrucoes = `Você é um recrutador brasileiro. Leia o currículo em PDF e:
-1) identifique nível, anos de experiência, área, principais experiências e o que a pessoa procura;
-2) dê a cada vaga da lista abaixo uma nota de compatibilidade de 0 a 100 (cargo, nível, habilidades,
-local) e um motivo curto em português, falando diretamente com a pessoa ("você...").
-Responda para TODAS as vagas, usando o número entre colchetes como "indice".
-
-VAGAS:
-${lista}`;
-    const corpo = {
-      contents: [{ parts: [
-        { inlineData: { mimeType: "application/pdf", data: paraBase64(await arquivo.arrayBuffer()) } },
-        { text: instrucoes } ] }],
-      generationConfig: { responseMimeType: "application/json", responseSchema: SCHEMA, temperature: 0.2 },
-    };
-    let ultimoErro = "";
-    for (const modelo of MODELOS_GEMINI) {
-      const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
-        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
-        body: JSON.stringify(corpo),
-      });
-      const dados = await resp.json().catch(() => ({}));
-      if (resp.status === 404) { ultimoErro = dados.error?.message || "modelo indisponível"; continue; }
-      if (!resp.ok) {
-        const msg = dados.error?.message || `erro ${resp.status}`;
-        if (resp.status === 400 && /api key/i.test(msg)) throw new Error("A chave do Gemini não é válida. Confira e cole de novo.");
-        if (resp.status === 429) throw new Error("Limite gratuito do Gemini atingido. Tente de novo em alguns minutos.");
-        throw new Error(msg);
-      }
-      const texto = dados.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
-      return JSON.parse(texto);
-    }
-    throw new Error(ultimoErro || "Nenhum modelo do Gemini disponível.");
-  }
-
-  // ---------------------------------------------------------------------------
   // Fluxo da análise
   // ---------------------------------------------------------------------------
   function mostrarPerfil(itens) {
@@ -534,49 +460,118 @@ ${lista}`;
     $("perfil").style.display = "block";
   }
 
+  // ---------------------------------------------------------------------------
+  // IA no navegador (sem chave): modelo multilíngue que entende o significado
+  // ---------------------------------------------------------------------------
+  const TRANSFORMERS = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
+  const MODELO_IA = "Xenova/multilingual-e5-small";
+  let extrator = null;
+
+  function progresso(pct) {
+    $("progresso").hidden = pct === null;
+    if (pct !== null) $("progresso-barra").style.width = `${Math.max(2, Math.min(100, pct))}%`;
+  }
+
+  async function carregarIA() {
+    if (extrator) return extrator;
+    const { pipeline, env } = await import(TRANSFORMERS);
+    env.allowLocalModels = false;
+    const arquivos = new Map();
+    extrator = await pipeline("feature-extraction", MODELO_IA, {
+      dtype: "q8",
+      progress_callback: (ev) => {
+        if (ev.status !== "progress" || !ev.total) return;
+        arquivos.set(ev.file, [ev.loaded, ev.total]);
+        let feito = 0, total = 0;
+        for (const [l, t] of arquivos.values()) { feito += l; total += t; }
+        progresso(100 * feito / total);
+        status(`Baixando a IA (só na primeira vez)… ${(feito / 1e6).toFixed(0)} de ${(total / 1e6).toFixed(0)} MB`);
+      },
+    });
+    return extrator;
+  }
+
+  // Divide o currículo em trechos curtos (o modelo lê até ~512 tokens por vez)
+  function trechosDoCurriculo(texto) {
+    // tira contatos (e-mail, telefone, links, CPF) para não aparecerem no motivo
+    const semContato = (l) => l
+      .replace(/\S+@\S+/g, " ")
+      .replace(/(https?:\/\/|www\.)\S+/gi, " ")
+      .replace(/(\+?55\s*)?\(?\d{2}\)?[\s.-]*9?\d{4}[\s.-]?\d{4}/g, " ")
+      .replace(/\d{3}\.?\d{3}\.?\d{3}-?\d{2}/g, " ")
+      .replace(/\b(telefone|celular|whatsapp|e-?mail|linkedin|cpf)\s*:?/gi, " ");
+    const linhas = texto.split(/\n+/).map((l) => semContato(l).replace(/\s+/g, " ").trim()).filter((l) => l.length > 2);
+    const trechos = [];
+    let atual = "";
+    for (const l of linhas) {
+      if ((atual + " " + l).length > 450 && atual) { trechos.push(atual); atual = l; }
+      else atual = atual ? `${atual} ${l}` : l;
+    }
+    if (atual) trechos.push(atual);
+    return trechos.slice(0, 24);
+  }
+
+  const produto = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
+
+  async function compararComIA(texto, perfil) {
+    const ia = await carregarIA();
+    const trechos = trechosDoCurriculo(texto);
+    status("A IA está lendo o seu currículo…");
+    progresso(0);
+    const vetCv = (await ia(trechos.map((t) => `query: ${t}`), { pooling: "mean", normalize: true })).tolist();
+    const geral = (await ia([`query: ${trechos.join(" ").slice(0, 1500)}`], { pooling: "mean", normalize: true })).tolist()[0];
+
+    const porPalavras = compararLocal(perfil);
+    const mapa = new Map();
+    const LOTE = 16;
+    for (let ini = 0; ini < vagas.length; ini += LOTE) {
+      const lote = vagas.slice(ini, ini + LOTE);
+      const vetVagas = (await ia(lote.map((v) => `passage: ${v.cargo}. ${v.nivel}. ${v.resumo}`),
+        { pooling: "mean", normalize: true })).tolist();
+      vetVagas.forEach((vv, k) => {
+        const i = ini + k;
+        let melhor = -1, qual = 0;
+        vetCv.forEach((vc, j) => { const s = produto(vc, vv); if (s > melhor) { melhor = s; qual = j; } });
+        const semelhanca = 0.6 * melhor + 0.4 * produto(geral, vv);
+        // e5 costuma dar 0,75 (nada a ver) a 0,90 (muito parecido): espalha em 0–100
+        const semantica = Math.max(0, Math.min(100, (semelhanca - 0.76) / 0.12 * 100));
+        const palavras = porPalavras.get(i)?.score ?? 0;
+        const score = Math.round(0.8 * semantica + 0.2 * Math.min(100, palavras * 2));
+        const trecho = trechos[qual].length > 140 ? trechos[qual].slice(0, 140).trim() + "…" : trechos[qual];
+        mapa.set(i, { score, motivo: `Combina com esta parte do seu currículo: “${trecho}”` });
+      });
+      progresso(100 * Math.min(vagas.length, ini + LOTE) / vagas.length);
+      status(`A IA está comparando com as vagas… ${Math.min(vagas.length, ini + LOTE)} de ${vagas.length}`);
+    }
+    return mapa;
+  }
+
   function status(texto, erro = false) {
     $("status").textContent = texto;
     $("status").className = "status" + (erro ? " erro" : "");
   }
 
-  async function analisar() {
+  async function analisar(comIA = false) {
     const arquivo = $("arquivo-cv").files[0];
     if (!arquivo) return status("Escolha o seu currículo em PDF primeiro.", true);
     if (arquivo.size > 15 * 1024 * 1024) return status("Arquivo muito grande (máximo 15 MB).", true);
     if (!vagas.length) return status("Ainda não há vagas publicadas para comparar.", true);
 
-    const chave = $("chave-gemini").value.trim();
-    if ($("lembrar-chave").checked && chave) localStorage.setItem(CHAVE_LOCAL, chave);
-    else localStorage.removeItem(CHAVE_LOCAL);
-
-    $("analisar").disabled = true;
+    $("analisar").disabled = $("analisar-ia").disabled = true;
     try {
-      if (chave) {
-        status("A IA está lendo o seu currículo e comparando com as vagas… (até 1 minuto)");
-        const r = await analisarComIA(arquivo, chave);
-        compat = new Map();
-        modoIA = true;
-        for (const v of r.vagas || []) {
-          if (Number.isInteger(v.indice) && v.indice >= 0 && v.indice < vagas.length) {
-            compat.set(v.indice, { score: Math.max(0, Math.min(100, Math.round(v.score))), motivo: v.motivo });
-          }
-        }
-        mostrarPerfil([["Nível", r.nivel], ["Experiência", `${r.anos_experiencia} ano(s)`], ["Área", r.area],
-          ["Principais experiências", (r.experiencias || []).join(" · ")], ["O que você procura", r.o_que_procura]]);
-        status("Pronto! Análise feita pela IA. As vagas mais compatíveis estão no topo.");
-      } else {
-        status("Lendo o seu currículo no seu navegador…");
-        const perfil = lerCurriculoLocal(await extrairTextoPdf(arquivo));
-        if (perfil.palavras.size < 20) {
-          throw new Error("Não conseguimos ler o texto deste PDF (pode ser uma imagem escaneada). Tente a análise com IA.");
-        }
-        compat = compararLocal(perfil);
-        modoIA = false;
-        mostrarPerfil([["Nível estimado", perfil.nivel],
-          ["Experiência", perfil.anos !== null ? `cerca de ${perfil.anos} ano(s)` : "não identificada"],
-          ["O que você procura", perfil.procura]]);
-        status("Pronto! Leitura rápida feita no seu navegador. Para notas mais precisas e o motivo de cada vaga, use a análise com IA.");
+      status("Lendo o seu currículo no seu navegador…");
+      const texto = await extrairTextoPdf(arquivo);
+      const perfil = lerCurriculoLocal(texto);
+      if (perfil.palavras.size < 20) {
+        throw new Error("Não conseguimos ler o texto deste PDF (pode ser uma imagem escaneada). Tente outro arquivo PDF.");
       }
+      compat = comIA ? await compararComIA(texto, perfil) : compararLocal(perfil);
+      progresso(null);
+      mostrarPerfil([["Nível estimado", perfil.nivel],
+        ["Experiência", perfil.anos !== null ? `cerca de ${perfil.anos} ano(s)` : "não identificada"],
+        ["O que você procura", perfil.procura]]);
+      status(comIA ? "Pronto! A IA comparou o seu currículo com cada vaga. As que mais combinam estão no topo."
+                   : "Pronto! Leitura rápida feita. Para uma comparação mais inteligente, use “Analisar com IA”.");
       $("limpar").hidden = false;
       $("ordem").querySelector('[value="compat"]').disabled = false;
       $("ordem").value = "compat";
@@ -584,9 +579,13 @@ ${lista}`;
       desenhar();
       $("lista").scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (e) {
-      status(e.message || "Não foi possível analisar o currículo.", true);
+      progresso(null);
+      const msg = String(e?.message || e || "");
+      status(comIA && !/PDF/.test(msg)
+        ? "Não foi possível usar a IA neste navegador (pode ser memória ou internet). Tente a Leitura rápida."
+        : (msg || "Não foi possível analisar o currículo."), true);
     } finally {
-      $("analisar").disabled = false;
+      $("analisar").disabled = $("analisar-ia").disabled = false;
     }
   }
 
@@ -604,10 +603,10 @@ ${lista}`;
   // ---------------------------------------------------------------------------
   // Início
   // ---------------------------------------------------------------------------
-  const chaveSalva = localStorage.getItem(CHAVE_LOCAL);
-  if (chaveSalva) { $("chave-gemini").value = chaveSalva; $("lembrar-chave").checked = true; $("opcao-ia").open = true; }
+  try { localStorage.removeItem("agente-vagas:chave-gemini"); } catch (e) { /* sem acesso ao armazenamento */ }
 
-  $("analisar").addEventListener("click", analisar);
+  $("analisar").addEventListener("click", () => analisar(false));
+  $("analisar-ia").addEventListener("click", () => analisar(true));
   const zona = $("soltar");
   ["dragenter", "dragover"].forEach((ev) => zona.addEventListener(ev, (e) => { e.preventDefault(); zona.classList.add("ativo"); }));
   ["dragleave", "drop"].forEach((ev) => zona.addEventListener(ev, () => zona.classList.remove("ativo")));
