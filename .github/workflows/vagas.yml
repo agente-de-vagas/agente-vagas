@@ -3,8 +3,9 @@ name: Agente de Vagas
 on:
   schedule:
     # O GitHub usa UTC. Brasília = UTC-3.
-    - cron: "0 10 * * *"   # 07:00 em Brasília
-    - cron: "0 21 * * *"   # 18:00 em Brasília
+    # Minutos "quebrados" de propósito: na hora cheia o GitHub fica lotado e atrasa ou pula execuções.
+    - cron: "37 9 * * *"   # ~06:37 em Brasília (costuma começar até as 07:00)
+    - cron: "37 20 * * *"  # ~17:37 em Brasília (costuma começar até as 18:00)
   workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
 
 permissions:
