@@ -3,136 +3,208 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vagas encontradas pelo Agente de Vagas</title>
-<meta name="description" content="Vagas de emprego encontradas automaticamente, atualizadas duas vezes por dia. Envie seu currículo e veja quais combinam com você.">
+<title>Agente de Vagas · vagas de emprego atualizadas todos os dias</title>
+<meta name="description" content="Vagas de emprego encontradas automaticamente duas vezes por dia, resumidas por IA. Envie seu currículo e veja quais combinam com você.">
+<meta name="theme-color" content="#1f3fd1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔎</text></svg>">
 <style>
   :root {
-    --fundo: #f6f7f9; --cartao: #ffffff; --texto: #1d2127; --suave: #5b6470;
-    --borda: #e2e5ea; --destaque: #1f5fd6; --destaque-texto: #ffffff; --etiqueta: #eef2f8;
-    --bom: #1a7f37; --medio: #9a6700; --fraco: #6e7781; --aviso-fundo: #fff8e6;
+    --fundo: #f4f6fb; --cartao: #ffffff; --texto: #141823; --suave: #5d6677; --borda: #e3e7ef;
+    --destaque: #2552e6; --destaque-2: #6a3df0; --destaque-texto: #ffffff; --etiqueta: #eef2fb;
+    --verde: #0f7b3d; --verde-fundo: #e5f6ec; --bom: #0f7b3d; --medio: #9a6700; --fraco: #6e7781;
+    --sombra: 0 1px 2px rgba(20, 24, 35, .04), 0 4px 16px rgba(20, 24, 35, .06);
+    --sombra-forte: 0 2px 4px rgba(20, 24, 35, .06), 0 12px 32px rgba(20, 24, 35, .10);
+    --raio: 16px;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --fundo: #0f1216; --cartao: #171b21; --texto: #e6e9ee; --suave: #9aa3af;
-      --borda: #262c35; --destaque: #4c8dff; --destaque-texto: #0b1020; --etiqueta: #1f2630;
-      --bom: #3fb950; --medio: #d29922; --fraco: #8b949e; --aviso-fundo: #2a2416;
+      --fundo: #0c0f15; --cartao: #151a23; --texto: #e8ebf2; --suave: #9aa3b5; --borda: #252c39;
+      --destaque: #5b84ff; --destaque-2: #9a7bff; --destaque-texto: #0b1020; --etiqueta: #1d2432;
+      --verde: #4ad08a; --verde-fundo: #13281d; --bom: #4ad08a; --medio: #e0b043; --fraco: #8b949e;
+      --sombra: 0 1px 2px rgba(0, 0, 0, .3); --sombra-forte: 0 8px 28px rgba(0, 0, 0, .45);
     }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--fundo); color: var(--texto);
-         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .largura { max-width: 920px; margin: 0 auto; padding: 0 20px; }
-  .topo { padding-top: 32px; padding-bottom: 8px; }
-  h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.01em; }
-  h2.secao { font-size: 18px; margin: 0 0 4px; }
-  .sub { color: var(--suave); margin: 0 0 20px; }
-  .painel { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px;
-            padding: 18px 20px; margin-bottom: 20px; }
-  .painel p { margin: 4px 0 12px; color: var(--suave); }
-  .linha { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+         font: 15px/1.55 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  .largura { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--destaque); }
   input, select, button { font: inherit; color: var(--texto); }
-  .campo { background: var(--fundo); border: 1px solid var(--borda); border-radius: 8px; padding: 9px 12px; }
-  input[type=file].campo { flex: 1 1 260px; padding: 7px 10px; }
-  details { margin: 12px 0 4px; }
-  summary { cursor: pointer; font-weight: 600; }
-  .chave { display: grid; gap: 8px; margin-top: 10px; }
-  .chave input { width: 100%; }
-  .pequeno { font-size: 13px; color: var(--suave); }
-  .pequeno a, .painel a { color: var(--destaque); }
-  button.principal { background: var(--destaque); color: var(--destaque-texto); border: 0;
-                     border-radius: 8px; padding: 10px 18px; font-weight: 600; cursor: pointer; }
-  button.secundario { background: transparent; border: 1px solid var(--borda); border-radius: 8px;
-                      padding: 9px 14px; cursor: pointer; }
+
+  /* ---------- Topo ---------- */
+  .hero { position: relative; overflow: hidden; color: #fff;
+          background: radial-gradient(1200px 400px at 85% -10%, rgba(255,255,255,.18), transparent 60%),
+                      linear-gradient(135deg, #1f3fd1 0%, #4b2fd6 55%, #7a3fe0 100%);
+          padding: 44px 0 96px; }
+  .hero .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600;
+                   background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22);
+                   padding: 5px 12px; border-radius: 999px; margin: 0 0 18px; }
+  .hero .eyebrow i { width: 8px; height: 8px; border-radius: 50%; background: #5ef1a4; box-shadow: 0 0 0 4px rgba(94,241,164,.25); }
+  .hero h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -.02em; max-width: 720px; }
+  .hero .sub { font-size: 17px; opacity: .9; margin: 0 0 8px; max-width: 640px; }
+  .hero .atualizado { font-size: 13px; opacity: .75; margin: 0 0 24px; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; padding: 11px 18px;
+         font-weight: 600; text-decoration: none; cursor: pointer; border: 0; transition: transform .15s, box-shadow .15s, background .15s; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-branco { background: #fff; color: #1f3fd1; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+  .btn-vidro { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.3); }
+
+  /* ---------- Números (sobrepõem o topo) ---------- */
+  .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: -64px; position: relative; }
+  .numero { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio);
+            padding: 16px 18px; box-shadow: var(--sombra-forte); }
+  .numero strong { display: block; font-size: 28px; line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .numero span { color: var(--suave); font-size: 13px; }
+  .numero .ico { font-size: 18px; margin-bottom: 4px; display: block; }
+  @media (max-width: 720px) { .numeros { grid-template-columns: repeat(2, 1fr); } }
+
+  /* ---------- Painel do currículo ---------- */
+  .painel { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio);
+            padding: 22px 24px; margin: 24px 0; box-shadow: var(--sombra); }
+  .painel-topo { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 14px; }
+  .painel-ico { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 22px;
+                background: linear-gradient(135deg, var(--destaque), var(--destaque-2)); }
+  h2.secao { font-size: 20px; margin: 0 0 4px; letter-spacing: -.01em; }
+  .painel-topo p { margin: 0; color: var(--suave); }
+  .soltar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 2px dashed var(--borda);
+            border-radius: 12px; padding: 14px; background: var(--fundo); transition: border-color .15s, background .15s; }
+  .soltar.ativo { border-color: var(--destaque); background: var(--etiqueta); }
+  .soltar input[type=file] { flex: 1 1 260px; min-width: 0; color: var(--suave); }
+  .soltar input[type=file]::file-selector-button { font: inherit; font-weight: 600; border: 1px solid var(--borda);
+            background: var(--cartao); color: var(--texto); border-radius: 8px; padding: 8px 14px; margin-right: 12px; cursor: pointer; }
+  button.principal { background: linear-gradient(135deg, var(--destaque), var(--destaque-2)); color: #fff; border: 0;
+                     border-radius: 10px; padding: 11px 20px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 14px rgba(37,82,230,.3); }
+  button.secundario { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px;
+                      padding: 10px 16px; cursor: pointer; font-weight: 600; }
+  button.secundario:hover { border-color: var(--destaque); }
   button:disabled { opacity: .6; cursor: wait; }
-  .status { margin-top: 10px; font-size: 14px; }
+  details { margin: 14px 0 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--destaque); }
+  .chave { display: grid; gap: 8px; margin-top: 10px; }
+  .campo { background: var(--fundo); border: 1px solid var(--borda); border-radius: 10px; padding: 10px 12px; width: 100%; }
+  .pequeno { font-size: 13px; color: var(--suave); }
+  .status { margin-top: 12px; font-size: 14px; }
   .status.erro { color: #cf222e; }
-  .perfil { display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px; background: var(--etiqueta); }
-  .perfil h3 { margin: 0 0 6px; font-size: 16px; }
-  .perfil dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; }
-  .perfil dt { font-weight: 600; }
+  .perfil { display: none; margin-top: 16px; padding: 16px 18px; border-radius: 12px; background: var(--etiqueta); }
+  .perfil h3 { margin: 0 0 8px; font-size: 15px; }
+  .perfil dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+  .perfil dt { font-weight: 600; color: var(--suave); }
   .perfil dd { margin: 0; }
-  .barra { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
-  .barra input, .barra select { background: var(--cartao); border: 1px solid var(--borda);
-                                border-radius: 8px; padding: 9px 12px; }
-  .barra input { flex: 1 1 260px; }
-  .contagem { color: var(--suave); font-size: 13px; margin: 6px 0 0; }
-  main { display: grid; gap: 14px; padding-top: 12px; padding-bottom: 40px; }
-  .vaga { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 18px 20px; }
-  .vaga h3 { font-size: 17px; margin: 0; }
-  .cabeca { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
-  .nota { flex: none; font-weight: 700; font-size: 14px; padding: 4px 10px; border-radius: 999px;
+
+  /* ---------- Barra de filtros (fixa ao rolar) ---------- */
+  .filtros { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--fundo) 88%, transparent);
+             backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 12px 0 8px; border-bottom: 1px solid transparent; }
+  .barra { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .barra input[type=search], .barra select { background: var(--cartao); border: 1px solid var(--borda);
+                                             border-radius: 10px; padding: 10px 12px; }
+  .barra input[type=search] { flex: 1 1 240px; min-width: 0; }
+  .barra label.marcar { display: flex; align-items: center; gap: 6px; color: var(--suave); font-size: 14px; white-space: nowrap; cursor: pointer; }
+  .barra input[type=checkbox] { width: 16px; height: 16px; margin: 0; accent-color: var(--destaque); }
+  .contagem { color: var(--suave); font-size: 13px; margin: 8px 0 0; }
+
+  /* ---------- Cartões de vaga ---------- */
+  main { display: grid; gap: 14px; padding-top: 10px; padding-bottom: 24px; }
+  .vaga { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio); padding: 20px 22px;
+          box-shadow: var(--sombra); transition: transform .15s, box-shadow .15s, border-color .15s; }
+  .vaga:hover { transform: translateY(-2px); box-shadow: var(--sombra-forte); border-color: color-mix(in srgb, var(--destaque) 35%, var(--borda)); }
+  .cabeca { display: flex; gap: 14px; align-items: flex-start; }
+  .logo { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center;
+          font-weight: 700; font-size: 18px; color: #fff; }
+  .titulos { flex: 1; min-width: 0; }
+  .vaga h3 { font-size: 17px; line-height: 1.3; margin: 0; letter-spacing: -.01em; }
+  .empresa { color: var(--suave); margin: 2px 0 0; font-weight: 500; }
+  .nova { background: #e8fbef; color: #0f7b3d; font-size: 11px; font-weight: 700; text-transform: uppercase;
+          letter-spacing: .04em; border-radius: 999px; padding: 2px 8px; margin-left: 8px; vertical-align: 3px; }
+  @media (prefers-color-scheme: dark) { .nova { background: #13281d; color: #4ad08a; } }
+  .nota { flex: none; font-weight: 700; font-size: 13px; padding: 5px 11px; border-radius: 999px;
           border: 2px solid currentColor; white-space: nowrap; }
   .nota.bom { color: var(--bom); } .nota.medio { color: var(--medio); } .nota.fraco { color: var(--fraco); }
-  .motivo { background: var(--etiqueta); border-radius: 8px; padding: 8px 12px; margin: 10px 0 0; font-size: 14px; }
-  .empresa { color: var(--suave); margin: 2px 0 10px; }
-  .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-  .etiquetas span { background: var(--etiqueta); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
-  .vaga p { margin: 6px 0; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 10px; }
+  .meta span { background: var(--etiqueta); border-radius: 999px; padding: 3px 11px; font-size: 13px; }
+  .meta .salario { background: var(--verde-fundo); color: var(--verde); font-weight: 600; }
+  .resumo { margin: 0 0 10px; color: var(--texto); }
+  .beneficios { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 4px; padding: 0; list-style: none; }
+  .beneficios li { border: 1px solid var(--borda); border-radius: 8px; padding: 2px 9px; font-size: 12.5px; color: var(--suave); }
+  .motivo { background: var(--etiqueta); border-left: 3px solid var(--destaque); border-radius: 8px; padding: 9px 12px; margin: 12px 0 0; font-size: 14px; }
   .rotulo { font-weight: 600; }
-  .rodape-vaga { display: flex; justify-content: space-between; align-items: center;
-                 gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  .rodape-vaga { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px;
+                 padding-top: 14px; border-top: 1px solid var(--borda); flex-wrap: wrap; }
   .data { color: var(--suave); font-size: 13px; }
-  a.botao { background: var(--destaque); color: var(--destaque-texto); text-decoration: none;
-            padding: 9px 16px; border-radius: 8px; font-weight: 600; }
+  a.botao { background: var(--destaque); color: var(--destaque-texto); text-decoration: none; padding: 9px 16px;
+            border-radius: 10px; font-weight: 600; font-size: 14px; }
+  a.botao:hover { filter: brightness(1.08); }
   a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible {
     outline: 3px solid var(--destaque); outline-offset: 2px; }
-  .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
-  .convite { color: var(--suave); font-size: 14px; padding-bottom: 40px; }
-  .convite a { color: var(--destaque); }
+  .vazio { text-align: center; color: var(--suave); padding: 48px 0; }
+  .mais { display: flex; justify-content: center; padding-bottom: 40px; }
 
-  /* ---- Topo com números ---- */
-  .eyebrow { font-size: 13px; font-weight: 600; color: var(--destaque); letter-spacing: .02em; margin: 0 0 6px; }
-  .numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 20px; }
-  .numero { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 12px 16px; }
-  .numero strong { display: block; font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
-  .numero span { color: var(--suave); font-size: 13px; }
-
-  /* ---- Filtros extras ---- */
-  .barra label.marcar { display: flex; align-items: center; gap: 6px; color: var(--suave); font-size: 14px;
-                        padding: 0 4px; cursor: pointer; white-space: nowrap; }
-  .barra input[type=checkbox] { flex: none; width: 16px; height: 16px; padding: 0; margin: 0; }
-  .nova { background: var(--destaque); color: var(--destaque-texto); font-size: 12px; font-weight: 700;
-          border-radius: 999px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }
-  .mais { display: flex; justify-content: center; padding-bottom: 32px; }
-
-  /* ---- Como funciona ---- */
-  .como { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 24px; }
-  .passo { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 14px 16px; }
+  /* ---------- Como funciona ---------- */
+  .como-sec { padding-top: 24px; padding-bottom: 8px; }
+  .como { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 14px 0 0; }
+  .passo { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio); padding: 18px; box-shadow: var(--sombra); }
+  .passo .num { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px;
+                color: #fff; background: linear-gradient(135deg, var(--destaque), var(--destaque-2)); margin-bottom: 10px; }
   .passo b { display: block; margin-bottom: 4px; }
   .passo span { color: var(--suave); font-size: 14px; }
+
+  /* ---------- Chamada final + rodapé ---------- */
+  .cta { margin: 32px auto 0; border-radius: 20px; padding: 28px; color: #fff; display: flex; flex-wrap: wrap; gap: 16px;
+         align-items: center; justify-content: space-between;
+         background: linear-gradient(135deg, #1f3fd1 0%, #6a3df0 100%); }
+  .cta h2 { margin: 0 0 4px; font-size: 20px; }
+  .cta p { margin: 0; opacity: .9; }
+  footer { color: var(--suave); font-size: 13px; text-align: center; padding: 32px 20px 40px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style>
 </head>
 <body>
-<header class="largura topo">
-  <p class="eyebrow">Agente de Vagas · gratuito e automático</p>
-  <h1>Vagas de emprego atualizadas todos os dias</h1>
-  <p class="sub" id="atualizado">Carregando…</p>
 
+<header class="hero">
+  <div class="largura">
+    <p class="eyebrow"><i aria-hidden="true"></i> Atualizado automaticamente às 07:00 e 18:00</p>
+    <h1>Vagas de emprego novas, todos os dias, num só lugar</h1>
+    <p class="sub">Um robô busca vagas em Gupy, InfoJobs, LinkedIn, Catho e sites de empresas, e a IA resume cada uma pra você: salário, benefícios, nível e o que a vaga pede.</p>
+    <p class="atualizado" id="atualizado">Carregando…</p>
+    <div class="acoes">
+      <a class="btn btn-branco" href="#titulo-cv">📄 Comparar com meu currículo</a>
+      <a class="btn btn-vidro" href="#lista">Ver vagas ↓</a>
+    </div>
+  </div>
+</header>
+
+<div class="largura">
   <div class="numeros" aria-label="Resumo das vagas">
-    <div class="numero"><strong id="n-total">–</strong><span>vagas nos últimos 30 dias</span></div>
-    <div class="numero"><strong id="n-novas">–</strong><span>novas nas últimas 24 horas</span></div>
-    <div class="numero"><strong id="n-empresas">–</strong><span>empresas diferentes</span></div>
-    <div class="numero"><strong id="n-salario">–</strong><span>com salário informado</span></div>
+    <div class="numero"><span class="ico" aria-hidden="true">💼</span><strong id="n-total">–</strong><span>vagas nos últimos 30 dias</span></div>
+    <div class="numero"><span class="ico" aria-hidden="true">✨</span><strong id="n-novas">–</strong><span>novas nas últimas 24h</span></div>
+    <div class="numero"><span class="ico" aria-hidden="true">🏢</span><strong id="n-empresas">–</strong><span>empresas diferentes</span></div>
+    <div class="numero"><span class="ico" aria-hidden="true">💰</span><strong id="n-salario">–</strong><span>com salário informado</span></div>
   </div>
 
   <section class="painel" aria-labelledby="titulo-cv">
-    <h2 class="secao" id="titulo-cv">Compare com o seu currículo</h2>
-    <p>Envie seu currículo em PDF. A página lê sua experiência e o que você procura, e coloca as vagas
-       mais compatíveis no topo. <strong>Seu currículo não é enviado para este site:</strong>
-       a leitura acontece no seu navegador.</p>
+    <div class="painel-topo">
+      <div class="painel-ico" aria-hidden="true">📄</div>
+      <div>
+        <h2 class="secao" id="titulo-cv">Compare com o seu currículo</h2>
+        <p>Envie seu currículo em PDF: a página lê sua experiência e o que você procura e coloca as vagas mais compatíveis no topo.
+           <strong>Ele não é enviado para este site</strong>, a leitura acontece no seu navegador.</p>
+      </div>
+    </div>
 
-    <div class="linha">
-      <input class="campo" id="arquivo-cv" type="file" accept="application/pdf,.pdf" aria-label="Seu currículo em PDF">
+    <div class="soltar" id="soltar">
+      <input id="arquivo-cv" type="file" accept="application/pdf,.pdf" aria-label="Seu currículo em PDF">
       <button class="principal" id="analisar" type="button">Analisar currículo</button>
       <button class="secundario" id="limpar" type="button" hidden>Limpar</button>
     </div>
 
     <details id="opcao-ia">
-      <summary>Análise mais precisa com IA (opcional e gratuita)</summary>
+      <summary>✨ Análise mais precisa com IA (opcional e gratuita)</summary>
       <div class="chave">
         <span class="pequeno">Use a <strong>sua</strong> chave grátis do Gemini
           (<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">pegue aqui em 1 minuto</a>).
-          Com ela, a IA do Google lê o currículo e explica a nota de cada vaga. O currículo e a chave vão
+          A IA do Google lê o currículo e explica a nota de cada vaga. O currículo e a chave vão
           <strong>só para o Google</strong>, nunca para este site.</span>
         <input class="campo" id="chave-gemini" type="password" autocomplete="off" spellcheck="false"
                placeholder="Cole sua chave do Gemini (opcional)" aria-label="Sua chave do Gemini">
@@ -147,45 +219,56 @@
       <dl id="perfil-dados"></dl>
     </div>
   </section>
+</div>
 
-  <div class="barra" role="search">
-    <input id="busca" type="search" placeholder="Buscar por cargo, empresa, cidade, tecnologia…" aria-label="Buscar vagas">
-    <select id="modelo" aria-label="Modelo de trabalho">
-      <option value="">Todos os modelos</option>
-      <option value="remoto">Remoto</option>
-      <option value="hibrido">Híbrido</option>
-      <option value="presencial">Presencial</option>
-    </select>
-    <select id="nivel" aria-label="Nível">
-      <option value="">Todos os níveis</option>
-    </select>
-    <select id="ordem" aria-label="Ordenar">
-      <option value="recentes">Mais recentes</option>
-      <option value="compat" disabled>Mais compatíveis comigo</option>
-      <option value="salario">Com salário primeiro</option>
-    </select>
-    <label class="marcar"><input type="checkbox" id="so-salario"> Só com salário informado</label>
+<div class="filtros">
+  <div class="largura">
+    <div class="barra" role="search">
+      <input id="busca" type="search" placeholder="🔍  Buscar cargo, empresa, cidade, tecnologia…" aria-label="Buscar vagas">
+      <select id="modelo" aria-label="Modelo de trabalho">
+        <option value="">Todos os modelos</option>
+        <option value="remoto">Remoto</option>
+        <option value="hibrido">Híbrido</option>
+        <option value="presencial">Presencial</option>
+      </select>
+      <select id="nivel" aria-label="Nível">
+        <option value="">Todos os níveis</option>
+      </select>
+      <select id="ordem" aria-label="Ordenar">
+        <option value="recentes">Mais recentes</option>
+        <option value="compat" disabled>Mais compatíveis comigo</option>
+        <option value="salario">Com salário primeiro</option>
+      </select>
+      <label class="marcar"><input type="checkbox" id="so-salario"> Só com salário</label>
+    </div>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
   </div>
-  <p class="contagem" id="contagem" aria-live="polite"></p>
-</header>
+</div>
 
 <main class="largura" id="lista"></main>
 <div class="largura mais"><button class="secundario" id="mostrar-mais" type="button" hidden>Mostrar mais vagas</button></div>
 
-<section class="largura" aria-labelledby="titulo-como">
+<section class="largura como-sec" aria-labelledby="titulo-como">
   <h2 class="secao" id="titulo-como">Como funciona</h2>
   <div class="como">
-    <div class="passo"><b>1. Busca automática</b><span>Duas vezes por dia, às 07:00 e às 18:00, um robô procura vagas no Google Jobs, que reúne Gupy, InfoJobs, LinkedIn, Catho e sites de empresas.</span></div>
-    <div class="passo"><b>2. Resumo com IA</b><span>Cada vaga é lida por uma IA, que extrai salário, benefícios, nível, modelo de trabalho e um resumo direto.</span></div>
-    <div class="passo"><b>3. Compare com você</b><span>Envie seu currículo acima e veja as vagas mais compatíveis primeiro. Ele não sai do seu computador.</span></div>
-    <div class="passo"><b>4. Receba no e-mail</b><span>Quer vagas feitas para o seu perfil no seu e-mail? Crie o seu próprio agente de graça, pelo link abaixo.</span></div>
+    <div class="passo"><div class="num">1</div><b>Busca automática</b><span>Às 07:00 e às 18:00, um robô procura vagas no Google Jobs, que reúne Gupy, InfoJobs, LinkedIn, Catho e sites de empresas.</span></div>
+    <div class="passo"><div class="num">2</div><b>Resumo com IA</b><span>Uma IA lê cada vaga e extrai salário, benefícios, nível, modelo de trabalho e um resumo direto.</span></div>
+    <div class="passo"><div class="num">3</div><b>Compare com você</b><span>Envie seu currículo e veja primeiro as vagas que mais combinam. Ele não sai do seu computador.</span></div>
+    <div class="passo"><div class="num">4</div><b>Tenha o seu agente</b><span>Crie o seu próprio agente de graça e receba vagas feitas para o seu perfil.</span></div>
   </div>
 </section>
 
-<p class="largura convite">
-  Quer receber vagas como estas para o <strong>seu</strong> currículo, de graça, no seu e-mail?
-  <a id="link-modelo" href="#">Crie o seu Agente de Vagas</a>.
-</p>
+<div class="largura">
+  <section class="cta" aria-labelledby="titulo-cta">
+    <div>
+      <h2 id="titulo-cta">Quer um agente só seu?</h2>
+      <p>É gratuito: copie o projeto, coloque seu currículo e receba vagas sob medida.</p>
+    </div>
+    <a class="btn btn-branco" id="link-modelo" href="#">Criar meu Agente de Vagas →</a>
+  </section>
+</div>
+
+<footer>Feito com GitHub Actions, Google Jobs e Gemini · As vagas pertencem aos seus anunciantes; confira sempre os detalhes no site da vaga.</footer>
 
 <script type="module">
   // ---------------------------------------------------------------------------
@@ -219,6 +302,14 @@
   function classeNota(n) { return n >= 75 ? "bom" : n >= 50 ? "medio" : "fraco"; }
   const temSalario = (v) => v.salario && !/n[aã]o informad/i.test(v.salario);
   const ehNova = (v) => v.data && (Date.now() - new Date(v.data).getTime()) < 24 * 3600 * 1000;
+
+  const CORES = ["#2552e6", "#6a3df0", "#0f8a5f", "#d4572a", "#c2337a", "#0e7c9b", "#8a5a00", "#4a5bd4"];
+  function corDaEmpresa(nome) {
+    let h = 0;
+    for (const c of normal(nome)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    return CORES[h % CORES.length];
+  }
+  const inicial = (nome) => (String(nome || "?").trim()[0] || "?").toUpperCase();
 
   const POR_PAGINA = 20;
   let limite = POR_PAGINA;
@@ -258,16 +349,26 @@
       const c = compat?.get(v.i);
       const nota = c ? `<span class="nota ${classeNota(c.score)}" title="${modoIA ? "Nota da IA" : "Estimativa por palavras em comum"}">${c.score}% ${modoIA ? "compatível" : "estimado"}</span>` : "";
       const motivo = c?.motivo ? `<p class="motivo"><span class="rotulo">Para você:</span> ${esc(c.motivo)}</p>` : "";
+      if (/^(confidential|confidencial|n[aã]o informad[oa]|)$/i.test(String(v.empresa || "").trim())) {
+        v = { ...v, empresa: "Empresa confidencial" };
+      }
+      const beneficios = (v.beneficios || []).filter((b) => !/n[aã]o informad/i.test(b));
+      const chips = beneficios.slice(0, 5).map((b) => `<li>${esc(b)}</li>`).join("") +
+        (beneficios.length > 5 ? `<li>+${beneficios.length - 5}</li>` : "");
+      const salario = temSalario(v) ? `<span class="salario">💰 ${esc(v.salario)}</span>` : "";
       return `<article class="vaga">
-        <div class="cabeca"><div><h3>${esc(v.cargo)}${selo}</h3><div class="empresa">${esc(v.empresa)}</div></div>${nota}</div>
-        <div class="etiquetas"><span>${esc(v.local_modelo)}</span><span>Nível: ${esc(v.nivel)}</span></div>
-        <p><span class="rotulo">Salário:</span> ${esc(v.salario)}</p>
-        <p><span class="rotulo">Benefícios:</span> ${esc((v.beneficios || []).join(", "))}</p>
-        <p>${esc(v.resumo)}</p>
+        <div class="cabeca">
+          <div class="logo" style="background:${corDaEmpresa(v.empresa)}" aria-hidden="true">${esc(inicial(v.empresa))}</div>
+          <div class="titulos"><h3>${esc(v.cargo)}${selo}</h3><div class="empresa">${esc(v.empresa)}</div></div>
+          ${nota}
+        </div>
+        <div class="meta"><span>📍 ${esc(v.local_modelo)}</span><span>📈 ${esc(v.nivel)}</span>${salario}</div>
+        <p class="resumo">${esc(v.resumo)}</p>
+        ${chips ? `<ul class="beneficios" aria-label="Benefícios">${chips}</ul>` : ""}
         ${motivo}
         <div class="rodape-vaga">
           <span class="data">Encontrada em ${esc(data)}</span>
-          ${link ? `<a class="botao" href="${esc(link)}" target="_blank" rel="noopener noreferrer nofollow">Ver vaga e candidatar-se</a>` : ""}
+          ${link ? `<a class="botao" href="${esc(link)}" target="_blank" rel="noopener noreferrer nofollow">Candidatar-se →</a>` : ""}
         </div>
       </article>`;
     }).join("") : `<p class="vazio">${vagas.length ? "Nenhuma vaga com esses filtros."
@@ -507,6 +608,14 @@ ${lista}`;
   if (chaveSalva) { $("chave-gemini").value = chaveSalva; $("lembrar-chave").checked = true; $("opcao-ia").open = true; }
 
   $("analisar").addEventListener("click", analisar);
+  const zona = $("soltar");
+  ["dragenter", "dragover"].forEach((ev) => zona.addEventListener(ev, (e) => { e.preventDefault(); zona.classList.add("ativo"); }));
+  ["dragleave", "drop"].forEach((ev) => zona.addEventListener(ev, () => zona.classList.remove("ativo")));
+  zona.addEventListener("drop", (e) => {
+    e.preventDefault();
+    const arq = e.dataTransfer?.files?.[0];
+    if (arq) { const dt = new DataTransfer(); dt.items.add(arq); $("arquivo-cv").files = dt.files; }
+  });
   $("limpar").addEventListener("click", limpar);
   ["busca", "modelo", "nivel", "ordem", "so-salario"].forEach((id) =>
     $(id).addEventListener("input", () => { limite = POR_PAGINA; desenhar(); }));
@@ -517,7 +626,7 @@ ${lista}`;
     .then((dados) => {
       vagas = (dados.vagas || []).slice().reverse();  // mais novas primeiro
       const quando = dados.atualizado_em ? new Date(dados.atualizado_em).toLocaleString("pt-BR") : "—";
-      $("atualizado").textContent = `Atualizado automaticamente duas vezes por dia · última atualização: ${quando}`;
+      $("atualizado").textContent = `Última atualização: ${quando}`;
       const niveis = [...new Set(vagas.map((v) => v.nivel).filter(Boolean))].sort();
       $("nivel").insertAdjacentHTML("beforeend", niveis.map((n) => `<option>${esc(n)}</option>`).join(""));
       mostrarNumeros();
