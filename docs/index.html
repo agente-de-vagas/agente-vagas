@@ -79,12 +79,41 @@
   .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
   .convite { color: var(--suave); font-size: 14px; padding-bottom: 40px; }
   .convite a { color: var(--destaque); }
+
+  /* ---- Topo com números ---- */
+  .eyebrow { font-size: 13px; font-weight: 600; color: var(--destaque); letter-spacing: .02em; margin: 0 0 6px; }
+  .numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 20px; }
+  .numero { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 12px 16px; }
+  .numero strong { display: block; font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .numero span { color: var(--suave); font-size: 13px; }
+
+  /* ---- Filtros extras ---- */
+  .barra label.marcar { display: flex; align-items: center; gap: 6px; color: var(--suave); font-size: 14px;
+                        padding: 0 4px; cursor: pointer; white-space: nowrap; }
+  .barra input[type=checkbox] { flex: none; width: 16px; height: 16px; padding: 0; margin: 0; }
+  .nova { background: var(--destaque); color: var(--destaque-texto); font-size: 12px; font-weight: 700;
+          border-radius: 999px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }
+  .mais { display: flex; justify-content: center; padding-bottom: 32px; }
+
+  /* ---- Como funciona ---- */
+  .como { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 24px; }
+  .passo { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 14px 16px; }
+  .passo b { display: block; margin-bottom: 4px; }
+  .passo span { color: var(--suave); font-size: 14px; }
 </style>
 </head>
 <body>
 <header class="largura topo">
-  <h1>Vagas encontradas</h1>
+  <p class="eyebrow">Agente de Vagas · gratuito e automático</p>
+  <h1>Vagas de emprego atualizadas todos os dias</h1>
   <p class="sub" id="atualizado">Carregando…</p>
+
+  <div class="numeros" aria-label="Resumo das vagas">
+    <div class="numero"><strong id="n-total">–</strong><span>vagas nos últimos 30 dias</span></div>
+    <div class="numero"><strong id="n-novas">–</strong><span>novas nas últimas 24 horas</span></div>
+    <div class="numero"><strong id="n-empresas">–</strong><span>empresas diferentes</span></div>
+    <div class="numero"><strong id="n-salario">–</strong><span>com salário informado</span></div>
+  </div>
 
   <section class="painel" aria-labelledby="titulo-cv">
     <h2 class="secao" id="titulo-cv">Compare com o seu currículo</h2>
@@ -130,11 +159,28 @@
     <select id="nivel" aria-label="Nível">
       <option value="">Todos os níveis</option>
     </select>
+    <select id="ordem" aria-label="Ordenar">
+      <option value="recentes">Mais recentes</option>
+      <option value="compat" disabled>Mais compatíveis comigo</option>
+      <option value="salario">Com salário primeiro</option>
+    </select>
+    <label class="marcar"><input type="checkbox" id="so-salario"> Só com salário informado</label>
   </div>
   <p class="contagem" id="contagem" aria-live="polite"></p>
 </header>
 
 <main class="largura" id="lista"></main>
+<div class="largura mais"><button class="secundario" id="mostrar-mais" type="button" hidden>Mostrar mais vagas</button></div>
+
+<section class="largura" aria-labelledby="titulo-como">
+  <h2 class="secao" id="titulo-como">Como funciona</h2>
+  <div class="como">
+    <div class="passo"><b>1. Busca automática</b><span>Duas vezes por dia, às 07:00 e às 18:00, um robô procura vagas no Google Jobs, que reúne Gupy, InfoJobs, LinkedIn, Catho e sites de empresas.</span></div>
+    <div class="passo"><b>2. Resumo com IA</b><span>Cada vaga é lida por uma IA, que extrai salário, benefícios, nível, modelo de trabalho e um resumo direto.</span></div>
+    <div class="passo"><b>3. Compare com você</b><span>Envie seu currículo acima e veja as vagas mais compatíveis primeiro. Ele não sai do seu computador.</span></div>
+    <div class="passo"><b>4. Receba no e-mail</b><span>Quer vagas feitas para o seu perfil no seu e-mail? Crie o seu próprio agente de graça, pelo link abaixo.</span></div>
+  </div>
+</section>
 
 <p class="largura convite">
   Quer receber vagas como estas para o <strong>seu</strong> currículo, de graça, no seu e-mail?
@@ -171,28 +217,49 @@
   // Lista de vagas
   // ---------------------------------------------------------------------------
   function classeNota(n) { return n >= 75 ? "bom" : n >= 50 ? "medio" : "fraco"; }
+  const temSalario = (v) => v.salario && !/n[aã]o informad/i.test(v.salario);
+  const ehNova = (v) => v.data && (Date.now() - new Date(v.data).getTime()) < 24 * 3600 * 1000;
+
+  const POR_PAGINA = 20;
+  let limite = POR_PAGINA;
+
+  function mostrarNumeros() {
+    $("n-total").textContent = vagas.length;
+    $("n-novas").textContent = vagas.filter(ehNova).length;
+    $("n-empresas").textContent = new Set(vagas.map((v) => normal(v.empresa))).size;
+    $("n-salario").textContent = vagas.filter(temSalario).length;
+  }
 
   function desenhar() {
     const termo = normal($("busca").value);
     const modelo = $("modelo").value;
     const nivel = $("nivel").value;
+    const soSalario = $("so-salario").checked;
+    const ordem = $("ordem").value;
     let filtradas = vagas.map((v, i) => ({ ...v, i })).filter((v) =>
       (!modelo || v.modelo === modelo) &&
       (!nivel || v.nivel === nivel) &&
+      (!soSalario || temSalario(v)) &&
       (!termo || normal([v.cargo, v.empresa, v.local_modelo, v.resumo].join(" ")).includes(termo)));
-    if (compat) filtradas.sort((a, b) => (compat.get(b.i)?.score ?? -1) - (compat.get(a.i)?.score ?? -1));
+    if (ordem === "compat" && compat) {
+      filtradas.sort((a, b) => (compat.get(b.i)?.score ?? -1) - (compat.get(a.i)?.score ?? -1));
+    } else if (ordem === "salario") {
+      filtradas.sort((a, b) => temSalario(b) - temSalario(a));  // estável: mantém recentes dentro
+    }
 
     $("contagem").textContent = `${filtradas.length} de ${vagas.length} vaga(s)` +
-      (compat ? " · ordenadas pela compatibilidade com o seu currículo" : "");
+      (ordem === "compat" && compat ? " · ordenadas pela compatibilidade com o seu currículo" : "");
+    $("mostrar-mais").hidden = filtradas.length <= limite;
 
-    $("lista").innerHTML = filtradas.length ? filtradas.map((v) => {
+    $("lista").innerHTML = filtradas.length ? filtradas.slice(0, limite).map((v) => {
       const link = linkSeguro(v.link);
       const data = v.data ? new Date(v.data).toLocaleDateString("pt-BR") : "";
+      const selo = ehNova(v) ? `<span class="nova">Nova</span>` : "";
       const c = compat?.get(v.i);
       const nota = c ? `<span class="nota ${classeNota(c.score)}" title="${modoIA ? "Nota da IA" : "Estimativa por palavras em comum"}">${c.score}% ${modoIA ? "compatível" : "estimado"}</span>` : "";
       const motivo = c?.motivo ? `<p class="motivo"><span class="rotulo">Para você:</span> ${esc(c.motivo)}</p>` : "";
       return `<article class="vaga">
-        <div class="cabeca"><div><h3>${esc(v.cargo)}</h3><div class="empresa">${esc(v.empresa)}</div></div>${nota}</div>
+        <div class="cabeca"><div><h3>${esc(v.cargo)}${selo}</h3><div class="empresa">${esc(v.empresa)}</div></div>${nota}</div>
         <div class="etiquetas"><span>${esc(v.local_modelo)}</span><span>Nível: ${esc(v.nivel)}</span></div>
         <p><span class="rotulo">Salário:</span> ${esc(v.salario)}</p>
         <p><span class="rotulo">Benefícios:</span> ${esc((v.beneficios || []).join(", "))}</p>
@@ -410,6 +477,9 @@ ${lista}`;
         status("Pronto! Leitura rápida feita no seu navegador. Para notas mais precisas e o motivo de cada vaga, use a análise com IA.");
       }
       $("limpar").hidden = false;
+      $("ordem").querySelector('[value="compat"]').disabled = false;
+      $("ordem").value = "compat";
+      limite = POR_PAGINA;
       desenhar();
       $("lista").scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (e) {
@@ -424,6 +494,8 @@ ${lista}`;
     $("arquivo-cv").value = "";
     $("perfil").style.display = "none";
     $("limpar").hidden = true;
+    $("ordem").value = "recentes";
+    $("ordem").querySelector('[value="compat"]').disabled = true;
     status("");
     desenhar();
   }
@@ -436,7 +508,9 @@ ${lista}`;
 
   $("analisar").addEventListener("click", analisar);
   $("limpar").addEventListener("click", limpar);
-  ["busca", "modelo", "nivel"].forEach((id) => $(id).addEventListener("input", desenhar));
+  ["busca", "modelo", "nivel", "ordem", "so-salario"].forEach((id) =>
+    $(id).addEventListener("input", () => { limite = POR_PAGINA; desenhar(); }));
+  $("mostrar-mais").addEventListener("click", () => { limite += POR_PAGINA; desenhar(); });
 
   fetch("vagas.json", { cache: "no-store" })
     .then((r) => r.json())
@@ -446,6 +520,7 @@ ${lista}`;
       $("atualizado").textContent = `Atualizado automaticamente duas vezes por dia · última atualização: ${quando}`;
       const niveis = [...new Set(vagas.map((v) => v.nivel).filter(Boolean))].sort();
       $("nivel").insertAdjacentHTML("beforeend", niveis.map((n) => `<option>${esc(n)}</option>`).join(""));
+      mostrarNumeros();
       desenhar();
     })
     .catch(() => { $("atualizado").textContent = "Ainda não há vagas publicadas."; desenhar(); });

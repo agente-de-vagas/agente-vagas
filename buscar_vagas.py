@@ -83,7 +83,7 @@ PASTA_PAGINA = PASTA / "docs"                           # página pública (GitH
 ARQUIVO_HISTORICO = PASTA_PAGINA / "vagas.json"
 MAX_IDS_GUARDADOS = 5000
 DIAS_NA_PAGINA = 30          # vagas ficam na página pública por este tempo
-MAX_VAGAS_NA_PAGINA = 300
+MAX_VAGAS_NA_PAGINA = 500
 
 # Nos servidores do GitHub os logs de repositório público podem ser lidos por
 # qualquer pessoa: o modo discreto não imprime nada sobre o seu perfil.
@@ -639,8 +639,9 @@ def enviar_email(aprovadas: list[AnaliseVaga], avaliacao: AvaliacaoCurriculo, no
 # 6) PÁGINA PÚBLICA (GitHub Pages: docs/index.html lê docs/vagas.json)
 # =============================================================================
 
-def atualizar_pagina_publica(aprovadas: list[AnaliseVaga]) -> None:
-    """Acrescenta as vagas aprovadas ao docs/vagas.json, que a página pública lê.
+def atualizar_pagina_publica(analisadas: list[AnaliseVaga]) -> None:
+    """Acrescenta TODAS as vagas analisadas ao docs/vagas.json, que a página pública lê
+    (a nota mínima vale só para o seu e-mail; a vitrine mostra tudo o que foi encontrado).
     Só dados da VAGA vão para lá: nada de nota, motivo do match ou do seu perfil."""
     historico: list[dict] = []
     if ARQUIVO_HISTORICO.exists():
@@ -654,9 +655,11 @@ def atualizar_pagina_publica(aprovadas: list[AnaliseVaga]) -> None:
     agora = datetime.now(FUSO_BRASILIA)
     ja_na_pagina = {(normalizar(h.get("cargo", "")), normalizar(h.get("empresa", "")))
                     for h in historico}
-    for v in aprovadas:
-        if (normalizar(v.cargo), normalizar(v.empresa)) in ja_na_pagina:
+    for v in analisadas:
+        chave = (normalizar(v.cargo), normalizar(v.empresa))
+        if chave in ja_na_pagina:
             continue
+        ja_na_pagina.add(chave)
         historico.append({
             "data": agora.isoformat(timespec="minutes"), "cargo": v.cargo, "empresa": v.empresa,
             "local_modelo": v.local_modelo, "modelo": v.modelo_trabalho.value,
@@ -748,10 +751,12 @@ def main() -> int:
 
     # 4) Cruzamento com IA + filtros de nível e modelo
     aprovadas: list[tuple[AnaliseVaga, dict]] = []
+    analisadas: list[AnaliseVaga] = []   # todas, para a página pública
     for i, vaga in enumerate(novas, 1):
         log_privado(f"[{i}/{len(novas)}] {vaga.get('title')} – {vaga.get('company_name')}")
         try:
             analise = analisar_vaga(cliente, perfil, avaliacao, vaga)
+            analisadas.append(analise)
         except CotaGeminiEsgotada as e:
             log(f"  {e} Parando; as restantes serão analisadas na próxima execução.")
             break
@@ -805,7 +810,7 @@ def main() -> int:
         log("DRY_RUN: vagas_vistas.json e a página pública não foram alterados.")
     else:
         salvar_vistas(vistas)
-        atualizar_pagina_publica(lista)
+        atualizar_pagina_publica(analisadas)
         log(f"Memória atualizada: {len(vistas['job_ids'])} vaga(s) registrada(s).")
     return codigo_saida
 
