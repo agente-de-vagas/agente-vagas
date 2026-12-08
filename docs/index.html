@@ -4,33 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vagas encontradas pelo Agente de Vagas</title>
-<meta name="description" content="Vagas de emprego encontradas automaticamente, atualizadas duas vezes por dia.">
+<meta name="description" content="Vagas de emprego encontradas automaticamente, atualizadas duas vezes por dia. Envie seu currículo e veja quais combinam com você.">
 <style>
   :root {
     --fundo: #f6f7f9; --cartao: #ffffff; --texto: #1d2127; --suave: #5b6470;
     --borda: #e2e5ea; --destaque: #1f5fd6; --destaque-texto: #ffffff; --etiqueta: #eef2f8;
+    --bom: #1a7f37; --medio: #9a6700; --fraco: #6e7781; --aviso-fundo: #fff8e6;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --fundo: #0f1216; --cartao: #171b21; --texto: #e6e9ee; --suave: #9aa3af;
       --borda: #262c35; --destaque: #4c8dff; --destaque-texto: #0b1020; --etiqueta: #1f2630;
+      --bom: #3fb950; --medio: #d29922; --fraco: #8b949e; --aviso-fundo: #2a2416;
     }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--fundo); color: var(--texto);
          font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .topo { max-width: 920px; margin: 0 auto; padding: 32px 20px 8px; }
+  .largura { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  .topo { padding-top: 32px; padding-bottom: 8px; }
   h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2.secao { font-size: 18px; margin: 0 0 4px; }
   .sub { color: var(--suave); margin: 0 0 20px; }
+  .painel { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px;
+            padding: 18px 20px; margin-bottom: 20px; }
+  .painel p { margin: 4px 0 12px; color: var(--suave); }
+  .linha { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  input, select, button { font: inherit; color: var(--texto); }
+  .campo { background: var(--fundo); border: 1px solid var(--borda); border-radius: 8px; padding: 9px 12px; }
+  input[type=file].campo { flex: 1 1 260px; padding: 7px 10px; }
+  details { margin: 12px 0 4px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .chave { display: grid; gap: 8px; margin-top: 10px; }
+  .chave input { width: 100%; }
+  .pequeno { font-size: 13px; color: var(--suave); }
+  .pequeno a, .painel a { color: var(--destaque); }
+  button.principal { background: var(--destaque); color: var(--destaque-texto); border: 0;
+                     border-radius: 8px; padding: 10px 18px; font-weight: 600; cursor: pointer; }
+  button.secundario { background: transparent; border: 1px solid var(--borda); border-radius: 8px;
+                      padding: 9px 14px; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  .status { margin-top: 10px; font-size: 14px; }
+  .status.erro { color: #cf222e; }
+  .perfil { display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px; background: var(--etiqueta); }
+  .perfil h3 { margin: 0 0 6px; font-size: 16px; }
+  .perfil dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; }
+  .perfil dt { font-weight: 600; }
+  .perfil dd { margin: 0; }
   .barra { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
-  .barra input, .barra select {
-    font: inherit; color: var(--texto); background: var(--cartao);
-    border: 1px solid var(--borda); border-radius: 8px; padding: 9px 12px; }
+  .barra input, .barra select { background: var(--cartao); border: 1px solid var(--borda);
+                                border-radius: 8px; padding: 9px 12px; }
   .barra input { flex: 1 1 260px; }
   .contagem { color: var(--suave); font-size: 13px; margin: 6px 0 0; }
-  main { max-width: 920px; margin: 0 auto; padding: 12px 20px 40px; display: grid; gap: 14px; }
+  main { display: grid; gap: 14px; padding-top: 12px; padding-bottom: 40px; }
   .vaga { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 18px 20px; }
-  .vaga h2 { font-size: 17px; margin: 0; }
+  .vaga h3 { font-size: 17px; margin: 0; }
+  .cabeca { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+  .nota { flex: none; font-weight: 700; font-size: 14px; padding: 4px 10px; border-radius: 999px;
+          border: 2px solid currentColor; white-space: nowrap; }
+  .nota.bom { color: var(--bom); } .nota.medio { color: var(--medio); } .nota.fraco { color: var(--fraco); }
+  .motivo { background: var(--etiqueta); border-radius: 8px; padding: 8px 12px; margin: 10px 0 0; font-size: 14px; }
   .empresa { color: var(--suave); margin: 2px 0 10px; }
   .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
   .etiquetas span { background: var(--etiqueta); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
@@ -41,16 +74,51 @@
   .data { color: var(--suave); font-size: 13px; }
   a.botao { background: var(--destaque); color: var(--destaque-texto); text-decoration: none;
             padding: 9px 16px; border-radius: 8px; font-weight: 600; }
-  a.botao:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+  a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--destaque); outline-offset: 2px; }
   .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
-  .convite { max-width: 920px; margin: 0 auto 40px; padding: 0 20px; color: var(--suave); font-size: 14px; }
+  .convite { color: var(--suave); font-size: 14px; padding-bottom: 40px; }
   .convite a { color: var(--destaque); }
 </style>
 </head>
 <body>
-<header class="topo">
+<header class="largura topo">
   <h1>Vagas encontradas</h1>
   <p class="sub" id="atualizado">Carregando…</p>
+
+  <section class="painel" aria-labelledby="titulo-cv">
+    <h2 class="secao" id="titulo-cv">Compare com o seu currículo</h2>
+    <p>Envie seu currículo em PDF. A página lê sua experiência e o que você procura, e coloca as vagas
+       mais compatíveis no topo. <strong>Seu currículo não é enviado para este site:</strong>
+       a leitura acontece no seu navegador.</p>
+
+    <div class="linha">
+      <input class="campo" id="arquivo-cv" type="file" accept="application/pdf,.pdf" aria-label="Seu currículo em PDF">
+      <button class="principal" id="analisar" type="button">Analisar currículo</button>
+      <button class="secundario" id="limpar" type="button" hidden>Limpar</button>
+    </div>
+
+    <details id="opcao-ia">
+      <summary>Análise mais precisa com IA (opcional e gratuita)</summary>
+      <div class="chave">
+        <span class="pequeno">Use a <strong>sua</strong> chave grátis do Gemini
+          (<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">pegue aqui em 1 minuto</a>).
+          Com ela, a IA do Google lê o currículo e explica a nota de cada vaga. O currículo e a chave vão
+          <strong>só para o Google</strong>, nunca para este site.</span>
+        <input class="campo" id="chave-gemini" type="password" autocomplete="off" spellcheck="false"
+               placeholder="Cole sua chave do Gemini (opcional)" aria-label="Sua chave do Gemini">
+        <label class="pequeno"><input type="checkbox" id="lembrar-chave"> Lembrar a chave neste navegador</label>
+      </div>
+    </details>
+
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+
+    <div class="perfil" id="perfil" aria-live="polite">
+      <h3>O que entendemos do seu currículo</h3>
+      <dl id="perfil-dados"></dl>
+    </div>
+  </section>
+
   <div class="barra" role="search">
     <input id="busca" type="search" placeholder="Buscar por cargo, empresa, cidade, tecnologia…" aria-label="Buscar vagas">
     <select id="modelo" aria-label="Modelo de trabalho">
@@ -66,79 +134,321 @@
   <p class="contagem" id="contagem" aria-live="polite"></p>
 </header>
 
-<main id="lista"></main>
+<main class="largura" id="lista"></main>
 
-<p class="convite">
+<p class="largura convite">
   Quer receber vagas como estas para o <strong>seu</strong> currículo, de graça, no seu e-mail?
   <a id="link-modelo" href="#">Crie o seu Agente de Vagas</a>.
 </p>
 
-<script>
+<script type="module">
+  // ---------------------------------------------------------------------------
+  // Utilidades
+  // ---------------------------------------------------------------------------
+  const $ = (id) => document.getElementById(id);
   const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const linkSeguro = (u) => /^https?:\/\//i.test(u || "") ? u : "";
   const normal = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
+  const PDFJS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/";
+  const MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"];
+  const MAX_VAGAS_IA = 60;
+  const CHAVE_LOCAL = "agente-vagas:chave-gemini";
+
   // Link do repositório-modelo, deduzido do endereço do GitHub Pages
   const [dono] = location.hostname.split(".");
   const repo = location.pathname.split("/").filter(Boolean)[0];
   if (location.hostname.endsWith("github.io") && repo) {
-    document.getElementById("link-modelo").href = `https://github.com/${dono}/${repo}`;
+    $("link-modelo").href = `https://github.com/${dono}/${repo}`;
   }
 
-  let vagas = [];
+  let vagas = [];          // vagas publicadas
+  let compat = null;       // Map índice -> {score, motivo} depois de analisar o currículo
+  let modoIA = false;      // true = notas da IA; false = estimativa por palavras-chave
+
+  // ---------------------------------------------------------------------------
+  // Lista de vagas
+  // ---------------------------------------------------------------------------
+  function classeNota(n) { return n >= 75 ? "bom" : n >= 50 ? "medio" : "fraco"; }
 
   function desenhar() {
-    const termo = normal(document.getElementById("busca").value);
-    const modelo = document.getElementById("modelo").value;
-    const nivel = document.getElementById("nivel").value;
-    const filtradas = vagas.filter((v) =>
+    const termo = normal($("busca").value);
+    const modelo = $("modelo").value;
+    const nivel = $("nivel").value;
+    let filtradas = vagas.map((v, i) => ({ ...v, i })).filter((v) =>
       (!modelo || v.modelo === modelo) &&
       (!nivel || v.nivel === nivel) &&
       (!termo || normal([v.cargo, v.empresa, v.local_modelo, v.resumo].join(" ")).includes(termo)));
+    if (compat) filtradas.sort((a, b) => (compat.get(b.i)?.score ?? -1) - (compat.get(a.i)?.score ?? -1));
 
-    document.getElementById("contagem").textContent =
-      `${filtradas.length} de ${vagas.length} vaga(s)`;
+    $("contagem").textContent = `${filtradas.length} de ${vagas.length} vaga(s)` +
+      (compat ? " · ordenadas pela compatibilidade com o seu currículo" : "");
 
-    document.getElementById("lista").innerHTML = filtradas.length ? filtradas.map((v) => {
+    $("lista").innerHTML = filtradas.length ? filtradas.map((v) => {
       const link = linkSeguro(v.link);
       const data = v.data ? new Date(v.data).toLocaleDateString("pt-BR") : "";
+      const c = compat?.get(v.i);
+      const nota = c ? `<span class="nota ${classeNota(c.score)}" title="${modoIA ? "Nota da IA" : "Estimativa por palavras em comum"}">${c.score}% ${modoIA ? "compatível" : "estimado"}</span>` : "";
+      const motivo = c?.motivo ? `<p class="motivo"><span class="rotulo">Para você:</span> ${esc(c.motivo)}</p>` : "";
       return `<article class="vaga">
-        <h2>${esc(v.cargo)}</h2>
-        <div class="empresa">${esc(v.empresa)}</div>
-        <div class="etiquetas">
-          <span>${esc(v.local_modelo)}</span><span>Nível: ${esc(v.nivel)}</span>
-        </div>
+        <div class="cabeca"><div><h3>${esc(v.cargo)}</h3><div class="empresa">${esc(v.empresa)}</div></div>${nota}</div>
+        <div class="etiquetas"><span>${esc(v.local_modelo)}</span><span>Nível: ${esc(v.nivel)}</span></div>
         <p><span class="rotulo">Salário:</span> ${esc(v.salario)}</p>
         <p><span class="rotulo">Benefícios:</span> ${esc((v.beneficios || []).join(", "))}</p>
         <p>${esc(v.resumo)}</p>
+        ${motivo}
         <div class="rodape-vaga">
           <span class="data">Encontrada em ${esc(data)}</span>
           ${link ? `<a class="botao" href="${esc(link)}" target="_blank" rel="noopener noreferrer nofollow">Ver vaga e candidatar-se</a>` : ""}
         </div>
       </article>`;
-    }).join("") : `<p class="vazio">${vagas.length ? "Nenhuma vaga com esses filtros." : "Ainda não há vagas publicadas. A próxima busca acontece às 07:00 ou às 18:00."}</p>`;
+    }).join("") : `<p class="vazio">${vagas.length ? "Nenhuma vaga com esses filtros."
+        : "Ainda não há vagas publicadas. A próxima busca acontece às 07:00 ou às 18:00."}</p>`;
   }
+
+  // ---------------------------------------------------------------------------
+  // Leitura rápida (sem IA): tudo no navegador
+  // ---------------------------------------------------------------------------
+  const PALAVRAS_VAZIAS = new Set(("para com sem por pela pelo das dos nas nos uma umas uns que como mais "
+    + "muito entre sobre seus suas sua seu ser sera sao esta este isso essa esse area atividades atuar "
+    + "experiencia conhecimento conhecimentos vaga empresa trabalho forma bem dia ter sera nossa nosso "
+    + "voce desejavel requisitos responsavel apoio realizar acompanhar junto todos todas tambem").split(" "));
+
+  function palavras(texto) {
+    return new Set(normal(texto).split(/[^a-z0-9+#.]+/)
+      .map((p) => p.replace(/\.+$/, "")).filter((p) => p.length >= 3 && !PALAVRAS_VAZIAS.has(p)));
+  }
+
+  async function extrairTextoPdf(arquivo) {
+    const pdfjs = await import(PDFJS + "pdf.min.mjs");
+    pdfjs.GlobalWorkerOptions.workerSrc = PDFJS + "pdf.worker.min.mjs";
+    const pdf = await pdfjs.getDocument({ data: new Uint8Array(await arquivo.arrayBuffer()) }).promise;
+    let texto = "";
+    for (let p = 1; p <= Math.min(pdf.numPages, 10); p++) {
+      const pagina = await pdf.getPage(p);
+      const conteudo = await pagina.getTextContent();
+      texto += conteudo.items.map((it) => it.str + (it.hasEOL ? "\n" : " ")).join("") + "\n";
+    }
+    return texto;
+  }
+
+  function lerCurriculoLocal(texto) {
+    const t = normal(texto);
+    // Anos de experiência: frase explícita ou soma aproximada dos períodos "2019 - 2023 / atual"
+    let anos = null;
+    const explicito = t.match(/(\d{1,2})\+?\s*anos? de experiencia/);
+    if (explicito) anos = Number(explicito[1]);
+    else {
+      const agora = new Date().getFullYear();
+      let meses = 0;
+      for (const m of t.matchAll(/((?:19|20)\d{2})\s*(?:-|–|a|ate)\s*((?:19|20)\d{2}|atual|atualmente|presente|hoje)/g)) {
+        const ini = Number(m[1]);
+        const fim = /^\d/.test(m[2]) ? Number(m[2]) : agora;
+        if (fim >= ini && fim - ini < 40) meses += (fim - ini) * 12 || 6;
+      }
+      if (meses) anos = Math.round(meses / 12);
+    }
+    let nivel = "Não identificado";
+    if (/\b(estagi|estudante)/.test(t) && (anos ?? 0) < 1) nivel = "Estágio";
+    else if (/\bsenior\b|\bsr\b/.test(t) || (anos ?? 0) >= 6) nivel = "Sênior";
+    else if (/\bpleno\b/.test(t) || (anos ?? 0) >= 3) nivel = "Pleno";
+    else if (/\bjunior\b|\bjr\b/.test(t) || anos !== null) nivel = "Júnior";
+
+    // O que procura: seção "Objetivo" ou "Resumo"
+    const linhas = texto.split(/\n+/).map((l) => l.trim()).filter(Boolean);
+    const iObj = linhas.findIndex((l) => /^(objetivo|objetivos|resumo profissional|resumo|perfil profissional|sobre mim)\b/i.test(normal(l)));
+    let procura = "";
+    if (iObj < 0) {
+      const CARGO = /\b(analista|assistente|auxiliar|desenvolvedor|desenvolvedora|programador|engenheiro|engenheira|gerente|coordenador|coordenadora|supervisor|supervisora|especialista|tecnico|tecnica|consultor|consultora|designer|estagiario|estagiaria|atendente|vendedor|vendedora|administrador|administradora|operador|operadora|lider|diretor|diretora|cientista|arquiteto|arquiteta)\b/;
+      const cargos = [...new Set(linhas.filter((l) => l.length <= 80 && CARGO.test(normal(l)))
+        .map((l) => l.replace(/^\s*(cargo|fun[cç][aã]o|posi[cç][aã]o)\s*:\s*/i, "")
+                     .replace(/\s*[|•·–-]\s*\d.*$/, "").trim()))].slice(0, 3);
+      procura = cargos.length
+        ? `Pelo seu histórico, vagas como: ${cargos.join("; ")}`
+        : "Não encontramos uma seção de objetivo no currículo.";
+    }
+    if (iObj >= 0) {
+      const resto = linhas[iObj].replace(/^[^:]*:\s*/, "");
+      procura = (resto.length > 15 ? resto : linhas.slice(iObj + 1, iObj + 3).join(" ")).slice(0, 280);
+    }
+    return { anos, nivel, procura, palavras: palavras(texto) };
+  }
+
+  function compararLocal(perfil) {
+    const mapa = new Map();
+    vagas.forEach((v, i) => {
+      const doLocal = palavras(v.local_modelo + " sao paulo rio janeiro belo horizonte brasil remoto hibrido presencial");
+      const semLocal = (conj) => new Set([...conj].filter((p) => !doLocal.has(p)));
+      const doCargo = semLocal(palavras(v.cargo));
+      const daVaga = semLocal(palavras([v.cargo, v.resumo].join(" ")));
+      if (!daVaga.size) return mapa.set(i, { score: 0 });
+      let acertos = 0, acertosCargo = 0;
+      const comuns = [];
+      for (const p of daVaga) if (perfil.palavras.has(p)) { acertos++; if (comuns.length < 6) comuns.push(p); }
+      for (const p of doCargo) if (perfil.palavras.has(p)) acertosCargo++;
+      let score = Math.round(100 * (0.6 * acertos / daVaga.size + 0.4 * (doCargo.size ? acertosCargo / doCargo.size : 0)));
+      score = Math.max(0, Math.min(100, score));
+      const motivo = comuns.length ? `Termos em comum com o seu currículo: ${comuns.join(", ")}.` : "";
+      mapa.set(i, { score, motivo });
+    });
+    return mapa;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Análise com IA (chave do próprio visitante, chamada direto ao Google)
+  // ---------------------------------------------------------------------------
+  const SCHEMA = {
+    type: "OBJECT",
+    properties: {
+      nivel: { type: "STRING", description: "Estágio, Júnior, Pleno, Sênior, Especialista ou Gestão" },
+      anos_experiencia: { type: "INTEGER" },
+      area: { type: "STRING" },
+      experiencias: { type: "ARRAY", items: { type: "STRING" }, description: "Até 4 experiências principais, curtas" },
+      o_que_procura: { type: "STRING", description: "O que a pessoa procura (objetivo), em 1-2 frases" },
+      vagas: { type: "ARRAY", items: { type: "OBJECT", properties: {
+        indice: { type: "INTEGER" }, score: { type: "INTEGER" }, motivo: { type: "STRING" } },
+        required: ["indice", "score", "motivo"] } },
+    },
+    required: ["nivel", "anos_experiencia", "area", "experiencias", "o_que_procura", "vagas"],
+  };
+
+  function paraBase64(buffer) {
+    let binario = "";
+    const bytes = new Uint8Array(buffer);
+    for (let i = 0; i < bytes.length; i += 0x8000) binario += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    return btoa(binario);
+  }
+
+  async function analisarComIA(arquivo, chave) {
+    const lista = vagas.slice(0, MAX_VAGAS_IA).map((v, i) =>
+      `[${i}] ${v.cargo} | ${v.empresa} | ${v.local_modelo} | nível ${v.nivel} | ${v.resumo}`).join("\n");
+    const instrucoes = `Você é um recrutador brasileiro. Leia o currículo em PDF e:
+1) identifique nível, anos de experiência, área, principais experiências e o que a pessoa procura;
+2) dê a cada vaga da lista abaixo uma nota de compatibilidade de 0 a 100 (cargo, nível, habilidades,
+local) e um motivo curto em português, falando diretamente com a pessoa ("você...").
+Responda para TODAS as vagas, usando o número entre colchetes como "indice".
+
+VAGAS:
+${lista}`;
+    const corpo = {
+      contents: [{ parts: [
+        { inlineData: { mimeType: "application/pdf", data: paraBase64(await arquivo.arrayBuffer()) } },
+        { text: instrucoes } ] }],
+      generationConfig: { responseMimeType: "application/json", responseSchema: SCHEMA, temperature: 0.2 },
+    };
+    let ultimoErro = "";
+    for (const modelo of MODELOS_GEMINI) {
+      const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
+        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
+        body: JSON.stringify(corpo),
+      });
+      const dados = await resp.json().catch(() => ({}));
+      if (resp.status === 404) { ultimoErro = dados.error?.message || "modelo indisponível"; continue; }
+      if (!resp.ok) {
+        const msg = dados.error?.message || `erro ${resp.status}`;
+        if (resp.status === 400 && /api key/i.test(msg)) throw new Error("A chave do Gemini não é válida. Confira e cole de novo.");
+        if (resp.status === 429) throw new Error("Limite gratuito do Gemini atingido. Tente de novo em alguns minutos.");
+        throw new Error(msg);
+      }
+      const texto = dados.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
+      return JSON.parse(texto);
+    }
+    throw new Error(ultimoErro || "Nenhum modelo do Gemini disponível.");
+  }
+
+  // ---------------------------------------------------------------------------
+  // Fluxo da análise
+  // ---------------------------------------------------------------------------
+  function mostrarPerfil(itens) {
+    $("perfil-dados").innerHTML = itens.filter(([, v]) => v !== undefined && v !== null && v !== "")
+      .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+    $("perfil").style.display = "block";
+  }
+
+  function status(texto, erro = false) {
+    $("status").textContent = texto;
+    $("status").className = "status" + (erro ? " erro" : "");
+  }
+
+  async function analisar() {
+    const arquivo = $("arquivo-cv").files[0];
+    if (!arquivo) return status("Escolha o seu currículo em PDF primeiro.", true);
+    if (arquivo.size > 15 * 1024 * 1024) return status("Arquivo muito grande (máximo 15 MB).", true);
+    if (!vagas.length) return status("Ainda não há vagas publicadas para comparar.", true);
+
+    const chave = $("chave-gemini").value.trim();
+    if ($("lembrar-chave").checked && chave) localStorage.setItem(CHAVE_LOCAL, chave);
+    else localStorage.removeItem(CHAVE_LOCAL);
+
+    $("analisar").disabled = true;
+    try {
+      if (chave) {
+        status("A IA está lendo o seu currículo e comparando com as vagas… (até 1 minuto)");
+        const r = await analisarComIA(arquivo, chave);
+        compat = new Map();
+        modoIA = true;
+        for (const v of r.vagas || []) {
+          if (Number.isInteger(v.indice) && v.indice >= 0 && v.indice < vagas.length) {
+            compat.set(v.indice, { score: Math.max(0, Math.min(100, Math.round(v.score))), motivo: v.motivo });
+          }
+        }
+        mostrarPerfil([["Nível", r.nivel], ["Experiência", `${r.anos_experiencia} ano(s)`], ["Área", r.area],
+          ["Principais experiências", (r.experiencias || []).join(" · ")], ["O que você procura", r.o_que_procura]]);
+        status("Pronto! Análise feita pela IA. As vagas mais compatíveis estão no topo.");
+      } else {
+        status("Lendo o seu currículo no seu navegador…");
+        const perfil = lerCurriculoLocal(await extrairTextoPdf(arquivo));
+        if (perfil.palavras.size < 20) {
+          throw new Error("Não conseguimos ler o texto deste PDF (pode ser uma imagem escaneada). Tente a análise com IA.");
+        }
+        compat = compararLocal(perfil);
+        modoIA = false;
+        mostrarPerfil([["Nível estimado", perfil.nivel],
+          ["Experiência", perfil.anos !== null ? `cerca de ${perfil.anos} ano(s)` : "não identificada"],
+          ["O que você procura", perfil.procura]]);
+        status("Pronto! Leitura rápida feita no seu navegador. Para notas mais precisas e o motivo de cada vaga, use a análise com IA.");
+      }
+      $("limpar").hidden = false;
+      desenhar();
+      $("lista").scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (e) {
+      status(e.message || "Não foi possível analisar o currículo.", true);
+    } finally {
+      $("analisar").disabled = false;
+    }
+  }
+
+  function limpar() {
+    compat = null;
+    $("arquivo-cv").value = "";
+    $("perfil").style.display = "none";
+    $("limpar").hidden = true;
+    status("");
+    desenhar();
+  }
+
+  // ---------------------------------------------------------------------------
+  // Início
+  // ---------------------------------------------------------------------------
+  const chaveSalva = localStorage.getItem(CHAVE_LOCAL);
+  if (chaveSalva) { $("chave-gemini").value = chaveSalva; $("lembrar-chave").checked = true; $("opcao-ia").open = true; }
+
+  $("analisar").addEventListener("click", analisar);
+  $("limpar").addEventListener("click", limpar);
+  ["busca", "modelo", "nivel"].forEach((id) => $(id).addEventListener("input", desenhar));
 
   fetch("vagas.json", { cache: "no-store" })
     .then((r) => r.json())
     .then((dados) => {
       vagas = (dados.vagas || []).slice().reverse();  // mais novas primeiro
       const quando = dados.atualizado_em ? new Date(dados.atualizado_em).toLocaleString("pt-BR") : "—";
-      document.getElementById("atualizado").textContent =
-        `Atualizado automaticamente duas vezes por dia · última atualização: ${quando}`;
+      $("atualizado").textContent = `Atualizado automaticamente duas vezes por dia · última atualização: ${quando}`;
       const niveis = [...new Set(vagas.map((v) => v.nivel).filter(Boolean))].sort();
-      document.getElementById("nivel").insertAdjacentHTML("beforeend",
-        niveis.map((n) => `<option>${esc(n)}</option>`).join(""));
+      $("nivel").insertAdjacentHTML("beforeend", niveis.map((n) => `<option>${esc(n)}</option>`).join(""));
       desenhar();
     })
-    .catch(() => {
-      document.getElementById("atualizado").textContent = "Ainda não há vagas publicadas.";
-      desenhar();
-    });
-
-  ["busca", "modelo", "nivel"].forEach((id) =>
-    document.getElementById(id).addEventListener("input", desenhar));
+    .catch(() => { $("atualizado").textContent = "Ainda não há vagas publicadas."; desenhar(); });
 </script>
 </body>
 </html>
