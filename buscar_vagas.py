@@ -536,6 +536,7 @@ def limpar_texto(texto: str) -> str:
     """Tira HTML e junta as linhas; itens de lista sem pontuação ganham ';' no fim."""
     texto = re.sub(r"<\s*(br|/p|/li|/h\d|/div)\s*/?>", "\n", texto or "", flags=re.I)
     texto = re.sub(r"&nbsp;?", " ", texto, flags=re.I)
+    texto = re.sub(r"[ --]", "; ", texto)  # caracteres de controle
     texto = html.unescape(re.sub(r"<[^>]+>", " ", texto))
     texto = re.sub(r"[-�•●▪·]", "; ", texto)  # marcadores do Word
     texto = re.sub(r"([A-ZÀ-Ú&]{2,})([A-ZÀ-Ú][a-zà-ú]{2,})", r"\1 \2", texto)
