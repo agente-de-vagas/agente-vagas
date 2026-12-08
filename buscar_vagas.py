@@ -535,8 +535,11 @@ def converter_gupy(g: dict) -> dict:
 def limpar_texto(texto: str) -> str:
     """Tira HTML e junta as linhas; itens de lista sem pontuação ganham ';' no fim."""
     texto = re.sub(r"<\s*(br|/p|/li|/h\d|/div)\s*/?>", "\n", texto or "", flags=re.I)
+    texto = re.sub(r"&nbsp;?", " ", texto, flags=re.I)
     texto = html.unescape(re.sub(r"<[^>]+>", " ", texto))
     texto = re.sub(r"[-�•●▪·]", "; ", texto)  # marcadores do Word
+    texto = re.sub(r"([A-ZÀ-Ú&]{2,})([A-ZÀ-Ú][a-zà-ú]{2,})", r"\1 \2", texto)
+    texto = re.sub(r"([a-zà-ú])([A-ZÀ-Ú][a-zà-ú]{2,})", r"\1 \2", texto)
     linhas = [re.sub(r"\s+", " ", l).strip() for l in texto.splitlines()]
     linhas = [l for l in linhas if l]
     return " ".join(l if re.search(r"[.;:!?]$", l) else l + ";" for l in linhas)
@@ -567,6 +570,15 @@ def resumo_simples(vaga: dict) -> AnaliseVaga:
     m = (re.search(r"Responsabilidades e atribui[cç][oõ]es", texto)
          or re.search(r"(Responsabilidades|Atribui[cç][oõ]es|Principais atividades|O que voc[eê] (vai|ir[aá]) fazer)\s*:", texto, re.I))
     corpo = texto[m.end():] if m and m.end() < len(texto) - 80 else texto
+    if not m:
+        # Sem seção "Responsabilidades": começa na primeira frase que fala do trabalho,
+        # pulando a apresentação da empresa ("Somos uma empresa...").
+        frases = re.split(r"(?<=[.!?;])\s+", texto)
+        trabalho = re.compile(r"\b(voc[eê] (vai|ir[aá]|ser[aá])|atuar[aá]?|respons[aá]vel|realizar|apoiar|executar|"
+                              r"auxiliar|buscamos|procuramos|estamos (em busca|procurando|contratando)|"
+                              r"principais atividades|desafio)\b", re.I)
+        inicio = next((i for i, f in enumerate(frases) if trabalho.search(f)), 0)
+        corpo = " ".join(frases[inicio:])
     corpo = re.split(r"Requisitos e qualifica[cç][oõ]es", corpo)[0]
     # tira títulos soltos do começo ("Responsabilidades:", "Principais atividades")
     corpo = re.sub(r"^\W*((responsabilidades|principais atividades|atividades|atribui[cç][oõ]es)\s*:?\s*)+",

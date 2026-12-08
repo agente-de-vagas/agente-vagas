@@ -99,11 +99,29 @@
   /* ---------- Barra de filtros (fixa ao rolar) ---------- */
   .filtros { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--fundo) 88%, transparent);
              backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 12px 0 8px; border-bottom: 1px solid transparent; }
-  .barra { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .barra { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 8px; align-items: stretch; }
+  .barra > [hidden] { display: none; }
   .barra input[type=search], .barra select { background: var(--cartao); border: 1px solid var(--borda);
                                              border-radius: 10px; padding: 10px 12px; }
-  .barra input[type=search] { flex: 1 1 240px; min-width: 0; }
-  .barra label.marcar { display: flex; align-items: center; gap: 6px; color: var(--suave); font-size: 14px; white-space: nowrap; cursor: pointer; }
+  .barra input[type=search] { grid-column: 1 / -1; min-width: 0; }
+  .barra select { min-width: 0; text-overflow: ellipsis; }
+  .barra label.marcar { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--texto); font-size: 14px;
+                        white-space: nowrap; cursor: pointer; background: var(--cartao); border: 1px solid var(--borda);
+                        border-radius: 10px; padding: 10px 12px; }
+  @media (max-width: 640px) {
+    .filtros { position: static; }                 /* no celular a barra não fica grudada ocupando a tela */
+    .barra { grid-template-columns: 1fr 1fr; }
+    .barra label.marcar { grid-column: 1 / -1; }
+    .hero { padding: 36px 0 88px; }
+    .painel { padding: 18px 16px; }
+    .largura .vaga { padding: 16px; }
+    .vaga .rodape-vaga { flex-direction: column; align-items: stretch; gap: 10px; }
+    .vaga .rodape-vaga a.botao { text-align: center; white-space: nowrap; padding: 11px 16px; }
+    .soltar > button { flex: 1 1 100%; }
+    .soltar input[type=file] { flex-basis: 100%; }
+    .acoes .btn { flex: 1 1 100%; justify-content: center; }
+    .vaga .logo { width: 40px; height: 40px; font-size: 16px; }
+  }
   .barra input[type=checkbox] { width: 16px; height: 16px; margin: 0; accent-color: var(--destaque); }
   .contagem { color: var(--suave); font-size: 13px; margin: 8px 0 0; }
 
@@ -167,7 +185,7 @@
   <div class="largura">
     <p class="eyebrow"><i aria-hidden="true"></i> <span id="atualizado">Atualizado todo dia às 07h e 18h</span></p>
     <h1>Vagas novas todos os dias, num só lugar</h1>
-    <p class="sub">Reunimos vagas da Gupy, LinkedIn, Catho e outros sites, com salário, benefícios e nível resumidos para você.</p>
+    <p class="sub">Reunimos vagas da Gupy e de outros sites de emprego, com salário, benefícios e nível resumidos para você.</p>
     <div class="acoes">
       <a class="btn btn-branco" href="#titulo-cv">📄 Comparar com meu currículo</a>
       <a class="btn btn-vidro" href="#lista">Ver vagas ↓</a>
@@ -300,6 +318,25 @@
   }
   const inicial = (nome) => (String(nome || "?").trim()[0] || "?").toUpperCase();
 
+  // "ASSISTENTE ADMINISTRATIVO - SÃO PAULO" -> "Assistente Administrativo - São Paulo"
+  const MINUSCULAS = new Set(["de", "da", "do", "das", "dos", "e", "em", "para", "com", "na", "no", "a", "o", "ou"]);
+  const SIGLAS = new Set(["pcd", "sp", "rj", "mg", "rs", "pr", "sc", "ba", "df", "go", "pe", "ce", "es", "ti", "rh", "sac",
+                          "ii", "iii", "iv", "bko", "erp", "crm", "ltda", "sa", "me", "epp", "ia", "bi", "ux", "ui", "qa"]);
+  function semCaixaAlta(texto) {
+    const t = String(texto || "");
+    const letras = t.replace(/[^A-Za-zÀ-ÿ]/g, "");
+    const maiusculas = letras.replace(/[^A-ZÀ-Þ]/g, "").length;
+    if (letras.length < 6 || maiusculas / letras.length < 0.75) return t;   // já está normal
+    return t.toLowerCase().split(/([\s\-\/()|]+)/).map((p, i) => {
+      const nua = p.replace(/[^a-zà-ÿ]/g, "");
+      if (!nua) return p;
+      if (SIGLAS.has(nua)) return p.toUpperCase();
+      if (nua === "i") return p.toUpperCase();
+      if (i > 0 && MINUSCULAS.has(nua)) return p;
+      return p.replace(/[a-zà-ÿ]/, (c) => c.toUpperCase());
+    }).join("");
+  }
+
   const POR_PAGINA = 20;
   let limite = POR_PAGINA;
 
@@ -350,10 +387,10 @@
       return `<article class="vaga">
         <div class="cabeca">
           <div class="logo" style="background:${corDaEmpresa(v.empresa)}" aria-hidden="true">${esc(inicial(v.empresa))}</div>
-          <div class="titulos"><h3>${esc(v.cargo)}${selo}</h3><div class="empresa">${esc(v.empresa)}</div></div>
+          <div class="titulos"><h3>${esc(semCaixaAlta(v.cargo))}${selo}</h3><div class="empresa">${esc(semCaixaAlta(v.empresa))}</div></div>
           ${nota}
         </div>
-        <div class="meta"><span>📍 ${esc(v.local_modelo)}</span><span>📈 ${esc(v.nivel)}</span>${salario}</div>
+        <div class="meta"><span>📍 ${esc(v.local_modelo)}</span>${v.nivel && !/n[aã]o informad/i.test(v.nivel) ? `<span>📈 ${esc(v.nivel)}</span>` : ""}${salario}</div>
         <p class="resumo">${esc(v.resumo)}</p>
         ${chips ? `<ul class="beneficios" aria-label="Benefícios">${chips}</ul>` : ""}
         <div class="rodape-vaga">
