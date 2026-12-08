@@ -1,5 +1,63 @@
 {
  "repositorio": "Asley-KRR/agente-vagas",
- "atualizado_em": "2026-12-07T21:02-03:00",
- "vagas": []
+ "atualizado_em": "2026-12-07T21:05-03:00",
+ "vagas": [
+  {
+   "data": "2026-12-07T21:05-03:00",
+   "cargo": "Analista de backoffice comercial | farming",
+   "empresa": "PlayHub",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "O analista de backoffice comercial apoiará a gestão de pequenas contas, acompanhando indicadores via dashboards, elaborando relatórios, conduzindo campanhas comerciais e organizando processos administrativos e operacionais para garantir a eficiência da área.",
+   "link": "https://br.linkedin.com/jobs/view/analista-de-backoffice-comercial-farming-at-playhub-4496685759?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-07T21:05-03:00",
+   "cargo": "Analista de Planejamento de Operações - Real States",
+   "empresa": "Turbi",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde SulAmérica",
+    "Wellhub ou Totalpass",
+    "TurbiFree de R$ 1.000 por mês",
+    "30 dias de recesso remunerado",
+    "Day Off no aniversário",
+    "Licença maternidade estendida",
+    "Licença paternidade",
+    "Bônus atrelado a metas"
+   ],
+   "resumo": "A vaga exige um Analista de Planejamento de Operações para atuar de forma híbrida em São Paulo, focado na gestão de indicadores, contratos de serviços terceirizados, suporte a controle orçamentário e estruturação de processos administrativos e de manutenção.",
+   "link": "https://www.jobijoba.com.br/oferta/97/b349603e79a7abfb950dd978e292c2e8?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-07T21:05-03:00",
+   "cargo": "Analista Pleno | Back Office Consignado/Gestão Corbans",
+   "empresa": "Safra",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "R$ 67 mil a R$ 112 mil por ano",
+   "beneficios": [
+    "Vale Refeição e Vale Alimentação",
+    "Vale Transporte",
+    "Convênio médico e odontológico",
+    "Seguro de Vida",
+    "Condições especiais em nossos produtos financeiros",
+    "Auxílio Creche / Babá",
+    "Incentivo educacional",
+    "Totalpass",
+    "J. Safra Clube"
+   ],
+   "resumo": "O profissional será responsável pelo acompanhamento de comissões, tratativas regulatórias de crédito consignado e controle de qualidade de correspondentes bancários. Requer ensino superior completo, Excel indispensável e disponibilidade para trabalho presencial na Av. Paulista.",
+   "link": "https://www.jobleads.com/br/job/analista-pleno-back-office-consignado-gestao-corbans--sao-paulo--e512bf4397fb4c6899dd535fc84eff53c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  }
+ ]
 }
