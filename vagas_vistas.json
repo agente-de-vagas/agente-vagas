@@ -1,6 +1,6 @@
 {
   "repositorio": "Asley-KRR/agente-vagas",
-  "atualizado_em": "2026-12-07T21:05:55-03:00",
+  "atualizado_em": "2026-12-07T21:17:22-03:00",
   "job_ids": [
     "e3480d4027d01a9335e0",
     "feeef7315a99ae313f91",
@@ -49,7 +49,22 @@
     "ab0d1ca5d8c319dc7906",
     "f1d8ed3208b281904a65",
     "be621923c6d2aff4eed3",
-    "a100417e30beb4046b0c"
+    "a100417e30beb4046b0c",
+    "87860a0bd6bfeaf957f2",
+    "1d568a0a5b4ba02b834c",
+    "9a2ca1f08c5a20ed78f6",
+    "a7b7e698b3b1dfc4bc95",
+    "5e6dbe4667fa674d4c59",
+    "dff6c4c8a84510c7e366",
+    "d798f6e4f80e1f4c2625",
+    "d191da4b444fb4ca99a3",
+    "d7a896bcaa2c31e4f629",
+    "820526ea059d3116ebc5",
+    "0546d6283b07a02b9d7b",
+    "93d20d498f6c11da6d19",
+    "da76690fadc18b77c799",
+    "ed239047934c642dd1be",
+    "aea356161951c558325a"
   ],
   "chaves": [
     "f2ae32f3c51cb494ea33",
@@ -99,6 +114,21 @@
     "938972867a717746ab98",
     "317578287b9f81902f64",
     "77f3942b48b2d1a310dd",
-    "bfbe3753dbeb9794aacc"
+    "bfbe3753dbeb9794aacc",
+    "fd2e1ed70379ded09728",
+    "80b3f8292a27039730ed",
+    "a86446ea67380ea66c8f",
+    "246be46f2eb798cebd2c",
+    "966ea76aa90d0e879cb2",
+    "af9ff9871501460e6fb8",
+    "527821821480d84cfdcc",
+    "fc5970a9cf86aca3aee8",
+    "222a7c204a7cb7eec692",
+    "f4cb59c638031789848e",
+    "2e350bc2565811b39286",
+    "577d0d15e2e4cabe68c3",
+    "b994434204e65bdb523b",
+    "661d5f2369651178e3bd",
+    "1813abca4ee3e8414ca2"
   ]
 }
