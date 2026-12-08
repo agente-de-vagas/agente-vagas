@@ -92,7 +92,8 @@ REPOSITORIO = os.environ.get("GITHUB_REPOSITORY", "local")
 
 # Valores usados quando um campo não existe em filtros.json
 FILTROS_PADRAO = {
-    "termos_busca": [],                 # vazio = usa os cargos sugeridos pela IA
+    "usar_curriculo_na_busca": True,    # True = busca também os cargos que a IA tirou do currículo
+    "termos_busca": [],                 # cargos extras; vazio + currículo ligado = só os da IA
     "localizacoes": ["Brasil"],
     "nota_minima": 75,
     "niveis_aceitos": "auto",           # "auto" = seu nível + o nível acima
@@ -711,12 +712,20 @@ def main() -> int:
     log_privado(f"Níveis de vaga aceitos: {', '.join(sorted(aceitos))}")
 
     # 2) Busca
-    termos = filtros["termos_busca"] or avaliacao.cargos_sugeridos[:3]
+    termos: list[str] = []
+    if filtros["usar_curriculo_na_busca"] or not filtros["termos_busca"]:
+        termos += avaliacao.cargos_sugeridos[:3]
+    termos += filtros["termos_busca"]
+    termos = list(dict.fromkeys(t.strip() for t in termos if t and t.strip()))  # sem repetir
     consultas = [f"{t} {l}".strip() for t in termos for l in filtros["localizacoes"] or [""]]
-    if len(consultas) > filtros["limite_buscas_por_execucao"]:
-        log(f"AVISO: {len(consultas)} combinações termo x local; usando só as "
-            f"{filtros['limite_buscas_por_execucao']} primeiras (limite_buscas_por_execucao).")
-        consultas = consultas[:filtros["limite_buscas_por_execucao"]]
+    limite = max(1, int(filtros["limite_buscas_por_execucao"]))
+    if len(consultas) > limite:
+        # Rodízio: a cada 12 h pega o próximo bloco de buscas, assim todos os cargos
+        # são pesquisados ao longo dos dias sem gastar mais da cota da SerpApi.
+        turno = int(time.time() // (12 * 3600))
+        inicio = (turno * limite) % len(consultas)
+        consultas = [consultas[(inicio + k) % len(consultas)] for k in range(limite)]
+        log(f"Rodízio: {len(termos)} cargo(s) no total; esta execução pesquisa {limite} combinação(ões).")
     log_privado(f"Buscando: {consultas}")
     log(f"{len(consultas)} busca(s) nesta execução.")
 

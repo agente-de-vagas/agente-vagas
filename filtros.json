@@ -1,7 +1,13 @@
 {
   "_ajuda": "Edite os valores abaixo. A explicação de cada campo está no README.md.",
 
-  "termos_busca": [],
+  "usar_curriculo_na_busca": false,
+  "termos_busca": [
+    "assistente administrativo", "auxiliar administrativo", "analista administrativo",
+    "backoffice", "recepcionista", "atendimento ao cliente", "assistente financeiro",
+    "assistente de RH", "assistente comercial", "assistente de marketing",
+    "auxiliar de logística", "suporte técnico", "analista de dados", "estágio", "jovem aprendiz"
+  ],
   "localizacoes": ["São Paulo SP", "remoto"],
 
   "nota_minima": 75,

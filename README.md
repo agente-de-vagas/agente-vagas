@@ -41,7 +41,8 @@ O arquivo `perfil.txt` que está no repositório é **só um modelo** em branco.
 
 | Campo | O que faz | Exemplo |
 |---|---|---|
-| `termos_busca` | Cargos a pesquisar. **Se ficar vazio `[]`, usa os cargos sugeridos pela IA.** | `["Analista de Dados"]` |
+| `usar_curriculo_na_busca` | `true` = também busca os cargos que a IA tirou do seu currículo. `false` = busca só a lista `termos_busca`, para ver vagas além do seu cargo atual. | `false` |
+| `termos_busca` | Cargos a pesquisar. Se houver mais buscas que o limite, o robô faz **rodízio**: a cada execução pesquisa o próximo grupo, sem gastar mais da cota. Se ficar vazio `[]`, usa os cargos sugeridos pela IA. | `["Analista de Dados"]` |
 | `localizacoes` | Cada termo é combinado com cada local | `["Campinas SP", "remoto"]` |
 | `nota_minima` | Nota mínima para a vaga ir para o e-mail e para a página | `75` |
 | `niveis_aceitos` | `"auto"` aceita o seu nível e o nível acima. Também pode ser uma lista fixa. | `["junior", "pleno"]` |
