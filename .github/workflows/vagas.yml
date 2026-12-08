@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write           # commitar vagas_vistas.json e docs/vagas.json
   pages: write              # atualizar a página pública
+  issues: write             # criar o aviso de vagas (o GitHub manda por e-mail)
 
 concurrency:
   group: agente-vagas       # nunca roda duas execuções ao mesmo tempo
@@ -59,6 +60,7 @@ jobs:
           EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
           PERFIL: ${{ secrets.PERFIL }}
           CURRICULO_SENHA: ${{ secrets.CURRICULO_SENHA }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python buscar_vagas.py
 
       - name: Salvar memória e página (commit automático)

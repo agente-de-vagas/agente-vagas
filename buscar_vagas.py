@@ -620,6 +620,54 @@ def montar_texto(aprovadas: list[AnaliseVaga]) -> str:
         for v in aprovadas)
 
 
+def _texto_seguro(texto: str) -> str:
+    """Evita que texto vindo das vagas marque pessoas (@fulano) ou quebre o Markdown."""
+    return (texto or "").replace("@", "@​").replace("|", "/").replace("\n", " ").strip()
+
+
+def avisar_pelo_github(aprovadas: list[AnaliseVaga]) -> bool:
+    """Cria uma issue com as vagas aprovadas. O GitHub envia e-mail para quem
+    acompanha o repositório (o dono, por padrão). Sem senha nem configuração.
+    Como o repositório é público, a issue leva só dados da vaga: nada de nota,
+    motivo do match ou do seu perfil. Avisos antigos são fechados."""
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not token or REPOSITORIO == "local":
+        return False
+    api = f"https://api.github.com/repos/{REPOSITORIO}"
+    cab = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+
+    linhas = []
+    for v in aprovadas:
+        link = f"[Candidatar-se]({v.link})" if link_seguro(v.link) else "link indisponível"
+        linhas.append(
+            f"### {_texto_seguro(v.cargo)} — {_texto_seguro(v.empresa)}\n"
+            f"- **Local:** {_texto_seguro(v.local_modelo)} · **Nível:** "
+            f"{NOMES_NIVEIS[v.nivel_vaga.value]}\n"
+            f"- **Salário:** {_texto_seguro(v.salario)}\n"
+            f"- **Benefícios:** {_texto_seguro(', '.join(v.beneficios))}\n"
+            f"- {_texto_seguro(v.resumo_descricao)}\n"
+            f"- 👉 {link}\n")
+    pagina = f"https://{REPOSITORIO.split('/')[0].lower()}.github.io/{REPOSITORIO.split('/')[1]}/"
+    corpo = (f"O agente encontrou **{len(aprovadas)} vaga(s) nova(s)** que combinam com o seu "
+             f"currículo.\n\n" + "\n".join(linhas) +
+             f"\n---\nTodas as vagas: {pagina}\n")[:60000]
+    data = datetime.now(FUSO_BRASILIA).strftime("%d/%m %H:%M")
+    try:
+        antigas = requests.get(f"{api}/issues", headers=cab, timeout=30,
+                               params={"labels": "vagas", "state": "open", "per_page": 50}).json()
+        resp = requests.post(f"{api}/issues", headers=cab, timeout=30, json={
+            "title": f"🔎 {len(aprovadas)} vaga(s) nova(s) para você — {data}",
+            "body": corpo, "labels": ["vagas"]})
+        resp.raise_for_status()
+        for issue in antigas if isinstance(antigas, list) else []:
+            requests.patch(f"{api}/issues/{issue['number']}", headers=cab, timeout=30,
+                           json={"state": "closed", "state_reason": "completed"})
+        return True
+    except (requests.RequestException, ValueError, KeyError) as e:
+        log(f"AVISO: não consegui criar o aviso no GitHub ({type(e).__name__}).")
+        return False
+
+
 def enviar_email(aprovadas: list[AnaliseVaga], avaliacao: AvaliacaoCurriculo, nota_minima: int,
                  usuario: str, senha: str, destino: str) -> None:
     destinatarios = [d.strip() for d in destino.split(",") if d.strip()]
@@ -790,8 +838,11 @@ def main() -> int:
     elif dry_run:
         log("DRY_RUN: e-mail NÃO enviado. Conteúdo:\n" + montar_texto(lista))
     elif not email_ligado:
-        log(f"{len(lista)} vaga(s) aprovada(s). E-mail não configurado "
-            "(faltam GMAIL_USER/GMAIL_APP_PASSWORD): publicando só na página.")
+        # Jeito fácil: o GitHub cria um aviso (issue) e manda e-mail ao dono do repositório.
+        if avisar_pelo_github(lista):
+            log(f"{len(lista)} vaga(s) aprovada(s): aviso criado no GitHub (chega no seu e-mail).")
+        else:
+            log(f"{len(lista)} vaga(s) aprovada(s). Sem e-mail configurado: publicando só na página.")
         for _, vaga in aprovadas:
             marcar_vista(vistas, vaga)
     else:
