@@ -286,7 +286,7 @@
   // Utilidades
   // ---------------------------------------------------------------------------
   const $ = (id) => document.getElementById(id);
-  const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) =>
+  const esc = (t) => String(t ?? "").replace(/\s*[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\ue000-\uf8ff\ufffd]\s*/g, "; ").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const linkSeguro = (u) => /^https?:\/\//i.test(u || "") ? u : "";
   const normal = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

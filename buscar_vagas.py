@@ -584,7 +584,7 @@ def resumo_simples(vaga: dict) -> AnaliseVaga:
     # tira títulos soltos do começo ("Responsabilidades:", "Principais atividades")
     corpo = re.sub(r"^\W*((responsabilidades|principais atividades|atividades|atribui[cç][oõ]es)\s*:?\s*)+",
                    "", corpo, flags=re.I).strip()
-    corpo = re.sub(r"([.;:])(?=[A-ZÀ-Ú])", r" ", corpo)  # espaço que some entre itens
+    corpo = re.sub(r"([.;:])(?=[A-ZÀ-Ú])", r"\1 ", corpo)  # espaço que some entre itens
     corpo = corpo.strip(" ;")
     resumo = corpo[:320]
     if len(corpo) > 320:
@@ -806,6 +806,13 @@ def enviar_email(aprovadas: list[AnaliseVaga], avaliacao: AvaliacaoCurriculo, no
 # 6) PÁGINA PÚBLICA (GitHub Pages: docs/index.html lê docs/vagas.json)
 # =============================================================================
 
+def texto_limpo(texto: str) -> str:
+    """Tira caracteres invisíveis/quebrados que alguns anúncios trazem."""
+    texto = re.sub(r"\s*[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\ue000-\uf8ff\ufffd]\s*", "; ", texto or "")
+    texto = re.sub(r"(;\s*){2,}", "; ", texto)
+    return re.sub(r"\s+", " ", texto).strip(" ;")
+
+
 def atualizar_pagina_publica(analisadas: list[AnaliseVaga]) -> None:
     """Acrescenta TODAS as vagas analisadas ao docs/vagas.json, que a página pública lê
     (a nota mínima vale só para o seu e-mail; a vitrine mostra tudo o que foi encontrado).
@@ -828,10 +835,11 @@ def atualizar_pagina_publica(analisadas: list[AnaliseVaga]) -> None:
             continue
         ja_na_pagina.add(chave)
         historico.append({
-            "data": agora.isoformat(timespec="minutes"), "cargo": v.cargo, "empresa": v.empresa,
-            "local_modelo": v.local_modelo, "modelo": v.modelo_trabalho.value,
-            "nivel": NOMES_NIVEIS[v.nivel_vaga.value], "salario": v.salario,
-            "beneficios": v.beneficios, "resumo": v.resumo_descricao,
+            "data": agora.isoformat(timespec="minutes"), "cargo": texto_limpo(v.cargo),
+            "empresa": texto_limpo(v.empresa), "local_modelo": texto_limpo(v.local_modelo),
+            "modelo": v.modelo_trabalho.value, "nivel": NOMES_NIVEIS[v.nivel_vaga.value],
+            "salario": texto_limpo(v.salario), "beneficios": [texto_limpo(b) for b in v.beneficios],
+            "resumo": texto_limpo(v.resumo_descricao),
             "link": v.link if link_seguro(v.link) else "",
         })
 
