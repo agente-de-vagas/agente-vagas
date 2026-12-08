@@ -213,6 +213,12 @@
   <div class="largura">
     <div class="barra" role="search">
       <input id="busca" type="search" placeholder="🔍  Buscar cargo, empresa, cidade, tecnologia…" aria-label="Buscar vagas">
+      <select id="estado" aria-label="Estado">
+        <option value="">Todos os estados</option>
+      </select>
+      <select id="cidade" aria-label="Cidade" hidden>
+        <option value="">Todas as cidades</option>
+      </select>
       <select id="modelo" aria-label="Modelo de trabalho">
         <option value="">Todos os modelos</option>
         <option value="remoto">Remoto</option>
@@ -307,11 +313,15 @@
     const termo = normal($("busca").value);
     const modelo = $("modelo").value;
     const nivel = $("nivel").value;
+    const estado = $("estado").value;
+    const cidade = $("cidade").value;
     const soSalario = $("so-salario").checked;
     const ordem = $("ordem").value;
     let filtradas = vagas.map((v, i) => ({ ...v, i })).filter((v) =>
       (!modelo || v.modelo === modelo) &&
       (!nivel || v.nivel === nivel) &&
+      (!estado || v._uf === estado) &&
+      (!cidade || v._cidade === cidade) &&
       (!soSalario || temSalario(v)) &&
       (!termo || normal([v.cargo, v.empresa, v.local_modelo, v.resumo].join(" ")).includes(termo)));
     if (ordem === "compat" && compat) {
@@ -588,6 +598,48 @@
     }
   }
 
+  // ---------------------------------------------------------------------------
+  // Região: tira estado (UF) e cidade do texto "Cidade/UF – Modelo"
+  // ---------------------------------------------------------------------------
+  const ESTADOS = { AC: "Acre", AL: "Alagoas", AP: "Amapá", AM: "Amazonas", BA: "Bahia", CE: "Ceará",
+    DF: "Distrito Federal", ES: "Espírito Santo", GO: "Goiás", MA: "Maranhão", MT: "Mato Grosso",
+    MS: "Mato Grosso do Sul", MG: "Minas Gerais", PA: "Pará", PB: "Paraíba", PR: "Paraná", PE: "Pernambuco",
+    PI: "Piauí", RJ: "Rio de Janeiro", RN: "Rio Grande do Norte", RS: "Rio Grande do Sul", RO: "Rondônia",
+    RR: "Roraima", SC: "Santa Catarina", SP: "São Paulo", SE: "Sergipe", TO: "Tocantins" };
+  const REMOTO = "REMOTO";
+
+  function regiao(v) {
+    const local = String(v.local_modelo || "").split(/\s[–—-]\s/)[0].trim();   // tira " – Presencial"
+    const m = local.match(/^(.+?)\s*[\/,-]\s*([A-Z]{2})\b/);
+    if (m && ESTADOS[m[2]]) return { uf: m[2], cidade: m[1].trim() };
+    const sigla = (local.match(/\b[A-Z]{2}\b/g) || []).find((s) => ESTADOS[s]);
+    if (sigla) return { uf: sigla, cidade: "" };
+    const nome = Object.entries(ESTADOS).find(([, n]) => normal(local).includes(normal(n)));
+    if (nome) return { uf: nome[0], cidade: "" };
+    if (v.modelo === "remoto" || /remot|brasil/i.test(local)) return { uf: REMOTO, cidade: "" };
+    return { uf: "", cidade: "" };
+  }
+
+  function contar(lista) {
+    const c = new Map();
+    for (const x of lista) if (x) c.set(x, (c.get(x) || 0) + 1);
+    return [...c.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
+  }
+
+  function montarEstados() {
+    $("estado").insertAdjacentHTML("beforeend", contar(vagas.map((v) => v._uf)).map(([uf, n]) =>
+      `<option value="${esc(uf)}">${uf === REMOTO ? "🌎 Remoto (qualquer lugar)" : `${esc(uf)} – ${esc(ESTADOS[uf])}`} (${n})</option>`).join(""));
+  }
+
+  function montarCidades() {
+    const estado = $("estado").value;
+    const cidades = estado && estado !== REMOTO
+      ? contar(vagas.filter((v) => v._uf === estado).map((v) => v._cidade)) : [];
+    $("cidade").innerHTML = `<option value="">Todas as cidades</option>` +
+      cidades.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+    $("cidade").hidden = cidades.length < 2;
+  }
+
   function limpar() {
     compat = null;
     $("arquivo-cv").value = "";
@@ -615,7 +667,8 @@
     if (arq) { const dt = new DataTransfer(); dt.items.add(arq); $("arquivo-cv").files = dt.files; }
   });
   $("limpar").addEventListener("click", limpar);
-  ["busca", "modelo", "nivel", "ordem", "so-salario"].forEach((id) =>
+  $("estado").addEventListener("input", montarCidades);  // antes de redesenhar a lista
+  ["busca", "estado", "cidade", "modelo", "nivel", "ordem", "so-salario"].forEach((id) =>
     $(id).addEventListener("input", () => { limite = POR_PAGINA; desenhar(); }));
   $("mostrar-mais").addEventListener("click", () => { limite += POR_PAGINA; desenhar(); });
 
@@ -623,6 +676,8 @@
     .then((r) => r.json())
     .then((dados) => {
       vagas = (dados.vagas || []).slice().reverse();  // mais novas primeiro
+      for (const v of vagas) { const r = regiao(v); v._uf = r.uf; v._cidade = r.cidade; }
+      montarEstados();
       const quando = dados.atualizado_em ? new Date(dados.atualizado_em).toLocaleString("pt-BR",
         { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(",", " às") : "—";
       $("atualizado").textContent = `Atualizado em ${quando}`;

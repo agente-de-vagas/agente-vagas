@@ -9,10 +9,10 @@
     "auxiliar de logística", "suporte técnico", "analista de dados", "estágio", "jovem aprendiz"
   ],
   "fontes": ["gupy", "google"],
-  "estados_gupy": ["São Paulo"],
+  "estados_gupy": ["São Paulo", "Brasil"],
   "incluir_remoto": true,
   "vagas_por_busca_gupy": 50,
-  "max_vagas_resumo_simples": 120,
+  "max_vagas_resumo_simples": 160,
 
   "localizacoes": ["São Paulo SP", "remoto"],
 

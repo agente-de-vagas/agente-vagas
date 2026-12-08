@@ -44,7 +44,7 @@ O arquivo `perfil.txt` que está no repositório é **só um modelo** em branco.
 | `usar_curriculo_na_busca` | `true` = também busca os cargos que a IA tirou do seu currículo. `false` = busca só a lista `termos_busca`, para ver vagas além do seu cargo atual. | `false` |
 | `termos_busca` | Cargos a pesquisar. Se houver mais buscas que o limite, o robô faz **rodízio**: a cada execução pesquisa o próximo grupo, sem gastar mais da cota. Se ficar vazio `[]`, usa os cargos sugeridos pela IA. | `["Analista de Dados"]` |
 | `fontes` | Onde buscar. `gupy` é **grátis e sem chave** (até 50 vagas por cargo). `google` usa a SerpApi e só funciona se o Secret `SERPAPI_KEY` existir. | `["gupy", "google"]` |
-| `estados_gupy` | Estados pesquisados na Gupy. `[]` = Brasil todo. | `["São Paulo"]` |
+| `estados_gupy` | Estados pesquisados na Gupy. `"Brasil"` (ou `[]`) = país todo. Ex.: SP com prioridade e o resto do país também. | `["São Paulo", "Brasil"]` |
 | `incluir_remoto` | Também busca vagas 100% remotas de qualquer lugar. | `true` |
 | `max_vagas_resumo_simples` | A IA (Gemini) resume até `max_vagas_analisadas` vagas; as que passarem disso entram na página com um resumo automático tirado do anúncio, até este limite. | `120` |
 | `localizacoes` | Só para o Google (SerpApi): cada termo é combinado com cada local | `["Campinas SP", "remoto"]` |

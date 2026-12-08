@@ -95,7 +95,7 @@ FILTROS_PADRAO = {
     "usar_curriculo_na_busca": True,    # True = busca também os cargos que a IA tirou do currículo
     "termos_busca": [],                 # cargos extras; vazio + currículo ligado = só os da IA
     "fontes": ["gupy", "google"],      # gupy = grátis e sem chave; google = SerpApi (opcional)
-    "estados_gupy": ["São Paulo"],      # estados pesquisados na Gupy; [] = Brasil todo
+    "estados_gupy": ["São Paulo"],      # estados pesquisados na Gupy; "Brasil" ou [] = país todo
     "incluir_remoto": True,             # também busca vagas 100% remotas de qualquer lugar
     "vagas_por_busca_gupy": 50,
     "max_vagas_resumo_simples": 120,    # vagas além da cota da IA entram com resumo automático
@@ -479,7 +479,9 @@ def buscar_vagas(api_key: str, consulta: str, paginas: int) -> list[dict]:
 def buscar_gupy(termo: str, filtros: dict) -> list[dict]:
     """Busca na Gupy (portal público, grátis, sem chave). Devolve as vagas no mesmo
     formato usado para as do Google, para o resto do programa tratar tudo igual."""
-    pedidos = [{"state": e} for e in filtros["estados_gupy"]] or [{}]
+    # "Brasil" (ou "todos") = sem filtro de estado
+    pedidos = [{} if normalizar(e) in ("", "brasil", "todos") else {"state": e}
+               for e in filtros["estados_gupy"]] or [{}]
     if filtros["incluir_remoto"]:
         pedidos.append({"workplaceType": "remote"})
     vagas: list[dict] = []
