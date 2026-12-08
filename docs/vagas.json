@@ -1,6 +1,6 @@
 {
  "repositorio": "Asley-KRR/agente-vagas",
- "atualizado_em": "2026-12-07T21:17-03:00",
+ "atualizado_em": "2026-12-08T07:25-03:00",
  "vagas": [
   {
    "data": "2026-12-07T21:05-03:00",
@@ -305,6 +305,135 @@
    ],
    "resumo": "Auxiliar nas atividades administrativas e operacionais do setor de backoffice, realizar suporte administrativo, organizar documentos e colaborar com a equipe para garantir a eficiência dos processos.",
    "link": "https://br.indeed.com/viewjob?jk=99bcf3d670c912a6&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista de Operações Jr",
+   "empresa": "Movida",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência psicológica, social, jurídica e financeira 24h",
+    "Licença maternidade e paternidade estendidas",
+    "Kit nascimento",
+    "Auxílio kit escolar para os filhos",
+    "Plataforma de descontos em viagens, cultura, entretenimento e educação",
+    "Universidade Movida",
+    "Cantinho da Mamãe",
+    "Totalpass",
+    "Pet Love"
+   ],
+   "resumo": "A vaga exige gestão e controle de contratos de prestação de serviços, acompanhamento de performance de fornecedores e suporte às lojas. Os principais requisitos são conhecimento em Excel intermediário, perfil analítico, boa comunicação e graduação completa ou cursando em áreas correlatas.",
+   "link": "https://movida.gupy.io/jobs/12750647?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista Operacional Júnior",
+   "empresa": "Empresa Confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Auxiliar no monitoramento de métricas operacionais e relatórios de desempenho, apoiar na escala de equipes, realizar inventários de equipamentos e controle de suprimentos, além de atendimento a clientes e fornecedores.",
+   "link": "https://www.catho.com.br/vagas/analista-operacional-junior/38906715/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista de Operações Júnior | Sustentação RPA (COE RPA)",
+   "empresa": "C6 Bank",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-Refeição",
+    "Vale-Alimentação",
+    "Plano de saúde e odontológico",
+    "Auxílio-Creche",
+    "Seguro de Vida",
+    "WellHub | TotalPass",
+    "Conexa | Psicologia Viva - Terapia online sem custo",
+    "Carbon Academy",
+    "Cartão C6 Carbon",
+    "Empresa Cidadã",
+    "Van corporativa"
+   ],
+   "resumo": "Monitorar e sustentar automações em ambiente produtivo, acompanhar indicadores de processos automatizados, investigar falhas e atuar em conjunto com áreas de negócio e backoffice para garantir eficiência operacional e melhoria contínua.",
+   "link": "https://eunobanco.com.br/vaga/analista-de-operacoes-junior-sustentacao-rpa-coe-rpa-c6-bank-sao-paulo-15422?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista Júnior de Excelência Operacional (Atendimento L3)",
+   "empresa": "Shopee",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A posição envolve analisar e tratar tickets de atendimento em L3, monitorar volumes e KPIs operacionais, identificar ofensores e gerar insights para melhorias de processos em logística e atendimento.",
+   "link": "https://br.linkedin.com/jobs/view/analista-j%C3%BAnior-de-excel%C3%AAncia-operacional-seller-ops-at-shopee-4494722575?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista de Operações Jr / SP",
+   "empresa": "G4S",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação em SOC (Security Operations Center) monitorando sistemas de segurança, CFTV, alarmes, atendendo incidentes, contatando órgãos de emergência e elaborando relatórios operacionais. Requer ensino superior completo e fluência em português, inglês e espanhol.",
+   "link": "https://bebee.com/br/jobs/analista-de-operacoes-jr-sp-regiao-central-g4s-sao-paulo--ss-br-rwksjf?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista Junior de Legal Operations e Controladoria Juridica",
+   "empresa": "União Química Farmacêutica Nacional",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação na gestão operacional e estratégica do departamento jurídico, com foco em indicadores, dashboards, controle financeiro, gestão de fornecedores, SLAs, sistemas jurídicos e melhoria de processos.",
+   "link": "https://br.linkedin.com/jobs/view/analista-junior-de-legal-operations-e-controladoria-juridica-at-uni%C3%A3o-qu%C3%ADmica-farmac%C3%AAutica-nacional-4496961460?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-08T07:25-03:00",
+   "cargo": "Analista de Gestão e Planejamento Operacional Junior",
+   "empresa": "Itaú Unibanco",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-Transporte",
+    "Vale-Refeição",
+    "Vale-Alimentação",
+    "Plano médico",
+    "Plano odontológico",
+    "Seguro de Vida",
+    "PLR – Participação nos Lucros e Resultados",
+    "Previdência privada",
+    "Descontos exclusivos em nossos produtos financeiros",
+    "Licença maternidade e paternidade estendida",
+    "Auxílio Creche / Babá",
+    "Incentivo a estudos",
+    "Wellhub ou TotalPass",
+    "Acesso aos Clubes de Lazer Itaú"
+   ],
+   "resumo": "Vaga focada em conectar operação, tecnologia e gestão, transformando dados em análises para otimizar processos operacionais, monitorar fornecedores e acompanhar planos de ação. Requer perfil analítico, organização e conhecimentos em Excel e PowerPoint.",
+   "link": "https://www.glassdoor.com.br/job-listing/analista-de-gest%C3%A3o-e-planejamento-operacional-junior-ita%C3%BA-unibanco-ita%C3%BA-bba-e-rede-JV_IC2479061_KO0,52_KE53,82.htm?jl=1010343849248&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
