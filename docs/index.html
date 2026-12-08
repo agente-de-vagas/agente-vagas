@@ -336,7 +336,7 @@
       const selo = ehNova(v) ? `<span class="nova">Nova</span>` : "";
       const c = compat?.get(v.i);
       const nota = c ? `<span class="nota ${classeNota(c.score)}" title="Estimativa pelas palavras em comum entre o seu currículo e a vaga">${c.score}% compatível</span>` : "";
-      const motivo = c?.motivo ? `<p class="motivo"><span class="rotulo">Para você:</span> ${esc(c.motivo)}</p>` : "";
+      const motivo = "";
       if (/^(confidential|confidencial|n[aã]o informad[oa]|)$/i.test(String(v.empresa || "").trim())) {
         v = { ...v, empresa: "Empresa confidencial" };
       }
