@@ -83,7 +83,7 @@ PASTA_PAGINA = PASTA / "docs"                           # página pública (GitH
 ARQUIVO_HISTORICO = PASTA_PAGINA / "vagas.json"
 MAX_IDS_GUARDADOS = 5000
 DIAS_NA_PAGINA = 30          # vagas ficam na página pública por este tempo
-MAX_VAGAS_NA_PAGINA = 500
+MAX_VAGAS_NA_PAGINA = 800
 
 # Nos servidores do GitHub os logs de repositório público podem ser lidos por
 # qualquer pessoa: o modo discreto não imprime nada sobre o seu perfil.
@@ -94,6 +94,11 @@ REPOSITORIO = os.environ.get("GITHUB_REPOSITORY", "local")
 FILTROS_PADRAO = {
     "usar_curriculo_na_busca": True,    # True = busca também os cargos que a IA tirou do currículo
     "termos_busca": [],                 # cargos extras; vazio + currículo ligado = só os da IA
+    "fontes": ["gupy", "google"],      # gupy = grátis e sem chave; google = SerpApi (opcional)
+    "estados_gupy": ["São Paulo"],      # estados pesquisados na Gupy; [] = Brasil todo
+    "incluir_remoto": True,             # também busca vagas 100% remotas de qualquer lugar
+    "vagas_por_busca_gupy": 50,
+    "max_vagas_resumo_simples": 120,    # vagas além da cota da IA entram com resumo automático
     "localizacoes": ["Brasil"],
     "nota_minima": 75,
     "niveis_aceitos": "auto",           # "auto" = seu nível + o nível acima
@@ -112,6 +117,28 @@ DOMINIOS_PREFERIDOS = ["gupy.io", "infojobs.com.br", "linkedin.com", "catho.com.
 
 FUSO_BRASILIA = timezone(timedelta(hours=-3))
 SERPAPI_URL = "https://serpapi.com/search.json"
+GUPY_URLS = ["https://portal.gupy.io/api/job-search/jobs"]  # portal público de vagas da Gupy
+PAUSA_ENTRE_BUSCAS_GUPY = 1.0  # segundos; educação com o site
+
+SIGLAS_UF = {
+    "acre": "AC", "alagoas": "AL", "amapa": "AP", "amazonas": "AM", "bahia": "BA", "ceara": "CE",
+    "distrito federal": "DF", "espirito santo": "ES", "goias": "GO", "maranhao": "MA",
+    "mato grosso": "MT", "mato grosso do sul": "MS", "minas gerais": "MG", "para": "PA",
+    "paraiba": "PB", "parana": "PR", "pernambuco": "PE", "piaui": "PI", "rio de janeiro": "RJ",
+    "rio grande do norte": "RN", "rio grande do sul": "RS", "rondonia": "RO", "roraima": "RR",
+    "santa catarina": "SC", "sao paulo": "SP", "sergipe": "SE", "tocantins": "TO",
+}
+BENEFICIOS_CONHECIDOS = [
+    ("vale transporte", "Vale-transporte"), ("vale refeicao", "Vale-refeição"),
+    ("vale alimentacao", "Vale-alimentação"), ("assistencia medica", "Plano de saúde"),
+    ("plano de saude", "Plano de saúde"), ("convenio medico", "Plano de saúde"),
+    ("plano odontologico", "Plano odontológico"), ("assistencia odontologica", "Plano odontológico"),
+    ("seguro de vida", "Seguro de vida"), ("participacao nos lucros", "PLR"), ("plr", "PLR"),
+    ("gympass", "Gympass/Wellhub"), ("wellhub", "Gympass/Wellhub"), ("totalpass", "TotalPass"),
+    ("auxilio creche", "Auxílio-creche"), ("day off", "Day off no aniversário"),
+    ("home office", "Home office"), ("bolsa de estudo", "Bolsa de estudos"),
+    ("cesta basica", "Cesta básica"), ("estacionamento", "Estacionamento"),
+]
 
 
 # =============================================================================
@@ -449,8 +476,131 @@ def buscar_vagas(api_key: str, consulta: str, paginas: int) -> list[dict]:
     return vagas
 
 
+def buscar_gupy(termo: str, filtros: dict) -> list[dict]:
+    """Busca na Gupy (portal público, grátis, sem chave). Devolve as vagas no mesmo
+    formato usado para as do Google, para o resto do programa tratar tudo igual."""
+    pedidos = [{"state": e} for e in filtros["estados_gupy"]] or [{}]
+    if filtros["incluir_remoto"]:
+        pedidos.append({"workplaceType": "remote"})
+    vagas: list[dict] = []
+    for extra in pedidos:
+        params = {"jobName": termo, "limit": int(filtros["vagas_por_busca_gupy"]), "offset": 0,
+                  "sortBy": "publishedDate", "sortOrder": "desc", **extra}  # mais novas primeiro
+        dados = None
+        for url in GUPY_URLS:
+            try:
+                resp = requests.get(url, params=params, timeout=30,
+                                    headers={"User-Agent": "Mozilla/5.0 (agente-vagas)"})
+                if resp.status_code == 200:
+                    dados = resp.json()
+                    break
+            except (requests.RequestException, ValueError):
+                continue
+        if dados is None:
+            log("  Gupy não respondeu a uma busca (tenta de novo na próxima execução).")
+            continue
+        for g in dados.get("data", []):
+            if "talent_pool" in str(g.get("type", "")):   # banco de talentos não é vaga aberta
+                continue
+            vagas.append(converter_gupy(g))
+        time.sleep(PAUSA_ENTRE_BUSCAS_GUPY)
+    log_privado(f"  Gupy '{termo}': {len(vagas)} vaga(s)")
+    return vagas
+
+
+def converter_gupy(g: dict) -> dict:
+    modelo = {"remote": "remoto", "hybrid": "hibrido", "on-site": "presencial"}.get(
+        g.get("workplaceType", ""), "nao_informado")
+    cidade, estado = (g.get("city") or "").strip(), (g.get("state") or "").strip()
+    uf = SIGLAS_UF.get(normalizar(estado), estado)
+    local = f"{cidade} - {uf}" if cidade and uf else (cidade or uf or "")
+    tipo = str(g.get("type", ""))
+    return {
+        "job_id": f"gupy-{g.get('id')}",
+        "title": (g.get("name") or "").strip(),
+        "company_name": (g.get("careerPageName") or "").strip(),
+        "location": local,
+        "via": "Gupy",
+        "description": g.get("description") or "",
+        "extensions": [x for x in [modelo, tipo.replace("vacancy_type_", "")] if x],
+        "apply_options": [{"title": "Gupy", "link": g.get("jobUrl") or ""}],
+        "_fonte": "gupy", "_modelo": modelo, "_tipo": tipo,
+        "_publicada": g.get("publishedDate") or "",
+        "_cidade": cidade, "_uf": uf,
+    }
+
+
+def limpar_texto(texto: str) -> str:
+    """Tira HTML e junta as linhas; itens de lista sem pontuação ganham ';' no fim."""
+    texto = re.sub(r"<\s*(br|/p|/li|/h\d|/div)\s*/?>", "\n", texto or "", flags=re.I)
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", texto))
+    linhas = [re.sub(r"\s+", " ", l).strip() for l in texto.splitlines()]
+    linhas = [l for l in linhas if l]
+    return " ".join(l if re.search(r"[.;:!?]$", l) else l + ";" for l in linhas)
+
+
+def nivel_pelo_titulo(titulo: str, tipo: str = "") -> str:
+    t = f" {normalizar(titulo)} "
+    if "internship" in tipo or re.search(r" (estagi\w*) ", t):
+        return "estagio"
+    if re.search(r" (coordenador\w*|gerente|supervisor\w*|lider|head|diretor\w*) ", t):
+        return "gestao"
+    if re.search(r" (especialista) ", t):
+        return "especialista"
+    if re.search(r" (senior|sr) ", t):
+        return "senior"
+    if re.search(r" (pleno|pl) ", t):
+        return "pleno"
+    if "apprentice" in tipo or re.search(r" (junior|jr|aprendiz|trainee) ", t):
+        return "junior"
+    return "nao_informado"
+
+
+def resumo_simples(vaga: dict) -> AnaliseVaga:
+    """Resumo sem IA, tirado do próprio anúncio (usado quando a cota do Gemini acaba)."""
+    texto = limpar_texto(vaga.get("description", ""))
+    norm = normalizar(texto)
+    # Começa pelas atividades, se o anúncio tiver essa parte; senão, pelo começo
+    m = (re.search(r"Responsabilidades e atribui[cç][oõ]es", texto)
+         or re.search(r"(Responsabilidades|Atribui[cç][oõ]es|Principais atividades|O que voc[eê] (vai|ir[aá]) fazer)\s*:", texto, re.I))
+    corpo = texto[m.end():] if m and m.end() < len(texto) - 80 else texto
+    corpo = re.split(r"Requisitos e qualifica[cç][oõ]es", corpo)[0]
+    # tira títulos soltos do começo ("Responsabilidades:", "Principais atividades")
+    corpo = re.sub(r"^\W*((responsabilidades|principais atividades|atividades|atribui[cç][oõ]es)\s*:?\s*)+",
+                   "", corpo, flags=re.I).strip()
+    corpo = re.sub(r"([.;:])(?=[A-ZÀ-Ú])", r" ", corpo)  # espaço que some entre itens
+    corpo = corpo.strip(" ;")
+    resumo = corpo[:320]
+    if len(corpo) > 320:
+        corte = max(resumo.rfind(". "), resumo.rfind("; "))
+        resumo = (resumo[:corte + 1] if corte > 120 else resumo.rsplit(" ", 1)[0] + "…")
+    # Salário só quando o valor vem perto da palavra salário/remuneração/bolsa
+    salario = re.search(r"(sal[aá]rio|remunera[cç][aã]o|bolsa)[^.;R]{0,40}"
+                        r"(?P<valor>R\$\s?\d[\d.]*(,\d{2})?(\s*(a|-|até|–)\s*R?\$?\s?\d[\d.]*(,\d{2})?)?)", texto, re.I)
+    beneficios = list(dict.fromkeys(nome for chave, nome in BENEFICIOS_CONHECIDOS if chave in norm))
+    modelo = vaga.get("_modelo", "nao_informado")
+    nomes_modelo = {"remoto": "Remoto", "hibrido": "Híbrido", "presencial": "Presencial"}
+    lugar = "/".join(x for x in [vaga.get("_cidade", ""), vaga.get("_uf", "")] if x) or "Brasil"
+    local_modelo = f"{lugar} – {nomes_modelo[modelo]}" if modelo in nomes_modelo else lugar
+    link = next((o["link"] for o in vaga.get("apply_options", []) if link_seguro(o.get("link") or "")), "")
+    return AnaliseVaga(
+        score=0, cargo=vaga.get("title", ""), empresa=vaga.get("company_name", ""),
+        local_modelo=local_modelo, modelo_trabalho=ModeloTrabalho(modelo),
+        nivel_vaga=Nivel(nivel_pelo_titulo(vaga.get("title", ""), vaga.get("_tipo", ""))),
+        salario=salario.group("valor") if salario else "Não informado",
+        beneficios=beneficios or ["Não informados"],
+        resumo_descricao=resumo or "Veja os detalhes no site da vaga.",
+        motivo_match="", link=link)
+
+
 def dias_desde_publicacao(vaga: dict) -> float | None:
-    """Converte 'há 3 dias' / '5 hours ago' em dias. None se não souber."""
+    """Converte 'há 3 dias' / '5 hours ago' (ou a data exata da Gupy) em dias."""
+    if vaga.get("_publicada"):
+        try:
+            quando = datetime.fromisoformat(vaga["_publicada"].replace("Z", "+00:00"))
+            return (datetime.now(timezone.utc) - quando).total_seconds() / 86400
+        except ValueError:
+            pass
     texto = normalizar((vaga.get("detected_extensions") or {}).get("posted_at", ""))
     m = re.search(r"(\d+)\s*(min|hora|hour|dia|day|semana|week|mes|month)", texto)
     if not m:
@@ -684,7 +834,7 @@ def atualizar_pagina_publica(analisadas: list[AnaliseVaga]) -> None:
 
 def main() -> int:
     dry_run = os.environ.get("DRY_RUN", "").strip().lower() in ("1", "true", "sim")
-    serpapi_key = ler_env("SERPAPI_KEY")
+    serpapi_key = ler_env("SERPAPI_KEY", obrigatorio=False)   # opcional: a Gupy não precisa
     gemini_key = ler_env("GEMINI_API_KEY")
     # E-mail é opcional: sem GMAIL_USER/GMAIL_APP_PASSWORD as vagas vão só para a página.
     gmail_user = ler_env("GMAIL_USER", obrigatorio=False)
@@ -717,7 +867,13 @@ def main() -> int:
         termos += avaliacao.cargos_sugeridos[:3]
     termos += filtros["termos_busca"]
     termos = list(dict.fromkeys(t.strip() for t in termos if t and t.strip()))  # sem repetir
+    fontes = [normalizar(f) for f in filtros["fontes"]]
+    usar_google = "google" in fontes and bool(serpapi_key)
+    if "google" in fontes and not serpapi_key:
+        log("Sem SERPAPI_KEY: buscando só na Gupy.")
     consultas = [f"{t} {l}".strip() for t in termos for l in filtros["localizacoes"] or [""]]
+    if not usar_google:
+        consultas = []
     limite = max(1, int(filtros["limite_buscas_por_execucao"]))
     if len(consultas) > limite:
         # Rodízio: a cada 12 h pega o próximo bloco de buscas, assim todos os cargos
@@ -727,18 +883,27 @@ def main() -> int:
         consultas = [consultas[(inicio + k) % len(consultas)] for k in range(limite)]
         log(f"Rodízio: {len(termos)} cargo(s) no total; esta execução pesquisa {limite} combinação(ões).")
     log_privado(f"Buscando: {consultas}")
-    log(f"{len(consultas)} busca(s) nesta execução.")
+    if consultas:
+        log(f"Google (SerpApi): {len(consultas)} busca(s) nesta execução.")
 
     vistas = carregar_vistas()
     ja_vistos = set(vistas["job_ids"]) | set(vistas["chaves"])
     novas: list[dict] = []
     nesta_execucao: set[str] = set()
-    for consulta in consultas:
-        try:
-            resultados = buscar_vagas(serpapi_key, consulta, filtros["paginas_por_busca"])
-        except SerpApiRecusou as e:
-            log(f"ERRO: {e} Interrompendo as buscas.")
-            break
+
+    def resultados_de_todas_as_fontes():
+        for consulta in consultas:
+            try:
+                yield buscar_vagas(serpapi_key, consulta, filtros["paginas_por_busca"])
+            except SerpApiRecusou as e:
+                log(f"ERRO: {e} Seguindo só com a Gupy.")
+                break
+        if "gupy" in fontes:
+            log(f"Gupy: buscando {len(termos)} cargo(s).")
+            for termo in termos:
+                yield buscar_gupy(termo, filtros)
+
+    for resultados in resultados_de_todas_as_fontes():
         for vaga in resultados:
             ids = {id_vaga(vaga), chave_vaga(vaga)} - {""}
             if ids & ja_vistos or ids & nesta_execucao:
@@ -754,9 +919,13 @@ def main() -> int:
     log(f"{len(novas)} vaga(s) nova(s) para analisar.")
     if len(novas) and MODO_DISCRETO:
         log("(títulos e notas ocultos no modo discreto)")
-    if len(novas) > filtros["max_vagas_analisadas"]:
-        log(f"Analisando só {filtros['max_vagas_analisadas']}; o resto fica para a próxima execução.")
-        novas = novas[:filtros["max_vagas_analisadas"]]
+    # As mais novas primeiro (as do Google, sem data exata, vêm antes)
+    novas.sort(key=lambda v: dias_desde_publicacao(v) or 0)
+    max_ia = int(filtros["max_vagas_analisadas"])
+    simples = novas[max_ia:max_ia + int(filtros["max_vagas_resumo_simples"])]
+    novas = novas[:max_ia]
+    if simples:
+        log(f"IA resume {len(novas)}; outras {len(simples)} entram com resumo automático.")
 
     # 4) Cruzamento com IA + filtros de nível e modelo
     aprovadas: list[tuple[AnaliseVaga, dict]] = []
@@ -789,6 +958,14 @@ def main() -> int:
             aprovadas.append((analise, vaga))
         if i < len(novas):
             time.sleep(PAUSA_ENTRE_CHAMADAS_IA)
+
+    # Vagas além da cota da IA: resumo automático tirado do próprio anúncio
+    for vaga in simples:
+        try:
+            analisadas.append(resumo_simples(vaga))
+            marcar_vista(vistas, vaga)
+        except Exception as e:
+            log_privado(f"  resumo automático falhou: {type(e).__name__}: {e}")
 
     # 5) E-mail
     codigo_saida = 0

@@ -25,10 +25,10 @@ jobs:
       - name: Conferir se as chaves foram cadastradas
         id: chaves
         env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          if [ -z "$SERPAPI_KEY" ] || [ -z "$GEMINI_API_KEY" ]; then
+          # SERPAPI_KEY é opcional: sem ela o agente busca só na Gupy (grátis, sem chave)
+          if [ -z "$GEMINI_API_KEY" ]; then
             echo "::notice::Cadastre os Secrets (veja o README) para o agente começar a rodar."
             echo "ok=false" >> "$GITHUB_OUTPUT"
           else

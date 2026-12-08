@@ -8,6 +8,12 @@
     "assistente de RH", "assistente comercial", "assistente de marketing",
     "auxiliar de logística", "suporte técnico", "analista de dados", "estágio", "jovem aprendiz"
   ],
+  "fontes": ["gupy", "google"],
+  "estados_gupy": ["São Paulo"],
+  "incluir_remoto": true,
+  "vagas_por_busca_gupy": 50,
+  "max_vagas_resumo_simples": 120,
+
   "localizacoes": ["São Paulo SP", "remoto"],
 
   "nota_minima": 75,

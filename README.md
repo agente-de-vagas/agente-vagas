@@ -43,7 +43,11 @@ O arquivo `perfil.txt` que está no repositório é **só um modelo** em branco.
 |---|---|---|
 | `usar_curriculo_na_busca` | `true` = também busca os cargos que a IA tirou do seu currículo. `false` = busca só a lista `termos_busca`, para ver vagas além do seu cargo atual. | `false` |
 | `termos_busca` | Cargos a pesquisar. Se houver mais buscas que o limite, o robô faz **rodízio**: a cada execução pesquisa o próximo grupo, sem gastar mais da cota. Se ficar vazio `[]`, usa os cargos sugeridos pela IA. | `["Analista de Dados"]` |
-| `localizacoes` | Cada termo é combinado com cada local | `["Campinas SP", "remoto"]` |
+| `fontes` | Onde buscar. `gupy` é **grátis e sem chave** (até 50 vagas por cargo). `google` usa a SerpApi e só funciona se o Secret `SERPAPI_KEY` existir. | `["gupy", "google"]` |
+| `estados_gupy` | Estados pesquisados na Gupy. `[]` = Brasil todo. | `["São Paulo"]` |
+| `incluir_remoto` | Também busca vagas 100% remotas de qualquer lugar. | `true` |
+| `max_vagas_resumo_simples` | A IA (Gemini) resume até `max_vagas_analisadas` vagas; as que passarem disso entram na página com um resumo automático tirado do anúncio, até este limite. | `120` |
+| `localizacoes` | Só para o Google (SerpApi): cada termo é combinado com cada local | `["Campinas SP", "remoto"]` |
 | `nota_minima` | Nota mínima para a vaga ir para o e-mail e para a página | `75` |
 | `niveis_aceitos` | `"auto"` aceita o seu nível e o nível acima. Também pode ser uma lista fixa. | `["junior", "pleno"]` |
 | `modelos_trabalho_aceitos` | Quais modelos de trabalho aceitar | `["remoto", "hibrido"]` |
@@ -69,7 +73,7 @@ O arquivo `perfil.txt` que está no repositório é **só um modelo** em branco.
 
    | Name | Secret |
    |---|---|
-   | `SERPAPI_KEY` | chave da SerpApi |
+   | `SERPAPI_KEY` | (opcional) chave da SerpApi, para buscar também no Google. Sem ela, o agente busca só na Gupy, de graça |
    | `GEMINI_API_KEY` | chave do Google AI Studio |
    | `GMAIL_USER` | seu Gmail (ex.: `voce@gmail.com`) |
    | `GMAIL_APP_PASSWORD` | as 16 letras da senha de app |
