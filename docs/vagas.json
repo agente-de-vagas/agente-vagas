@@ -1,70 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-11T00:04-03:00",
+ "atualizado_em": "2026-12-11T07:46-03:00",
  "vagas": [
-  {
-   "data": "2026-12-08T08:35-03:00",
-   "cargo": "SENAI - Estágio em Pedagogia ou Biblioteconomia - Beira Mar",
-   "empresa": "FINDES",
-   "local_modelo": "Vitória/ES – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atendimento ao aluno no espaço da biblioteca; Suporte aos acessos a plataformas e ao EAD, projetos de mobilização dos alunos para realização de cursos em atendimento as metas institucionais; Realização de oficinas afins com as turmas, em sala de aula/laboratório.",
-   "link": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzI4NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:35-03:00",
-   "cargo": "Auxiliar de logística II - BSB",
-   "empresa": "Tgestiona Logística",
-   "local_modelo": "Brasília/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Seguro de vida",
-    "PLR"
-   ],
-   "resumo": "- Realizar o recebimento físico de equipamentos e acessórios confrontando os volumes com os documentos emitidos e efetuando a leitura de código de barra dos equipamentos e das ordens de coleta no sistema;- Realizar a movimentação física de materiais;- Gerar etiqueta para controle e localização dos equipamento;-…",
-   "link": "https://tglog.gupy.io/job/eyJqb2JJZCI6MTI5OTI5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:35-03:00",
-   "cargo": "Analista Administrativo I - Desenvolvimento Back-end",
-   "empresa": "SENAI CETIQT",
-   "local_modelo": "Rio de Janeiro/RJ – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Estacionamento"
-   ],
-   "resumo": "No dia a dia, você vai:1 - Manter o funcionamento e a personalização dos sistemas da coordenação, focando na experiência do usuário e no atendimento das necessidades específicas dos projetos.2 - Atuar junto à equipe de Designers Instrucionais para a implementação de soluções técnicas que viabilizem as estratégias…",
-   "link": "https://senaicetiqt.gupy.io/job/eyJqb2JJZCI6MTI5OTE2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:35-03:00",
-   "cargo": "Assistente Administrativo Financeiro",
-   "empresa": "Grupo Vyas",
-   "local_modelo": "Sinop/MT – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida"
-   ],
-   "resumo": "Realizar fechamento de mapa das operações; Emitir e controlar os vales financeiros dos mapas em aberto; Solicitar baixa dos vales para o contas a receber; Realizar cobrança das áreas Distribuição/Logística/Administrativo sobre os mapas em aberto; Realizar o fechamento do sistema PROMAX; Emitir relatórios e planilhas…",
-   "link": "https://vyas.gupy.io/job/eyJqb2JJZCI6MTI5OTE0MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-08T08:35-03:00",
    "cargo": "Analista Administrativo",
@@ -13827,6 +13764,68 @@
    ],
    "resumo": "Realiza a análise inicial das solicitações recebidas por meio da plataforma, avaliando as informações apresentadas e encaminhando cada ocorrência aos setores responsáveis para as devidas providências.",
    "link": "https://br.indeed.com/viewjob?jk=917fcdba12f3e9a9&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-11T07:46-03:00",
+   "cargo": "Assistente Administrativo de Operações e Processos (Backoffice)",
+   "empresa": "OndeTrabalhar",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.000,00 a R$ 2.500,00",
+   "beneficios": [
+    "Alimentação",
+    "Saúde",
+    "PLR",
+    "Desenvolvimento profissional"
+   ],
+   "resumo": "Atuação no suporte administrativo e acompanhamento de processos das áreas comercial, operacional e de projetos, garantindo controle de prazos, relatórios e follow-ups em empresa de tecnologia na Zona Sul de São Paulo.",
+   "link": "https://br.linkedin.com/jobs/view/assistente-administrativo-de-opera%C3%A7%C3%B5es-e-processos-backoffice-%E2%80%93-presencial-s%C3%A3o-paulo-sp-exclusivo-pcd-at-ondetrabalhar-4479620701?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-11T07:46-03:00",
+   "cargo": "Jovem Aprendiz | SO",
+   "empresa": "INOVA SAÚDE",
+   "local_modelo": "Sorocaba/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Transporte",
+    "Vale Alimentação e Refeição no Local",
+    "Convênio Médico",
+    "Seguro de Vida"
+   ],
+   "resumo": "Apoio em atividades administrativas, organização de processos, criação e atualização de planilhas e controle de arquivos. Requer Ensino Médio Completo e modalidade presencial.",
+   "link": "https://talentosinovasaude.gupy.io/job/eyJqb2JJZCI6MTMwMTk5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-11T07:46-03:00",
+   "cargo": "Analista de Administração",
+   "empresa": "FRADEMA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Acompanhar rotinas administrativas, financeiras e operacionais da unidade. Monitorar processos, gerenciar fornecedores, contratos, contas a pagar e apoiar o departamento pessoal e a diretoria.",
+   "link": "https://www.catho.com.br/vagas/analista-de-administracao/39619082?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-11T07:46-03:00",
+   "cargo": "Assessor(a) de Diretoria / Backoffice",
+   "empresa": "Grupostrategi",
+   "local_modelo": "Remoto",
+   "modelo": "remoto",
+   "nivel": "Pleno",
+   "salario": "R$ 67 mil a R$ 112 mil por ano",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Profissional atuará diretamente com a diretoria apoiando gestão, backoffice comercial, organização de agenda, relatórios e qualificação de leads. Requer ensino superior, experiência em assessoria executiva e Excel avançado.",
+   "link": "https://www.jobleads.com/br/job/assessor-a-de-diretoria-backoffice--sao-paulo--e81ef10e3d501ee5502ed12fabda8873f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
