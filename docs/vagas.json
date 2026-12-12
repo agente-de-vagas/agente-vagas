@@ -1,184 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-11T23:54-03:00",
+ "atualizado_em": "2026-12-12T07:47-03:00",
  "vagas": [
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Técnico de Suporte",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Dinamismo para atuar com atendimento ao usuário; Domínio em técnica de atendimento presencial; Capacidade de se expressar com clareza e objetividade, tanto na linguagem escrita como na falada; Capacidade de agir com calma e tolerância, não se desestabilizando frente a situações que fujam dos procedimentos e rotinas…",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzI0NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - Monte Belo- TJMG",
-   "empresa": "Wyntech",
-   "local_modelo": "Monte Belo/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Seguro de vida"
-   ],
-   "resumo": "Prestar atendimento técnico presencial em localidades nas quais não haja exigência de atendimento por profissionais dos perfis C3 e C5; Atuar para garantir o alcance e a manutenção dos níveis de serviço estabelecidos; Executar atividades de atendimento remoto e presencial compatíveis com o perfil profissional; …",
-   "link": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDMxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "BANCO DE TALENTOS | TÉCNICO DE SUPORTE II",
-   "empresa": "Nexa Vagas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Registrar escalonar chamadas na central Service-Desk; Prestar suporte a incidentes relacionados a hardware, sistemas operacionais aplicações do cliente, dentro de prazos pré-determinados; Verificar, elaborar e atualizar soluções para base de conhecimento; Assegurar o cumprimento de prazos de atendimento e solução de…",
-   "link": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NzYzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - Passos - TJMG",
-   "empresa": "Wyntech",
-   "local_modelo": "Passos/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Seguro de vida"
-   ],
-   "resumo": "Prestar atendimento técnico presencial em localidades nas quais não haja exigência de atendimento por profissionais dos perfis C3 e C5; Atuar para garantir o alcance e a manutenção dos níveis de serviço estabelecidos; Executar atividades de atendimento remoto e presencial compatíveis com o perfil profissional; …",
-   "link": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDI5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Auxiliar Administrativo - Projetos",
-   "empresa": "Microset Tecnologia",
-   "local_modelo": "Ribeirão Preto/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Seguro de vida"
-   ],
-   "resumo": "Realizar cotações e comparativos de links de telecomunicações junto a fornecedores; Executar atividades administrativas como controle de documentos, planilhas e relatórios; Acompanhar os registros do andamento dos projetos.",
-   "link": "https://vagasmicroset.gupy.io/job/eyJqb2JJZCI6MTI5NzYxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Assistente Administrativo Cadastros/Contratos",
-   "empresa": "Unimed Campinas",
-   "local_modelo": "Campinas/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Plano de saúde",
-    "Estacionamento"
-   ],
-   "resumo": "Atendimento ao Cliente: Prestar atendimento aos clientes, esclarecendo dúvidas de acordo com seu grau de conhecimento e solicitando ajuda quando necessário; Processamento de Solicitações: Atuar no processamento diário das solicitações recebidas de clientes internos, externos e/ou parceiros, garantindo a correta…",
-   "link": "https://unimedcampinas.gupy.io/job/eyJqb2JJZCI6MTI5NzYyODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - UBERABA TJMG",
-   "empresa": "Wyntech",
-   "local_modelo": "Uberaba/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Seguro de vida"
-   ],
-   "resumo": "Prestar atendimento técnico presencial em localidades nas quais não haja exigência de atendimento por profissionais dos perfis C3 e C5; Atuar para garantir o alcance e a manutenção dos níveis de serviço estabelecidos; Executar atividades de atendimento remoto e presencial compatíveis com o perfil profissional; …",
-   "link": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5MDM5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "JOVEM APRENDIZ SP (100% REMOTO) - RHA4758",
-   "empresa": "Spread Tecnologia",
-   "local_modelo": "Brasil – Remoto",
-   "modelo": "remoto",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Auxilio na execução de tarefas sob a supervisão de um profissional mais experiente; Adquirir conhecimentos práticos sobre as ferramentas e softwares utilizados na área de atuação; Participar de programas de treinamento e desenvolvimento oferecidos pela empresa;",
-   "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NzIxNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Auxiliar Administrativo de Seguros",
-   "empresa": "Jobcenter do Brasil",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Seguro de vida"
-   ],
-   "resumo": "Acompanhamento diário de emissão e cobrança através de relatório extraído; Tratativas das pendências junto ao cliente e seguradora; Agendamento da Segunda vistoria previa; Acompanhamento do pagamento da primeira parcela; Contato com segurado por Telefone, Whats App e e-mail, para tratativas de pendências.",
-   "link": "https://jobcenterbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Analista Financeiro | Foco em Dados",
-   "empresa": "Brisanet",
-   "local_modelo": "Pereiro/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Vivenciar a identidade organizacional do Grupo Brisanet; Buscar ativamente informações técnicas, operacionais e financeiras junto às áreas internas da empresa, integrando os dados para compor dossiês técnicos e financeiros; Diagnóstico de projetos para atender aos requisitos; Atualizar relatórios de status,…",
-   "link": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NTU5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "ASSISTENTE DE AREA - RH/DP",
-   "empresa": "Vagas Grupo Sabin",
-   "local_modelo": "Barreiras/BA – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Experiência prévia em rotinas generalistas de Recursos Humanos e Departamento Pessoal, especialmente nos processos de folha de pagamento, controle de ponto e administração de benefícios; Conhecimento do Pacote Office, com ênfase em Excel; Familiaridade com sistemas de gestão de ponto e folha de pagamento; Conhecimento…",
-   "link": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5NzM1NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-08T08:48-03:00",
    "cargo": "Auxiliar Administrativo - Xerox e Digitação",
@@ -13758,6 +13581,207 @@
    ],
    "resumo": "Tratar, validar e transformar dados, garantindo qualidade e consistência nas migrações. Criar e evoluir queries SQL, ajustes e rotinas para manipulação e importação de dados. Conduzir demandas e projetos com autonomia, acompanhando prazos, riscos e próximos passos.",
    "link": "https://starian.gupy.io/job/eyJqb2JJZCI6MTI4NjM4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente de RH - Departamento Pessoal",
+   "empresa": "Neo Negócios & Carreira",
+   "local_modelo": "Remoto / Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Alimentação ou Refeição",
+    "Vale transporte",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Seguro de vida"
+   ],
+   "resumo": "Atuação em rotinas de departamento pessoal e RH, exigindo ensino superior em Administração ou áreas correlatas, Excel intermediário e familiaridade com sistemas ERP ou de DP. Vaga exclusiva para PCD com modelo de trabalho híbrido.",
+   "link": "https://www.netvagas.com.br/empresa/anuncios/a1541487/assistente-de-rh-departamento-pessoal/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Auxiliar Recrutamento E Seleção",
+   "empresa": "Black Rock Phones",
+   "local_modelo": "Qualquer lugar – Remoto",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Celular corporativo",
+    "Prêmios",
+    "Estacionamento",
+    "Ações motivacionais",
+    "Programas Desenvolvimento",
+    "Parcerias e descontos exclusivos",
+    "Programa de Treinamento"
+   ],
+   "resumo": "Responsável por divulgar vagas, realizar triagem de currículos, contato com candidatos, apoio em entrevistas e controle de dados e indicadores de recrutamento. Exige ensino médio completo e Pacote Office intermediário.",
+   "link": "https://br.jooble.org/jdp/1052765536199391005?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente - RH",
+   "empresa": "MX talentos",
+   "local_modelo": "Rio de Janeiro/RJ – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "2.000,00",
+   "beneficios": [
+    "Auxílio-refeição de 500,00",
+    "Vale-transporte nos dias de trabalho presencial",
+    "Transporte para atividades externas de prospecção",
+    "Bonificação vinculada ao atingimento de metas e resultados da empresa"
+   ],
+   "resumo": "Apoio em recrutamento e seleção, triagem de candidatos, atendimento e rotinas comerciais. Requer organização, uso de Excel, prospecção e interesse em ferramentas de Inteligência Artificial.",
+   "link": "https://www.adzuna.com.br/details/5920402419?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente de RH - DHO",
+   "empresa": "Neo Negócios & Carreira",
+   "local_modelo": "Remoto / Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica",
+    "Assistência odontológica",
+    "Vale Alimentação ou Refeição",
+    "Vale transporte",
+    "Previdência privada",
+    "Participação nos lucros",
+    "Seguro de vida",
+    "Periculosidade"
+   ],
+   "resumo": "Atuação em rotinas de Recursos Humanos e DHO. Requer ensino superior cursando ou completo em Administração, RH ou áreas correlatas, além de Excel intermediário e PowerPoint. A vaga menciona modelo híbrido e escala de segunda a sexta.",
+   "link": "https://www.netvagas.com.br/empresa/anuncios/a2649330/assistente-de-rh-dho/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente de Recursos Humanos",
+   "empresa": "Grh Brasil",
+   "local_modelo": "Embu das Artes/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "R$ 2.095,62 a R$ 3.260,61 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A vaga exige ensino superior completo ou cursando em administração ou áreas correlatas, experiência em rotinas de folha de pagamento e/ou benefícios, pacote Office intermediário (Excel avançado desejável) e ERP Protheus. É necessário residir próximo a Embu das Artes/SP.",
+   "link": "https://www.trabalhabrasil.com.br/vagas-de-emprego-em-embu-sp/assistente-de-recursos-humanos/9788229?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente Financeiro Pleno - Cobrança Imobiliária",
+   "empresa": "NSK3",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Gestão de cobranças da carteira de imóveis, acompanhamento de garantias locatícias e suporte ao departamento jurídico. Requer capacidade de negociação, organização e proatividade.",
+   "link": "https://atracaodetalentos.totvs.app/nsk3vagas/13/assistente-financeiro-pleno-cobranca-imobiliaria?source=portal&applicationSource=13&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente Recursos Humanos",
+   "empresa": "RH Grandes Talentos",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$3.412,74",
+   "beneficios": [
+    "Vale Refeição: R$70,00 por dia",
+    "Vale Transporte",
+    "Plano de Saúde Bradesco (após o período de experiência)"
+   ],
+   "resumo": "Atuar de forma generalista em rotinas de Recursos Humanos, executando processos de admissão, controle de ponto, apoio ao fechamento de folha, benefícios, atendimento a colaboradores e suporte em recrutamento e seleção.",
+   "link": "https://jobs.quickin.io/rhgrandestalentos/jobs/68a66ad6dca21000139d2a4a?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "ANALISTA AUTOMAÇÃO DE RECURSOS HUMANOS JUNIOR",
+   "empresa": "Bosch Group",
+   "local_modelo": "Campinas/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Programas de Bem-Estar e Saúde",
+    "Assistência médica e odontológica",
+    "Subsídio para medicamentos",
+    "Jornadas de trabalho flexível com política de home office",
+    "Short Friday",
+    "Participação nos lucros e resultados (PLR)",
+    "Plano de previdência privada",
+    "Seguro de vida",
+    "Associação opcional ao Clube da Bosch",
+    "Auxílio creche",
+    "Licença maternidade e adoção estendida",
+    "Licença paternidade e adoção",
+    "Alimentação no local de trabalho e Vale Alimentação",
+    "Ônibus fretado ou Vale Transporte",
+    "Estacionamento gratuito",
+    "Cesta de Natal",
+    "Política de subsídios para cursos técnicos, pós-graduação, MBA, especializações e idiomas",
+    "Universidade corporativa"
+   ],
+   "resumo": "Conduzir projetos de automações e digitalização de processos de RH, apresentações de resultados e participação em projetos relacionados. Exige superior em TI, Administração ou Contábeis, experiência com automação, conhecimento mandatório em Power Automate, N8N, Python, além de inglês intermediário.",
+   "link": "https://www.glassdoor.com.br/job-listing/analista-automa%C3%A7%C3%A3o-de-recursos-humanos-junior-36903-bosch-JV_IC2490130_KO0,51_KE52,57.htm?jl=1010350622586&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Auxiliar de RH",
+   "empresa": "MeuRHOnline",
+   "local_modelo": "São Bernardo do Campo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "R$ 2.305 por mês",
+   "beneficios": [
+    "Convênio médico Amil Bronze, sem custo",
+    "Vale-refeição de R$ 35,00",
+    "Vale-transporte integral ou auxílio de R$ 0,42 por quilômetro",
+    "Vale-natal",
+    "Auxílio home office",
+    "Horário Flexível",
+    "Plano de Saúde",
+    "Vale Refeição",
+    "Vale Transporte"
+   ],
+   "resumo": "Apoiar processos de admissão, desligamento, controle de ponto, férias, benefícios e rotinas de Departamento Pessoal. Requer ensino médio completo ou cursando superior, conhecimento em Excel intermediário e boa comunicação.",
+   "link": "https://www.glassdoor.com.br/job-listing/auxiliar-de-rh-meurhonline-JV_IC2481826_KO0,14_KE15,26.htm?jl=1010348718331&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Coordenador(a) de RH I Generalista",
+   "empresa": "Tm Cuattro",
+   "local_modelo": "Remoto",
+   "modelo": "remoto",
+   "nivel": "Gestão",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Liderança de processos e equipe de Recursos Humanos, abrangendo recrutamento e seleção, indicadores de RH, remuneração, cultura, clima, engajamento, avaliação de desempenho e conformidade trabalhista.",
+   "link": "https://br.talent.com/view?id=643979382228134695&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-12T07:47-03:00",
+   "cargo": "Assistente de RH",
+   "empresa": "Sertran",
+   "local_modelo": "São Joaquim da Barra/SP – Remoto",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "R$ 28 mil a R$ 47 mil por ano",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "O Assistente de RH dará suporte aos processos de Recrutamento & Seleção (R&S) e Desenvolvimento Humano e Organizacional (DHO), atuando na triagem, admissão, treinamentos, relatórios e comunicação interna.",
+   "link": "https://www.jobleads.com/br/job/assistente-de-rh-sao-joaquim-da-barra-sp--sao-joaquim-da-barra--e7228ab026257b8b7222c8f8ef43a5378?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
