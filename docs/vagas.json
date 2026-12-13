@@ -1,27 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-12T22:38-03:00",
+ "atualizado_em": "2026-12-13T05:53-03:00",
  "vagas": [
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Jovem Aprendiz Viveiro de Mudas - Lençóis Paulista",
-   "empresa": "Jovem Aprendiz - Dexco",
-   "local_modelo": "Lençóis Paulista/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Obedecer às normas e os regimentos durante a fase de realização das atividades de formação técnico-profissional na Empresa; Participar das aulas e demais atividades escolares estabelecidas pela Instituição parceira; Executar outras atividades correlatas, a critério de seu superior imediato; Apoio às diversas áreas de…",
-   "link": "https://dexcoaprendiz.gupy.io/job/eyJqb2JJZCI6MTI5NzM0NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-08T08:48-03:00",
    "cargo": "Auxiliar De Farmácia - Farmácia e Logística",
@@ -13798,6 +13778,24 @@
    ],
    "resumo": "Vaga para Técnico de Suporte I em Service Desk com atuação presencial na Zona Sul de São Paulo. Requer formação técnica na área de informática e conhecimentos em suporte técnico.",
    "link": "https://br.jooble.org/jdp/-647603071690410460?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-13T05:53-03:00",
+   "cargo": "Suporte Técnico Bilíngue (Inglês/Português) Multiskill Presencial",
+   "empresa": "CONCENTRIX",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "R$ 3.600,00",
+   "beneficios": [
+    "Vale-Refeição ou Vale-Alimentação (VR/VA)",
+    "Convênio Médico",
+    "Convênio Odontológico",
+    "Wellhub (Gympass)",
+    "Credencial SESC"
+   ],
+   "resumo": "Atendimento técnico receptivo e ativo em português e inglês, diagnóstico de falhas, registro de chamados e cumprimento de SLAs. Vaga 100% presencial na Barra Funda em São Paulo.",
+   "link": "https://www.catho.com.br/vagas/suporte-tecnico-bilingue-inglesportugues-multiskill-presencial-barra-funda/39603713?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
