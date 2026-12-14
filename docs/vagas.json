@@ -1,55 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-13T22:25-03:00",
+ "atualizado_em": "2026-12-14T06:14-03:00",
  "vagas": [
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Programa de Estágio - Marketing",
-   "empresa": "SolvePlan",
-   "local_modelo": "Brasil – Remoto",
-   "modelo": "remoto",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Day off no aniversário",
-    "Home office"
-   ],
-   "resumo": "Durante o estágio, você poderá apoiar o time de Marketing em atividades como; Executar campanhas de Marketing B2B a partir de briefing: montagem de e-mails, landing pages e listas no CRM, sob revisão; Programar publicações do calendário editorial e elaborar rascunhos de textos para aprovação; Produzir e adaptar peças…",
-   "link": "https://solveplan.gupy.io/job/eyJqb2JJZCI6MTI5NjkyMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Recife - Analista Administrativo (Faturamento)",
-   "empresa": "dnata Brasil | Confira nossas vagas!",
-   "local_modelo": "Recife/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Realizar a emissão de invoices e notas fiscais por meio dos sistemas Sapiens/Damarel, garantindo a precisão das informações e o cumprimento dos prazos de faturamento; Conferir e validar valores, tarifas e serviços cobrados aos clientes, assegurando conformidade com as condições comerciais negociadas; Analisar…",
-   "link": "https://dnatabrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzAyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-08T08:48-03:00",
-   "cargo": "Auxiliar Administrativo - 2º T",
-   "empresa": "Assaí Atacadista - O atacadista com 50 anos de tradição! #VemserAssaí",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Dar suporte as áreas da operação;; Gerar etiquetas de recebimento;; Liberar carga para conferências.",
-   "link": "https://assai.gupy.io/job/eyJqb2JJZCI6MTI5NzAyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-08T08:48-03:00",
    "cargo": "Auxiliar Administrativo - 3º Turno",
@@ -13769,6 +13721,65 @@
    ],
    "resumo": "Responsável por fornecer suporte administrativo e garantir a execução eficiente das rotinas administrativas das plantas solares. Atua com gestão documental, logística, suporte aos colaboradores, controle de fornecedores e atendimento às demandas operacionais do escritório.",
    "link": "https://www.jobleads.com/br/job/assistente-administrativo-a--brazil--ea82582af9e52564f932c1f2815b2e7d8?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-14T06:14-03:00",
+   "cargo": "Estágio em Marketing | Performance & Mídia",
+   "empresa": "Luuna Brasil",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Possibilidade de efetivação ao final do estágio",
+    "Bolsa compatível com o mercado",
+    "Plano Médico e Odontológico",
+    "Aulas de Espanhol gratuitas com professor nativo",
+    "Wellhub",
+    "Zenklub",
+    "Seguro de Vida",
+    "VA/VR",
+    "VT",
+    "Day Off no aniversário",
+    "Desconto nos produtos da marca"
+   ],
+   "resumo": "Apoio nas estratégias de Marketing de Performance, acompanhamento de indicadores de mídia paga, análise de resultados e criação de relatórios e dashboards.",
+   "link": "https://luunabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjU0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-14T06:14-03:00",
+   "cargo": "Assistente Administrativo Financeiro",
+   "empresa": "Caderno Nacional",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.800,00",
+   "beneficios": [
+    "vale-refeição de R$ 33,00 por dia (cartão Pluxee)",
+    "vale-transporte conforme necessidade",
+    "assistência médica 100% custeada pela empresa",
+    "assistência odontológica",
+    "Gympass"
+   ],
+   "resumo": "Atividades de contas a pagar e receber, conciliação bancária, emissão de boletos, controle de pagamentos e organização de arquivos. Requisitos incluem ensino superior completo ou cursando em Administração ou áreas correlatas e experiência com rotinas administrativas.",
+   "link": "https://br.indeed.com/viewjob?jk=29b0acca311322d0&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-14T06:14-03:00",
+   "cargo": "Auxiliar Administrativo de Faturamento",
+   "empresa": "Jobbol",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Convênio Farmácia",
+    "Plano de saúde",
+    "Vale Refeição",
+    "Vale Transporte"
+   ],
+   "resumo": "Apoio nas rotinas administrativas, organização de documentos, atendimento e suporte às demandas do escritório em comércio distribuidora de rolamentos localizada em São Paulo.",
+   "link": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-de-faturamento-at-jobbol-4501388203?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
