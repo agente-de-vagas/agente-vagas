@@ -1,6 +1,6 @@
 {
   "repositorio": "agente-de-vagas/agente-vagas",
-  "atualizado_em": "2026-12-16T01:41:16-03:00",
+  "atualizado_em": "2026-12-16T06:22:48-03:00",
   "job_ids": [
     "e3480d4027d01a9335e0",
     "feeef7315a99ae313f91",
@@ -2373,7 +2373,14 @@
     "57cd13742199eccf4943",
     "fa3d77429b62e2b553f4",
     "bf029450bc1a4cffd676",
-    "1a881dd06d84c8111254"
+    "1a881dd06d84c8111254",
+    "29e084b4611082af1e3d",
+    "21b152efa45be57d9c91",
+    "b2fdb7aba8a1b8f0edfe",
+    "1d97deae9ee40b14bde7",
+    "8841eb90d18c68ef90d1",
+    "93560b635a3437a4ad10",
+    "6b68e5e977862b08fdab"
   ],
   "chaves": [
     "f2ae32f3c51cb494ea33",
@@ -4747,6 +4754,13 @@
     "91b61547ed9cb9fd3a45",
     "540cbe8e5eb07baf3062",
     "8ff42e87c029f17d6e4f",
-    "daa438f2a9dcf272d1e0"
+    "daa438f2a9dcf272d1e0",
+    "4e9b0d75dfe5a33cb4db",
+    "3891a6e2f99fe8aa3e25",
+    "06562164ed5440f8023a",
+    "1e31b9fe8e2be2672c02",
+    "7bbc0130d0cacf7cac6a",
+    "2f2098edf9f07482d383",
+    "1c9a4da315246c90adc4"
   ]
 }

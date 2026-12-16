@@ -1,81 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-16T01:41-03:00",
+ "atualizado_em": "2026-12-16T06:22-03:00",
  "vagas": [
-  {
-   "data": "2026-12-09T21:25-03:00",
-   "cargo": "AUXILIAR ADMINISTRATIVO - TIC",
-   "empresa": "Hospital de Transplantes Dr. Euryclides de Jesus Zerbini - SPDM Afiliadas",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Receber ligações telefônicas destinadas a sua área, filtrando os assuntos e encaminhando a ligação conforme a disponibilidade da pessoa procurada, dando a solução mais apropriada em cada caso",
-   "link": "https://htejz.gupy.io/job/eyJqb2JJZCI6MTMwMDgyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-09T21:25-03:00",
-   "cargo": "Jovem Aprendiz - Operador(a) de Loja-Vila Sofia, Zona Sul/SP",
-   "empresa": "Multivarejo",
-   "local_modelo": "Brasil",
-   "modelo": "nao_informado",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Cesta básica"
-   ],
-   "resumo": "Atender e auxiliar os clientes no processo de pagamento de produtos e serviços; Operar com precisão o caixa, registrando todas as transações financeiras; Manter a área do caixa limpa e organizada; Fornecer um atendimento cordial e eficiente aos clientes",
-   "link": "https://www.infojobs.com.br/vaga-de-jovem-aprendiz-operadora-loja-vila-sofia,-zona-sulsp-em-sao-paulo__12292117.aspx?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-09T21:25-03:00",
-   "cargo": "Estágio Presencial - Administração - SÃO PAULO/SP - SP2026000221",
-   "empresa": "Agiel",
-   "local_modelo": "Brasil",
-   "modelo": "nao_informado",
-   "nivel": "Estágio",
-   "salario": "R$ 1.400,00",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "- Revisar planilhas no Excel, relatórios e formulários, verificando rasuras, assinaturas e conformidade com as Boas Práticas de Fabricação (GMP); - Controlar indicadores de qualidade; - Organizar pastas, arquivar documentos obsoletos e atualizar registros vigentes",
-   "link": "https://www.universia.net/br/emprego/cde04e93-74f5-495b-87a7-7b869e0bfd57/administrative-assistant-estagio-presencial-administracao-sao-paulosp-sao-paulo.html?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-09T21:25-03:00",
-   "cargo": "Estágio Presencial - Educação Física - SÃO PAULO/SP - SP2026000217",
-   "empresa": "Agiel",
-   "local_modelo": "Brasil",
-   "modelo": "nao_informado",
-   "nivel": "Estágio",
-   "salario": "R$ 800,00",
-   "beneficios": [
-    "Day off no aniversário"
-   ],
-   "resumo": "- Auxiliar nas aulas de natação baby, adulto e infantil, hidroginástica; - Organizar materiais utilizados nas aulas. Bolsa de estágio: R$ 800,00 por mês; Observação da bolsa: R$ 1.300,00 por mês; Auxílio transporte: R$ 10,60 por dia estagiado; Benefícios: - Curso ead; - Day off",
-   "link": "https://www.universia.net/br/emprego/eb0da78f-b06f-43ae-b8b2-e7284f2c172b/healthcare-assistant-estagio-presencial-educacao-fisica-sao-paulosp-sao-paulo.html?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-09T21:25-03:00",
-   "cargo": "APRENDIZ VAREJO- LESTE/GUARULHO E ABC SÃO PAULO",
-   "empresa": "ISBET",
-   "local_modelo": "Brasil",
-   "modelo": "nao_informado",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "OPORTUNIDADE | JOVEM APRENDIZ - VAREJO; Obrigatório cadastro no site: isbet.org.br; O ISBET está com oportunidades para Jovem Aprendiz na área de Varejo, com vagas para atuação nas regiões da Zona Leste/ABC e Guarulhos de São Paulo. LOCAIS: Zona Leste/ABC e Guarulhos de São Paulo/SP.",
-   "link": "https://www.catho.com.br/vagas/aprendiz-varejo-lesteguarulho-e-abc-sao-paulo/39607489?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
   {
    "data": "2026-12-09T21:25-03:00",
    "cargo": "Menor Aprendiz_1009",
@@ -13671,6 +13597,90 @@
    ],
    "resumo": ": Caso seja aprovado(a), você terá a oportunidade de: Realizar atendimento aos colaboradores e gestores, esclarecendo dúvidas relacionadas ao ponto eletrônico, jornada de trabalho, banco de horas e horas extras",
    "link": "https://kpmg.inhire.app/vagas/7650f852-6f71-4687-9c67-d2c6a2527441/assistente-de-operacoes-i-or-rh-ponto-eletronico?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-16T06:22-03:00",
+   "cargo": "Assistente de RH de Obra",
+   "empresa": "Marko Sistemas Metálicos",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuar no controle de documentação trabalhista de colaboradores e terceiros, gestão de exames médicos, mobilização/desmobilização e conformidade com normas regulamentadoras (NRs) em canteiros de obras.",
+   "link": "https://br.linkedin.com/jobs/view/assistente-de-rh-de-obra-at-marko-sistemas-met%C3%A1licos-4482486309?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-16T06:22-03:00",
+   "cargo": "Assistente Comercial - Setor inspeção",
+   "empresa": "MULTI-HIDRO INDUSTRIA E COMERCIO DE TUBOS, CONEXOES E VALVUL",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Responsável pela emissão de relatórios de inspeção para o setor de saneamento, controle de certificados de qualidade, gestão de planilhas de pedidos e acompanhamento de ensaios de materiais, exigindo formação superior em engenharia ou áreas correlatas.",
+   "link": "https://br.indeed.com/viewjob?jk=2495101c0e6d497a&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-16T06:22-03:00",
+   "cargo": "Assistente Comercial SP",
+   "empresa": "Monte Bravo",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "PLR Semestral",
+    "Plano de Saúde e Odontológico",
+    "Seguro de Vida",
+    "Auxílio Creche / Babá",
+    "Cartão de Benefícios Caju",
+    "Vale Transporte",
+    "TotalPass/Wellhub",
+    "Programa VIK",
+    "OnHappy"
+   ],
+   "resumo": "Apoio às rotinas operacionais e comerciais no suporte aos assessores de investimentos, execução de ordens financeiras e elaboração de relatórios. Requer ensino superior em Administração, Economia, Engenharia ou correlatas, perfil comercial e certificação ANCORD ou CPRO.",
+   "link": "https://br.talent.com/view?id=644816798748508317&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-16T06:22-03:00",
+   "cargo": "Assistente/Consultor Comercial",
+   "empresa": "SALES ROCKET",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.500,00 a R$ 3.000,00 + Comissionamento",
+   "beneficios": [
+    "Refeição no local",
+    "Vale-Alimentação (VA)",
+    "Vale-Transporte (VT)",
+    "Bolsa de 100% nos cursos da escola"
+   ],
+   "resumo": "Atendimento ativo e receptivo a novos clientes, prospecção externa, agendamento de visitas, follow-ups de vendas via WhatsApp e telefone, além de gestão de CRM, acompanhamento de indicadores e relatórios comerciais em uma escola de artes.",
+   "link": "https://www.catho.com.br/vagas/assistenteconsultor-comercial/39245343/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-16T06:22-03:00",
+   "cargo": "Assistente Comercial Interno Pleno",
+   "empresa": "Confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "R$ 1.637,00 + Premiação + VR + VT + Convênio Porto Seguro",
+   "beneficios": [
+    "Premiação por atingimento de metas",
+    "Vale Refeição de R$16,80/dia",
+    "Vale Transporte",
+    "Convênio Porto Seguro"
+   ],
+   "resumo": "Realizar vendas por telefone B2B para o ramo óptico, atuando com prospecção ativa e receptiva, elaboração de orçamentos, emissão de pedidos, pós-venda, suporte a vendedores externos e gestão de carteira de clientes e CRM com foco em metas.",
+   "link": "https://www.oemprego.com.br/vaga-de-emprego/1477154-assistente-comercial-interno-pleno-sao-paulo?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
