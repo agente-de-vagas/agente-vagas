@@ -1,173 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-19T12:12-03:00",
+ "atualizado_em": "2026-12-19T20:30-03:00",
  "vagas": [
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Estágio em Comércio Exterior",
-   "empresa": "Olam Agri Brasil",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Acompanhamento de contratos FOB Auxiliar no; monitoramento da execução dos contratos de compra e venda de commodities; agrícolas. Apoiar o registro, a atualização e a conferência de informações; nos sistemas corporativos ERPs (como OPS e SAP) bem como planilhas e; controles internos da área.",
-   "link": "https://ogacarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "JOVEM APRENDIZ | ESCALA 5X2 - CURITIBA (MANHÃ)",
-   "empresa": "Grupo Panvel",
-   "local_modelo": "Curitiba/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Prestar atendimento diferenciado aos clientes atuando com empatia, divulgando a marca própria e os diferenciais da empresa; atuar no processo de recebimento, estocagem e controle de vencimentos de produtos na loja; auxiliar no processo de guarda e reposição dos produtos na loja conforme padrões estabelecidos",
-   "link": "https://lojaspanvel.gupy.io/job/eyJqb2JJZCI6MTMwMjY0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Recepcionista Ambulatório | Recife",
-   "empresa": "Grupo GSH",
-   "local_modelo": "Recife/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Acolhimento e direcionamento dos pacientes; Conhecimento sobre autorização de planos de saúde; Garantir o correto preenchimento de planilhas e controles internos; Monitorar e atuar no envio das pesquisas de satisfação dos pacientes atendidos no ambulatório",
-   "link": "https://grupogsh.gupy.io/job/eyJqb2JJZCI6MTI5ODE1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Estagiário/Estagiária I (UNIDADE)",
-   "empresa": "Ambev",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "A rotina do cargo inclui: - Realizar as atividades definidas no seu programa de estágio e cumprir com as atividades de suporte na sua área de atuação. - Zelar pelos procedimentos segurança do trabalho, 5S e dos programas de excelência da Área.",
-   "link": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTMwMjYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Programa de Estágio Diálogo 2027 | Engenharia Civil",
-   "empresa": "Diálogo Engenharia",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "R$ 2.900,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Apoiar os engenheiros nas atividades e rotinas do canteiro de obras; Acompanhar a execução dos serviços, contribuindo para o controle e a organização das atividades; Auxiliar no acompanhamento dos processos relacionados à qualidade da obra; Apoiar o acompanhamento de planejamentos, orçamentos e processos construtivos",
-   "link": "https://dialogo.gupy.io/job/eyJqb2JJZCI6MTMwMjU5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Auxiliar Administrativo - Almoxarifado (Vaga Exclusiva PCD)",
-   "empresa": "Check Up Hospital",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "R$ 1.945,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário",
-    "Estacionamento"
-   ],
-   "resumo": "Realizar diariamente o escaneamento, quando necessário, e arquivamento das Requisições de Materiais atendidas, Notas Fiscais lançadas, Entrada de Materiais Consignados, etc; Auxiliar na identificação das prateleiras, geladeiras e caixas do setor de Almoxarifado",
-   "link": "https://checkuphospital.gupy.io/job/eyJqb2JJZCI6MTMwMjYzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Comercial I - Vida Associação | Belo Horizonte",
-   "empresa": "Alper Carreiras",
-   "local_modelo": "Belo Horizonte/MG – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "PLR",
-    "Auxílio-creche"
-   ],
-   "resumo": "Descrição do Cargo: Garantir a eficiência do fluxo de agendamentos e o suporte operacional à força de vendas, atuando no contato ativo com clientes e na gestão rigorosa de agendas e indicadores.",
-   "link": "https://alpercarreiras.gupy.io/job/eyJqb2JJZCI6MTI0MzY2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "JOVEM APRENDIZ | ESCALA 5X2 - CAMPO MOURÃO",
-   "empresa": "Grupo Panvel",
-   "local_modelo": "Campo Mourão/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Prestar atendimento diferenciado aos clientes atuando com empatia, divulgando a marca própria e os diferenciais da empresa; atuar no processo de recebimento, estocagem e controle de vencimentos de produtos na loja; auxiliar no processo de guarda e reposição dos produtos na loja conforme padrões estabelecidos",
-   "link": "https://lojaspanvel.gupy.io/job/eyJqb2JJZCI6MTMwMjYzNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Recepcionista (Fazenda Ibirá/SP) - Temporária",
-   "empresa": "AFPESP",
-   "local_modelo": "Ibirá/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Seguro de vida"
-   ],
-   "resumo": "📌 O que você vai fazer: ; Apoiar na execução das atividades de recepção e atendimento aos associados durante o check-in, check-out e em dúvidas/auxílio durante a hospedagem, seguindo orientações e zelando pelo cumprimento dos padrões de qualidade estabelecidos",
-   "link": "https://afpesp.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Auxiliar Administrativo",
-   "empresa": "GRUPO ND",
-   "local_modelo": "Florianópolis/SC – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Receber, conferir, classificar, lançar e integrar documentos fiscais no sistema; Cadastrar fornecedores; Apanhar as assinaturas dos Gestores que demandaram as despesas nos respectivosdocumentos fiscais",
-   "link": "https://talentosnd.gupy.io/job/eyJqb2JJZCI6MTMwMjYyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-15T04:12-03:00",
    "cargo": "ASSISTENTE ADMINISTRATIVO - FORTALEZA/CE",
@@ -13752,6 +13586,155 @@
    ],
    "resumo": "A vaga exige atuação em rotinas de Recrutamento e Seleção, Departamento Pessoal, controle de ponto, benefícios e atendimento interno. Requer ensino superior completo ou cursando e experiência prévia em rotinas de DP.",
    "link": "https://br.linkedin.com/jobs/view/assistente-de-recursos-humanos-departamento-pessoal-at-ecol%C3%B3gica-equipamentos-4503040953?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Administrativo Financeiro",
+   "empresa": "Empresa Confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação em rotinas administrativas e financeiras, controle de documentos, apoio em contas a pagar e receber, e atualização de sistemas. Requer Ensino Médio completo e conhecimento em Pacote Office, com diferencial para Ensino Superior e experiência prévia.",
+   "link": "https://www.catho.com.br/vagas/assistente-administrativo-financeiro-republica-sao-paulo-sp/38516797/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente de BPO Financeiro",
+   "empresa": "SKZ OBERLE SERVICOS LTDA",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A vaga exige atividades de contas a pagar e receber, faturamento, conciliação bancária, extração de relatórios e atendimento ao cliente. Os pré-requisitos incluem graduação em Administração ou áreas afins, habilidade em Excel, experiência mínima de 2 anos e conhecimento desejável no sistema Omie.",
+   "link": "https://br.indeed.com/viewjob?jk=e44d54ec94bde068&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Financeiro BPO",
+   "empresa": "Confidencial",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "R$ 2.700,00 a R$ 3.500,00",
+   "beneficios": [
+    "Assistência médica",
+    "Assistência odontológica",
+    "Seguro de vida",
+    "Day Off no mês do aniversário",
+    "TotalPass",
+    "Auxílio creche/babá",
+    "Vale-refeição no cartão Swile no valor de R$ 704.00 mês"
+   ],
+   "resumo": "Vaga para Assistente Financeiro BPO com foco em contas a pagar, contas a receber, conciliação bancária, atendimento a múltiplos clientes e manuseio de planilhas com grande volume de dados. Requer experiência prévia em BPO financeiro.",
+   "link": "https://contalents.com.br/vaga/163521-assistente-financeiro-bpo-zona-oeste-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente de Recursos Humanos",
+   "empresa": "GIGROUP",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Refeição: R$ 31,00/dia",
+    "Vale Alimentação: R$ 174,10/mensal",
+    "Assistência médica",
+    "Vale Transporte"
+   ],
+   "resumo": "Apoio a rotinas administrativas e de RH, controle de ponto e apontamentos, atualização de planilhas e atendimento a clientes e colaboradores. Vaga em modelo híbrido na Zona Oeste de São Paulo.",
+   "link": "https://www.catho.com.br/vagas/assistente-de-recursos-humanos-zona-oestesp/39314153/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Administrativo - Facilities",
+   "empresa": "Vibra Foods",
+   "local_modelo": "Sete Lagoas/MG – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Apoiar nas rotinas de facilities, incluindo preparação para auditorias, organização de traslados, locação de veículos, requisições de compras e notas fiscais no sistema SAP, e controle de materiais. Requer Ensino Médio completo, Pacote Office intermediário e CNH B.",
+   "link": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTMwNTU5NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Financeiro (Hotel)",
+   "empresa": "Hotéis",
+   "local_modelo": "Itu/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Apoiar rotinas de contas a pagar e receber, lançamentos e conciliações bancárias, conferência de notas fiscais, organização de documentos e elaboração de relatórios financeiros.",
+   "link": "https://cacaushow-hoteis.gupy.io/job/eyJqb2JJZCI6MTMwNTc4NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Administrativo (Hotel)",
+   "empresa": "Hotéis",
+   "local_modelo": "Itu/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação nas rotinas administrativas da área financeira de hotéis, com foco em contas a receber, conferência de documentos, atualização de planilhas e controle de recebimentos, garantindo a organização e a eficiência dos processos.",
+   "link": "https://cacaushow-hoteis.gupy.io/job/eyJqb2JJZCI6MTMwNTc4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Analista Administrativo (Hotel) | Cacau Park",
+   "empresa": "Parques",
+   "local_modelo": "Itu/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
+   ],
+   "resumo": "Apoio nas rotinas administrativas da área de Rides, controle de documentos, elaboração de planilhas e relatórios, acompanhamento de cronogramas e interface com fornecedores nacionais e internacionais.",
+   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Administrativo (Hotel) | Cacau Park",
+   "empresa": "Parques",
+   "local_modelo": "Itu/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
+   ],
+   "resumo": "Atuar nas rotinas administrativas da área financeira dos hotéis, com foco em contas a receber, controle de documentos, conferência de boletos, atualização de planilhas e acompanhamento de pendências. Requer ensino médio completo, vivência em rotinas administrativas e conhecimentos de Excel.",
+   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T20:30-03:00",
+   "cargo": "Assistente Financeiro",
+   "empresa": "Parques",
+   "local_modelo": "Itu/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
+   ],
+   "resumo": "Apoiar rotinas administrativas e financeiras de hotéis, incluindo contas a pagar/receber, conciliação bancária, lançamentos em sistemas e planilhas, controle de despesas e conferência de documentos.",
+   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   }
  ]
 }
