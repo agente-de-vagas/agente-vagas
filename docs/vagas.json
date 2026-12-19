@@ -1,145 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-18T20:58-03:00",
+ "atualizado_em": "2026-12-19T12:12-03:00",
  "vagas": [
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Jovem Aprendiz - MATUTINO",
-   "empresa": "Kaizen - A Casa da Autopeça",
-   "local_modelo": "Guará/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 761,55",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Responsável pelo recebimento e armazenamento de mercadorias; conferência de NF; reposição e organização de estoque com endereçamento; separação de mercadorias, entre outras atividades correlatas.",
-   "link": "https://kaizen.gupy.io/job/eyJqb2JJZCI6MTMwMjY3MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Financeiro",
-   "empresa": "Evolve",
-   "local_modelo": "Brasília/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação"
-   ],
-   "resumo": "DESCRIÇÃO DE ATIVIDADES; Acompanhar os pedidos de compras das unidades, conferindo documentos e solicitações de pagamento; Controlar e lançar notas fiscais e boletos de fornecedores no sistema financeiro, garantindo que as informações estejam completas e corretas",
-   "link": "https://academiaevolve.gupy.io/job/eyJqb2JJZCI6MTMwMjY2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Administrativo de Manutenção - Lime Duarte/MG",
-   "empresa": "Vigor Alimentos",
-   "local_modelo": "Lima Duarte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Executar atividades administrativas relacionadas ao planejamento e controle da manutenção da unidade; Apoiar o Planejamento e Controle de Manutenção (PCM) no acompanhamento das rotinas e processos do setor; Organizar, controlar e arquivar documentos técnicos e administrativos da área de manutenção",
-   "link": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwMjY2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Auxiliar Administrativo - Portaria",
-   "empresa": "Trombini Embalagens S.A.",
-   "local_modelo": "Fraiburgo/SC – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "PLR",
-    "Auxílio-creche",
-    "Estacionamento"
-   ],
-   "resumo": "- Realizar o atendimento aos clientes internos e externos,; fazendo as devidas liberações e controles;- Controlar o fluxo de correspondências;- Controle de solicitações de taxi e relatório de saída com veículos próprios;- Agendamento de carga/descarga;- Emissão de TAG de pesagem;- Liberação de acesso de veículos;-…",
-   "link": "https://trombini.gupy.io/job/eyJqb2JJZCI6MTMwMjY1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Auxiliar Administrativo - Centro de Diagnóstico e Tratamento - São Lucas Hospital Particular e Convênios",
-   "empresa": "Santa Casa BH",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "R$2.154,50",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Auxílio-creche"
-   ],
-   "resumo": "Elaborar cartas de comunicados internos e de cobranças de serviços prestados por médicos e exames externos; Conferir e solicitar reposição de materiais de escritório, conforme necessidades apresentadas e em sintonia com o superior imediato; Cancelar exames internos no SGH, conforme orientações do superior imediato",
-   "link": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5Njg2ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Estágio TI - Gestão de Projetos",
-   "empresa": "Cebrace",
-   "local_modelo": "Jacareí/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde"
-   ],
-   "resumo": "Auxiliar o time de projetos, identificar necessidades de melhorias, interação com diferentes áreas internas, realizar atividades administrativas. Apoiar no controle de cronogramas, escopos, organização de reuniões, e atividades essenciais para o andamento dos projetos.",
-   "link": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Recepcionista (12x36) / CEDIP Bom Retiro",
-   "empresa": "Carreiras Pilar Hospital",
-   "local_modelo": "Curitiba/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Realizar atendimento ao paciente. Realizar cadastro do paciente. Geração de pedidos de exames do PA e Internados Lançamento de exames particulares; Agendamento de exames. Liberação de guias. Impressão de Imagens e documentos. Agendamento via telefone, Whatsapp e pessoalmente .",
-   "link": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Estágio Operações | Duque de Caxias/RJ",
-   "empresa": "Supergasbras",
-   "local_modelo": "Duque de Caxias/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Descrição da área: Área responsável pelo planejamento, gestão e controle da produção, manutenção industrial e predial, segurança, meio ambiente e projetos industriais no parque de engarrafamento",
-   "link": "https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-15T04:12-03:00",
    "cargo": "Estágio em Comércio Exterior",
@@ -13751,6 +13613,145 @@
    ],
    "resumo": "O que te espera no dia a dia: Controlar; documentação de contratos de vendas; Controlar o; abastecimento de folhetos e merchandising; Controlar os; serviços gerais da Loja (segurança, limpeza, correios); Elaborar; stickers e cartões de preços dos exibidores; Reportar a",
    "link": "https://lojasclaro.gupy.io/job/eyJqb2JJZCI6MTMwMjM3MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente Financeiro - Contas a Receber",
+   "empresa": "EXPERT CONSULTORIA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "VR",
+    "VT",
+    "Auxilio Mobilidade",
+    "Convênio médico após experiência",
+    "Sesc",
+    "PLR",
+    "Gympass",
+    "Convênio com faculdade"
+   ],
+   "resumo": "Atuação na área financeira com foco em contas a receber, realizando atendimento e comunicação com clientes. Requer ensino médio completo, boa comunicação e experiência prévia na área financeira.",
+   "link": "https://www.catho.com.br/vagas/assistente-financeiro-contas-a-receber/38632491/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente Administrativo/Financeiro",
+   "empresa": "Recruta Simples",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Salário competitivo",
+    "Oportunidades de crescimento e desenvolvimento profissional"
+   ],
+   "resumo": "Apoiar operações administrativas e financeiras diárias, incluindo contas a pagar e receber, emissão de notas fiscais, atendimento, elaboração de relatórios e controle de agenda. Requer experiência administrativa/financeira e Pacote Office, sendo diferencial Excel avançado e Power BI.",
+   "link": "https://br.indeed.com/viewjob?jk=babb0a2033f33285&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Auxiliar Administrativo(a) | Caixa",
+   "empresa": "Fortbras",
+   "local_modelo": "Serra/ES – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Responsável por atendimento ao cliente, operação financeira do caixa de loja e suporte às rotinas administrativas e financeiras. Requer ensino médio completo, Pacote Office e experiência anterior com rotinas administrativas e de caixa.",
+   "link": "https://fortbras.gupy.io/job/eyJqb2JJZCI6MTMwNDM1MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Analista Backoffice Jr.",
+   "empresa": "Unidas",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Convênio Médico",
+    "Convênio Odontológico",
+    "Seguro de Vida",
+    "Vale Transporte",
+    "Vale Refeição e/ou Alimentação",
+    "Cartão Farmácia",
+    "WellHub",
+    "Clube de Vantagens",
+    "Cartão flex",
+    "Programa de Lucros e Resultados"
+   ],
+   "resumo": "Foco no atendimento do cliente de carro por assinatura, realizando a gestão de contratos nas etapas pós-assinatura até o recebimento do veículo. Requer experiência com atendimento, resolução de problemas, Excel e boa comunicação.",
+   "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTMwNTcyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente de Atendimento B2B e Marketing Digital",
+   "empresa": "PAULIMAR CONFECCOES LTDA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "A partir de R$ 2.500,00",
+   "beneficios": [
+    "Vale transporte",
+    "Café da manhã"
+   ],
+   "resumo": "Realizar atendimento a clientes B2B via WhatsApp, acompanhar demandas comerciais, responder dúvidas e apoiar ações de marketing digital e comunicação de produtos. Requer boa comunicação escrita, organização e noções de marketing digital.",
+   "link": "https://vaga-ja.com/vagas/paulimar-confeccoes-ltda/assistente-de-atendimento-b2b-e-marketing-digital?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente Financeiro",
+   "empresa": "Grupo DNR",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Day Off Aniversário",
+    "Plano de saúde",
+    "Plano odontológico",
+    "TotalPass",
+    "Vale Refeição",
+    "Plataforma de assistência jurídica e psicológica",
+    "Parcerias com instituições de ensino"
+   ],
+   "resumo": "Apoio às rotinas financeiras, acompanhamento de fluxo de caixa, programação de pagamentos, conciliação bancária e contas a pagar e receber. Requer ensino superior em andamento e experiência prévia na área financeira.",
+   "link": "https://br.indeed.com/viewjob?jk=075216477edbaf1a&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente de RH Operacional",
+   "empresa": "Malka Gestão de Pessoas",
+   "local_modelo": "Caieiras/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação com rotinas de recursos humanos, incluindo recrutamento e seleção, departamento pessoal, treinamento, capacitação e integrações. Requer domínio do Pacote Office e forte comunicação.",
+   "link": "https://vagas.rhmax.com.br/1D64?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-19T12:12-03:00",
+   "cargo": "Assistente de Recursos Humanos - Departamento Pessoal",
+   "empresa": "Ecológica Equipamentos",
+   "local_modelo": "Osasco/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Plano de saúde",
+    "Plano odontológico",
+    "Vale-transporte",
+    "Vale-refeição/alimentação"
+   ],
+   "resumo": "A vaga exige atuação em rotinas de Recrutamento e Seleção, Departamento Pessoal, controle de ponto, benefícios e atendimento interno. Requer ensino superior completo ou cursando e experiência prévia em rotinas de DP.",
+   "link": "https://br.linkedin.com/jobs/view/assistente-de-recursos-humanos-departamento-pessoal-at-ecol%C3%B3gica-equipamentos-4503040953?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
