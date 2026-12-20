@@ -1,109 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-20T12:29-03:00",
+ "atualizado_em": "2026-12-20T20:52-03:00",
  "vagas": [
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "328631 - ESTAGIARIA SUPERIOR 6H - FISCAL E TRIBUTARIA - EXCLUSIVA MULHER",
-   "empresa": "VLI - portal de vagas externas",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Apoiar os analistas na apuração de tributos diretos e indiretos; Auxiliar no levantamento, organização e controle de documentos fiscais; Acompanhar notas fiscais de remessa e retorno, monitorando prazos e pendências; Apoiar as atividades de compliance fiscal, controles internos e governança",
-   "link": "https://vli-vagas-externas.gupy.io/job/eyJqb2JJZCI6MTI5OTk2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Financeiro",
-   "empresa": "Elevemed",
-   "local_modelo": "Salvador/BA – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde"
-   ],
-   "resumo": "Recepcionar pagamentos referentes a compras, serviços, impostos e outros compromissos da empresa; Validar autenticidade dos documentos recepcionados e o atendimento às regras de preenchimento, pelos Departamentos; Periodicamente, alimentar acompanhamento (Follow-Up) físico, dos pagamentos",
-   "link": "https://elevemed.gupy.io/job/eyJqb2JJZCI6MTMwMjU5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "PROGRAMA DE ESTÁGIO 2027 - JUIZ DE FORA",
-   "empresa": "Mercedes-Benz Caminhões & Ônibus",
-   "local_modelo": "Juiz de Fora/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde"
-   ],
-   "resumo": "Valorizamos nossos estagiários e proporcionamos igualdade de oportunidades em um ambiente corporativo que promove o crescimento tanto profissional quanto pessoal, capacitando-os a se destacarem como profissionais de alta performance.",
-   "link": "https://mercedes-benzcaminhoeseonibus.gupy.io/job/eyJqb2JJZCI6MTMwMjU4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "ESTÁGIO SUPERIOR - 2027",
-   "empresa": "Oji Papéis Especiais",
-   "local_modelo": "Piracicaba/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Colaborar com equipes do departamento que atua, auxiliando em projetos específicos, pesquisa, análise de dados e outras tarefas atribuídas. Prestar suporte nas atividades administrativas, como organização de documentos, agendamento de reuniões e elaboração de relatórios.",
-   "link": "https://estagioojipapeis.gupy.io/job/eyJqb2JJZCI6MTMwMTcyMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Jovem Aprendiz - Comercial",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Estacionamento"
-   ],
-   "resumo": "O que você vai fazer no dia a dia: Apoio e Atendimento: Dar suporte à nossa rede tirando dúvidas sobre projetos comerciais via ticket no Portal, Whats App, telefone e e-mail. Organização de Eventos e Reuniões: Agendar encontros, criar convites/invites, organizar agendas e enviar comunicados.",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwMjU5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Recepcionista Hospital Veterinário - Seres Campinas Norte Sul",
-   "empresa": "Petz",
-   "local_modelo": "Campinas/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Day off no aniversário"
-   ],
-   "resumo": "Responsável pelo atendimento inicial, encantamento ao cliente, cadastro, atendimento telefônico, suporte ao médico veterinário em suas rotinas, visando atingir e superar as expectativas de satisfação dos clientes externos e internos; Abrangência: no mercado brasileiro e nos limites de despesas previstas no orçamento",
-   "link": "https://petz.gupy.io/job/eyJqb2JJZCI6MTMwMjU1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-15T04:12-03:00",
    "cargo": "ESTÁGIO TÉCNICO - 2027",
@@ -13744,6 +13642,113 @@
    ],
    "resumo": "Atendimento e suporte a redes de concessionárias e operações internas, gerenciamento de pedidos e entregas, resolução de solicitações via chamados e controle de SLA.",
    "link": "https://br.indeed.com/viewjob?jk=163f8f83fce65281&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Auxiliar de operações logísticas",
+   "empresa": "Randstad Brasil",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 1.880,00",
+   "beneficios": [
+    "Transporte Fretado",
+    "Refeição no Local",
+    "Telemedicina Randstad"
+   ],
+   "resumo": "Vaga para auxiliar nas operações logísticas da SHEIN em Guarulhos. Não exige experiência anterior, requer apenas Ensino Fundamental Completo e contrato inicial temporário.",
+   "link": "https://www.randstad.com.br/vagas/auxiliar-de-operacoes-logisticas-shein-grucumbica_jardim-guarulhos_47637389/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Técnico de Suporte N1",
+   "empresa": "Digisystem",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação como ponto único de contato de TI, registro e acompanhamento de chamados, suporte remoto N1, diagnóstico de incidentes, orientação a usuários e reporte de problemas críticos.",
+   "link": "https://br.linkedin.com/jobs/view/t%C3%A9cnico-de-suporte-n1-at-digisystem-it-solutions-4491029508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Recepcionista Jr",
+   "empresa": "Lab Vagas",
+   "local_modelo": "Araraquara/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 1.289,07",
+   "beneficios": [
+    "Gympass",
+    "Day Off de Aniversário",
+    "Vale Alimentação de R$ 265,00",
+    "Norden Coparticipativo",
+    "Uniodonto"
+   ],
+   "resumo": "Responsável por realizar cadastro de exames laboratoriais, atendimento telefônico, orientação a pacientes, execução de autorizações junto a convênios e entrega de resultados. Requer ensino médio completo, bom relacionamento interpessoal e facilidade com atendimento ao cliente.",
+   "link": "https://laboratoriobuainain.gupy.io/job/eyJqb2JJZCI6MTMwNTgyNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Estágio Administrativo | Controladoria Jurídica",
+   "empresa": "QCA",
+   "local_modelo": "Recife/PE – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bolsa de Estágio compatível com as práticas de mercado",
+    "Ajuda de custo",
+    "Seguro de Vida",
+    "Gympass",
+    "Day Off de aniversário",
+    "Programa de incentivo à saúde emocional: Moodar"
+   ],
+   "resumo": "Auxiliar no cadastro de processos e análise de documentos na controladoria jurídica, preenchendo planilhas e atualizando sistemas internos. Requer estar cursando Ensino Superior em Administração, conhecimento básico em Pacote Office e perfil organizado.",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNTY5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Assistente de Marketing",
+   "empresa": "Randoncorp",
+   "local_modelo": "Osasco/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de Saúde Bradesco",
+    "Plano Odontológico",
+    "Wellhub (Gympass)",
+    "Previdência Privada",
+    "Participação nos Lucros e Resultados (PLR)",
+    "Restaurante no local",
+    "Estacionamento no local",
+    "Cesta Básica ou Cartão Alimentação",
+    "Vale-Transporte",
+    "Seguro de Vida",
+    "Convênio Farmácia",
+    "Cooperativa de Crédito",
+    "Crédito Consignado"
+   ],
+   "resumo": "Apoio no planejamento, organização e execução de campanhas de marketing, controle de orçamento, materiais promocionais, eventos e comunicação. Requer ensino médio completo e conhecimento em Pacote Office, com foco em Excel.",
+   "link": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTMwMzYzNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-20T20:52-03:00",
+   "cargo": "Sp Expert em Interação Suporte Técnico Gamer",
+   "empresa": "Teleperformance (BuscarVagas)",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 1.551,00",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento e suporte técnico a clientes para consoles Xbox e jogos de PC, registro de chamados, garantia de metas e oferta de suporte pago. Requer ensino médio completo, experiência em suporte técnico e afinidade com o universo gamer.",
+   "link": "https://br.jobrapido.com/jobpreview/1617162682459226112?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
