@@ -1,210 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-19T20:30-03:00",
+ "atualizado_em": "2026-12-20T12:29-03:00",
  "vagas": [
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO - FORTALEZA/CE",
-   "empresa": "Cogna Educação",
-   "local_modelo": "Fortaleza/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "- Atendimento ao aluno, com a utilização das plataformas internas;- Análise das questões financeiras referente a matrícula e esclarecimento de dúvidas;- Preenchimento de planilhas, abertura e acompanhamento de demandas internas;- Realizar negociação de débitos;- Atuar na retenção e fidelização do alunado.- Trabalhar…",
-   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5OTE0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Recepcionista",
-   "empresa": "Veiga & Postal",
-   "local_modelo": "Valinhos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Atendimento ao cliente; Atender e filtrar ligações; Envio e controle de correspondências; Entrega de documentos; Controle de visitantes; Demais processos na área.",
-   "link": "https://veigaepostal.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "0710/SP - Assistente Administrativo de Agência - Agência Pindamonhangaba/SP",
-   "empresa": "Sicredi",
-   "local_modelo": "Pindamonhangaba/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Atuar como ponto de apoio operacional da agência, garantindo o bom funcionamento das rotinas administrativas; Dar suporte direto aos colegas da área de negócios, contribuindo para a fluidez dos processos e atendimento aos associados",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Financeiro – Matarazzo",
-   "empresa": "Trabalhe com a RSM",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Day off no aniversário"
-   ],
-   "resumo": "Recebimento e Conferência de Documentos: Receber, conferir e validar documentos financeiros, garantindo precisão e conformidade para processamento; Organização e Arquivamento de Documentos: Organizar e arquivar documentos de forma segura, assegurando fácil acesso e integridade das informações",
-   "link": "https://rsmbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjQ3NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO(A) ( HAUER - CURITIBA/PR)",
-   "empresa": "McDonald's Restaurante - Arcos Dorados",
-   "local_modelo": "Curitiba/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Como será o seu dia a dia (spoiler: gerar muitos sorrisos faz parte do pacote)!Auxiliar o Gerente de Unidade de Negócios no fechamento das marcações de ponto, tratando todas as irregularidades quando necessário",
-   "link": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Estágio em Gestão de Pessoas (RH)",
-   "empresa": "Software.com.br",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "R$1.200,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Day off no aniversário",
-    "Home office",
-    "Estacionamento"
-   ],
-   "resumo": "Apoiar os processos de recrutamento e seleção, incluindo divulgação de vagas, triagem de currículos, contato com candidatos e agendamento de entrevistas; Dar suporte aos processos admissionais e de integração de novos colaboradores; Auxiliar nos processos de desligamento e controle de documentação",
-   "link": "https://software.gupy.io/job/eyJqb2JJZCI6MTMwMjYyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Assistente Administrativo Vaga Exclusiva PCD | Afya Faculdade de Medicina de Itajubá",
-   "empresa": "Afya",
-   "local_modelo": "Itajubá/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Realizar atendimento aos estudantes de forma presencial e digital, garantindo acolhimento, escuta ativa e resolutividade das demandas. Orientar os estudantes sobre procedimentos, prazos, documentos e serviços acadêmicos. Registrar, acompanhar e direcionar solicitações nos canais e sistemas institucionais.",
-   "link": "https://afya.gupy.io/job/eyJqb2JJZCI6MTMwMDU3NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Jovem Aprendiz Tirolez (Lins-SP)",
-   "empresa": "Tirolez",
-   "local_modelo": "Lins/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Controle de planilhas; Controle de arquivos e documentações; Controle e lançamento de Notas Fiscais; Atuação com toda equipe da área, como suporte em varias demandas.",
-   "link": "https://tirolez.gupy.io/job/eyJqb2JJZCI6MTMwMDk2NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "Auxiliar Administrativo - Santos/SP",
-   "empresa": "Genesis Group",
-   "local_modelo": "Ibiporã/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Day off no aniversário"
-   ],
-   "resumo": "Auxiliar os analistas, supervisores e; coordenadores nas rotinas administrativas; Organizar, digitalizar, digitar e; arquivar documentos e correspondências; Atender e direcionar chamadas; telefônicas e solicitações internas; Apoiar a elaboração e a atualização de; relatórios e planilhas",
-   "link": "https://genesis.gupy.io/job/eyJqb2JJZCI6MTI5ODM0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "SENAI - Analista Administrativo JR (Aracruz)",
-   "empresa": "FINDES",
-   "local_modelo": "Aracruz/ES – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 3.844,15",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Executar e acompanhar processos administrativos da área, por meio do cumprimento de fluxos, normas, procedimentos internos e utilização de sistemas corporativos, visando assegurar a continuidade operacional e o cumprimento dos prazos estabelecidos",
-   "link": "https://findes.gupy.io/job/eyJqb2JJZCI6MTMwMDIzNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-15T04:12-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO",
-   "empresa": "Vagas",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Plano de saúde",
-    "PLR",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Atuar na execução, análise e acompanhamento dos processos administrativos e operacionais da conta Hapvida, garantindo a integridade das informações nos sistemas Simpress, a atualização dos controles, o cumprimento dos fluxos estabelecidos e a qualidade das entregas ao cliente, contribuindo para a eficiência…",
-   "link": "https://vagasconfidenciais01.gupy.io/job/eyJqb2JJZCI6MTI5ODM0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-15T04:12-03:00",
    "cargo": "328631 - ESTAGIARIA SUPERIOR 6H - FISCAL E TRIBUTARIA - EXCLUSIVA MULHER",
@@ -13735,6 +13532,218 @@
    ],
    "resumo": "Apoiar rotinas administrativas e financeiras de hotéis, incluindo contas a pagar/receber, conciliação bancária, lançamentos em sistemas e planilhas, controle de despesas e conferência de documentos.",
    "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Auxiliar de Logística",
+   "empresa": "Irene",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Responsável por auxiliar nas atividades de recebimento, armazenamento, separação e expedição de produtos, além de controle de estoque e carga/descarga de mercadorias.",
+   "link": "https://br.indeed.com/viewjob?jk=0b4afa891774efc1&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Auxiliar de Operações de Logística Júnior",
+   "empresa": "Hosplog Logística",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 1.812,88",
+   "beneficios": [
+    "Insalubridade: R$ 324,20",
+    "VR: R$ 37,80",
+    "VA: R$ 71,50"
+   ],
+   "resumo": "Auxiliar nas operações de logística em ambiente hospitalar (Hospital HSPM), em escala 12x36, com exigência de Ensino Médio completo. Vaga exclusiva para PCD.",
+   "link": "https://br.linkedin.com/jobs/view/auxiliar-de-opera%C3%A7%C3%B5es-de-logistica-junior-%E2%99%BF-vaga-exclusiva-para-pcd-centro-de-s%C3%A3o-paulo-at-grupo-unihealth-4471583418?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Agente de Suporte Técnico",
+   "empresa": "Telehelp",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Atendimento mensal com nutricionista",
+    "Seguro de Vida",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Orientação médica por telefone",
+    "TotalPass",
+    "TotalMind",
+    "Programa de apoio psicológico, jurídico, financeiro e social",
+    "Vale-refeição ou vale-alimentação",
+    "Programa de descontos em farmácias",
+    "Day off no aniversário",
+    "Instalação do serviço Telehelp para familiares"
+   ],
+   "resumo": "A vaga de Assistente de Suporte Técnico envolve atendimento ativo e receptivo a clientes para orientações de manutenção, reparo remoto de programação de equipamentos, suporte a clientes internos e navegação em aplicativo da empresa.",
+   "link": "https://www.infojobs.com.br/vaga-de-agente-atendimento-suporte-tecnico-em-sao-paulo__12235569.aspx?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Analista de Suporte Técnico Júnior",
+   "empresa": "Carreiras Eletromidia",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica e odontológica",
+    "Seguro de vida",
+    "Cartão flexível (Refeição/Alimentação)",
+    "Vale Transporte",
+    "PLR anual",
+    "Total Pass",
+    "Day Off no seu aniversário",
+    "Sorteios de ingressos para diversas experiências",
+    "Clube de Descontos Samsung",
+    "Parcerias educacionais",
+    "Convênio +Sesc"
+   ],
+   "resumo": "Monitorar status de terminais, atuar em chamados N1/N2 solucionando falhas de forma remota, coordenar atendimentos presenciais de campo respeitando SLA e operar o CMS para programação de conteúdos.",
+   "link": "https://eletromidia.gupy.io/jobs/12733473?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Técnico de Suporte I Field",
+   "empresa": "TIVIT",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Refeição ou Alimentação",
+    "Assistência médica e Odontológica",
+    "Convênio Farmácia",
+    "Seguro de Vida",
+    "TIVIT Club",
+    "Programa de aceleração de carreira",
+    "Programa de certificações",
+    "MOBIFLIX"
+   ],
+   "resumo": "Atuação em regime de urgência no Aeroporto de Congonhas com suporte técnico de campo, microinformática, redes, cabeamento, gerenciamento de chamados e atendimento a usuários.",
+   "link": "https://www.catho.com.br/vagas/tecnico-de-suporte-i-field/38740290/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "Lojas Renner",
+   "local_modelo": "Rio de Janeiro/RJ – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento ao cliente, reposição e organização de produtos, auxílio em etiquetas e manutenção dos padrões de merchandising na loja física.",
+   "link": "https://lojasrenner.gupy.io/job/eyJqb2JJZCI6MTMwNTgwNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Auxiliar de Logística - Shopee",
+   "empresa": "RANDSTAD SP",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Refeição no local",
+    "fretado ou auxilio mobilidade",
+    "seguro de vida",
+    "telemedicina",
+    "Vale alimentação"
+   ],
+   "resumo": "Vaga temporária para auxiliar de logística na Shopee com foco em receber, movimentar, conferir e expedir produtos, além de preencher planilhas e monitorar indicadores operacionais. Exige ensino fundamental e residência em regiões específicas de São Paulo.",
+   "link": "https://www.catho.com.br/vagas/auxiliar-de-logistica-shopee-inicio-imediato/39745508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Auxiliar de Logística 5x2",
+   "empresa": "RANDSTAD SP",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.220,00 por mês",
+   "beneficios": [
+    "Refeitório no Local",
+    "Transporte Fretado",
+    "Telemedicina Dr. Randstad",
+    "Seguro de Vida"
+   ],
+   "resumo": "Responsável pelo controle de entrada e saída de mercadorias, coleta, conferência e separação de produtos, carga e descarga, armazenamento e controle de estoque. Requer ensino fundamental completo e é desejável experiência em logística.",
+   "link": "https://www.catho.com.br/vagas/auxiliar-de-logistica-5x2/39747454/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Analista de Suporte Técnico I | Afirmativa PCD",
+   "empresa": "LWSA (Locaweb)",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Auxílio Creche",
+    "Vale-Refeição iFood Benefícios",
+    "Vale-Transporte",
+    "Assistência Médica SulAmérica",
+    "Assistência Odontológica SulAmérica",
+    "Seguro de Vida MetLife",
+    "Wellhub (Antigo Gympass)",
+    "Zenklub",
+    "Credencial SESC",
+    "Day Off no mês do aniversário",
+    "OnHappy",
+    "Plano de saúde pet Flockr",
+    "Programa de Participação nos Resultados (PPR)"
+   ],
+   "resumo": "Realizar atendimento e suporte técnico (N1) via telefone e chat para clientes de produtos de hospedagem e e-mail, diagnosticando falhas e mantendo foco no atingimento de KPIs de qualidade.",
+   "link": "https://www.glassdoor.com.br/job-listing/jv?jl=1010358259821&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Auxiliar De Logística",
+   "empresa": "WeCanBR",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.000 a R$ 2.180 por mês",
+   "beneficios": [
+    "VR de R$ 38,00 por dia trabalhado",
+    "Voucher Uber",
+    "VT ou ajuda de custo de R$ 440,00"
+   ],
+   "resumo": "Vaga temporária de auxiliar de logística para atuar no Parque da Mooca em São Paulo/SP. Atividades incluem rotinas operacionais no horário das 23:00 às 07:41 de terça a sábado, com contrato inicial de 180 dias e chances de efetivação.",
+   "link": "https://www.adzuna.com.br/details/6006957973?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-20T12:29-03:00",
+   "cargo": "Atendente de Suporte Técnico",
+   "empresa": "Tech mahindra",
+   "local_modelo": "Remoto – Trabalho de casa",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "R$ 2.325,00 por mês",
+   "beneficios": [
+    "Auxílio Home Office R$ 186,00",
+    "Vale Refeição ou Alimentação R$ 301,05",
+    "Gympass Well hub",
+    "Seguro de Vida",
+    "Telemedicina",
+    "Auxílio Creche",
+    "Plataforma de cursos com certificação gratuita",
+    "Plano de Carreira"
+   ],
+   "resumo": "Atendimento e suporte a redes de concessionárias e operações internas, gerenciamento de pedidos e entregas, resolução de solicitações via chamados e controle de SLA.",
+   "link": "https://br.indeed.com/viewjob?jk=163f8f83fce65281&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
