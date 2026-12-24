@@ -1,595 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-23T21:50-03:00",
+ "atualizado_em": "2026-12-24T13:56-03:00",
  "vagas": [
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Analista Administrativo Jr.",
-   "empresa": "Flora Cosméticos e Limpeza",
-   "local_modelo": "Itapeva/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Conferencia de CTE; Escrituração de frete; Recebimento e arquivo de documentos; Análise das não conformidades encontradas na operação; Conferência fiscal das entradas e saídas de fornecedores e industrializadores para posterior escrituração",
-   "link": "https://flora.gupy.io/job/eyJqb2JJZCI6MTI3OTc5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "SPE-1159-26 ASSISTENTE ADMINISTRATIVO | AGÊNCIA DE VIAGENS SESC MINAS",
-   "empresa": "Sesc em Minas Gerais",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Auxílio-creche",
-    "Day off no aniversário"
-   ],
-   "resumo": "Buscamos um profissional comunicativo, proativo, organizado; e com capacidade de resolver demandas de forma prática, garantindo um; atendimento de qualidade e uma experiência positiva aos nossos clientes. Acompanhar; e apoiar os embarques das excursões em diferentes pontos de saída, como",
-   "link": "https://sescmg.gupy.io/job/eyJqb2JJZCI6MTMwMzkwOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Recepcionista Monolíngue",
-   "empresa": "GRUPO GR",
-   "local_modelo": "Duque de Caxias/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição"
-   ],
-   "resumo": "Controlar a entrada e saída de pessoas, realizando identificação e cadastro quando necessário Recepcionar visitantes, clientes e prestadores de serviço com cordialidade. Fornecer informações sobre empresas e salas localizadas no condomínio.",
-   "link": "https://vemsergr.gupy.io/job/eyJqb2JJZCI6MTMwMjYwMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Jovem Aprendiz - Capital Humano | Contagem/ MG",
-   "empresa": "Arcor do Brasil - Conectando Pessoas a Oportunidades",
-   "local_modelo": "Contagem/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Realizar atendimento e prestar suporte aos colaboradores; Auxiliar na organização e atualização de planilhas e controles administrativos; Apoiar na organização e realização de eventos e ações internas; Realizar atendimento ao público interno e externo; Auxiliar nas rotinas administrativas da área de Capital Humano",
-   "link": "https://arcor.gupy.io/job/eyJqb2JJZCI6MTMwNDk2NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "RECEPCIONISTA - CLINONCO",
-   "empresa": "Grupo Orizonti",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Realizar o atendimento presencial, telefônico e digital aos pacientes, seguindo os protocolos institucionais de acolhimento e humanização. Efetuar cadastros, agendamentos, confirmações, remarcações e cancelamentos de consultas e procedimentos, garantindo o correto registro das informações nos sistemas.",
-   "link": "https://grupoorizonti.gupy.io/job/eyJqb2JJZCI6MTI5ODkyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Jovem Aprendiz em Secretaria - Rio de Janeiro",
-   "empresa": "Encontre aqui uma vaga na Logicalis Brasil",
-   "local_modelo": "Rio de Janeiro/RJ – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "TotalPass",
-    "Day off no aniversário"
-   ],
-   "resumo": "Apoiar - time de Secretaria e outras áreas; em atividades administrativas e ferramentas de trabalho. Apoiar a organização de agendas, reuniões; e reservas de salas. Apoiar a Recepção no atendimento a; visitantes e no cadastro de acessos. Receber, organizar e distribuir; correspondências e documentos.",
-   "link": "https://vagaslogicalisbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjc5NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente administrativo - Frotas",
-   "empresa": "Way Brasil",
-   "local_modelo": "Itumbiara/GO – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Responsável por apoiar a gestão operacional e documental da frota de veículos da concessionária. Atua no controle, organização e atualização de registros, garantindo o cumprimento das normas legais, contratuais e operacionais relacionadas aos veículos utilizados na operação e manutenção da rodovia.",
-   "link": "https://waybrasil.gupy.io/job/eyJqb2JJZCI6MTMwNDk1MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Aprendiz Auxiliar Administrativo (583500)",
-   "empresa": "GPA",
-   "local_modelo": "Osasco/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Cesta básica"
-   ],
-   "resumo": "Prestar suporte administrativo, incluindo o gerenciamento de documentos, arquivamento e organização de informações; Colaborar com a equipe para coordenar tarefas administrativas; Receber e encaminhar correspondências e e-mails; Cumprir com outras tarefas relacionadas a área conforme necessário",
-   "link": "https://estagiarioseaprendizesgpa.gupy.io/job/eyJqb2JJZCI6MTI3Nzc4NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO HORIZONTE/MG",
-   "empresa": "Localiza&Co",
-   "local_modelo": "Belo Horizonte/MG – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Sênior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Gympass/Wellhub",
-    "Home office"
-   ],
-   "resumo": "Buscamos uma pessoa para atuar com inteligência de dados, monitoramento operacional e melhoria contínua dos processos de regularização da frota vendida.",
-   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI5NjAwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar de Logística",
-   "empresa": "Guide RH",
-   "local_modelo": "Colombo/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "R$ 2.415,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida"
-   ],
-   "resumo": "Movimentação de pallets utilizando paleteira manual; Rebatimento de pallets; Retirada de produtos acabados; Abastecimento das linhas de produção; Movimentação de materiais; Auxílio na carga e descarga de caminhões; Limpeza e organização da área, conforme metodologia 5S; Controle manual das atividades",
-   "link": "https://guiderh.gupy.io/job/eyJqb2JJZCI6MTMwNDkyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar Logística I - CD São José dos Pinhais PR",
-   "empresa": "Cimed",
-   "local_modelo": "São José dos Pinhais/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "✓ Realizar recebimento e conferência de produtos;✓ Separar, movimentar os produtos a serem expedidos;✓ Ser responsável pelo abastecimento e devolução dos produtos;✓ Zelar pela organização e limpeza dos locais de trabalho e pela conservação dos equipamentos;✓ Trabalhar seguindo as normas de segurança, higiene e boas…",
-   "link": "https://cimed.gupy.io/job/eyJqb2JJZCI6MTMwNDk0MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "RECEPCIONISTA HOSPITALAR | BRASILIA/DF",
-   "empresa": "Página de Carreira",
-   "local_modelo": "Brasília/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Auxílio-creche"
-   ],
-   "resumo": "Realizar o acolhimento inicial de pacientes e responsáveis, mantendo postura cordial e empática. Verificar o fluxo de atendimentos diariamente, garantindo o cumprimento dos horários e protocolos. Registrar entrada e saída dos pacientes no sistema SIGO e garantir validação biométrica dos atendimentos.",
-   "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTMwNDk0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "RECEPCIONISTA | Elite Londrina",
-   "empresa": "Elite",
-   "local_modelo": "Londrina/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atendimento de alunos e responsáveis; Negociação e captação de novos clientes; Realização de matrículas; Cumprimento dos processos da Recepção.",
-   "link": "https://elite.gupy.io/job/eyJqb2JJZCI6MTMwMjE0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Estágio (Processos Técnicos)",
-   "empresa": "Sumitomo Rubber do Brasil | Dunlop Pneus",
-   "local_modelo": "Fazenda Rio Grande/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Auxiliar; na atualização de documentos (FMEA); Acompanhar; testes de nacionalização de peças (duração de peças, análise de defeito do; produto, vida útil, entre outros).",
-   "link": "https://dunlop.gupy.io/job/eyJqb2JJZCI6MTMwNDkxNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar Administrativo - Centro De Especialidades Unimed - Administrativo",
-   "empresa": "Trabalhe Conosco Unimed Goiânia",
-   "local_modelo": "Goiânia/GO – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Descrição Sumária: Prestar suporte administrativo às atividades do Centro de Especialidades Unimed (CEU), por meio da conferência de guias, autorizações e documentos, acompanhamento de agendas e pendências, bem como apoio administrativo ao corpo clínico e interface com os setores internos, visando garantir a…",
-   "link": "https://unimedgoiania.gupy.io/job/eyJqb2JJZCI6MTI5Nzk1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Recepcionista | Elite Floresta",
-   "empresa": "Elite",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atendimento de alunos e responsáveis; Negociação e captação de novos clientes; Realização de matrículas; Cumprimento dos processos da Recepção.",
-   "link": "https://elite.gupy.io/job/eyJqb2JJZCI6MTMwMjM3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Jovem Aprendiz em Recrutamento e Seleção",
-   "empresa": "We Service",
-   "local_modelo": "Barueri/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Auxílio-creche"
-   ],
-   "resumo": "Atuamos com profissionais qualificados, tecnologia de ponta e atendimento dinâmico, oferecendo serviços de implantação, operação e manutenção, além de suporte remoto e local. Valorizamos o desenvolvimento profissional, o trabalho em equipe e um ambiente colaborativo.",
-   "link": "https://vagasweservice.gupy.io/job/eyJqb2JJZCI6MTI4MzgwNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Administrativo (Integra CSC)",
-   "empresa": "Integra CSC",
-   "local_modelo": "Pinhais/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche",
-    "Home office",
-    "Bolsa de estudos",
-    "Estacionamento"
-   ],
-   "resumo": "🔎 Como será seu desafio no dia a dia: Conferir, analisar e lançar as Notas Fiscais de Entrada e boletos quando não houver NF (ex. VT); Classificar as Notas Fiscais de Entrada conforme sua destinação (uso e consumo, revenda, industrialização ou imobilizado); Conferir os documentos de acordo com o pedido de compras",
-   "link": "https://integracsc.gupy.io/job/eyJqb2JJZCI6MTMwMjg1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar Administrativo - Central de Relacionamento (Vaga exclusiva para Pessoas com Deficiência e/ou Reablitados do INSS)",
-   "empresa": "Senac Minas",
-   "local_modelo": "Itajubá/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Auxílio-creche",
-    "Day off no aniversário"
-   ],
-   "resumo": "📢 Como Auxiliar Administrativo da Central de Relacionamento os seus principais desafios serão: Recepcionar os clientes internos e externos, atendendo suas solicitações ou direcionando-os adequadamente",
-   "link": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTMwNDg5NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Estágio Florestas VC",
-   "empresa": "Votorantim Cimentos - Jovens Talentos",
-   "local_modelo": "Itapeva/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano odontológico",
-    "Estacionamento"
-   ],
-   "resumo": "Apoiar as rotinas administrativas, operacionais e de; planejamento das áreas de Florestas da Votorantim Cimentos. Auxiliando os; profissionais e gestores do setor. Apoiar no planejamento e geração da programação das; atividades de silvicultura, colheita, transporte e demais atividades; complementares; Apoiar",
-   "link": "https://votorantimcimentostalentos.gupy.io/job/eyJqb2JJZCI6MTMwNDg5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Financeiro Tesouraria",
-   "empresa": "VIC ENGENHARIA",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "TotalPass",
-    "Day off no aniversário"
-   ],
-   "resumo": "Executar a organização de extratos bancários e documentos diversos. quanto as rotinas que lhe são atribuídas. ; Executar as rotinas do setor tais como conciliação bancária, remessa e retorno bancário, conciliação fornecedor em aberto, envio comprovantes pagamentos, emissão de cheques. ; O Assistente possui 03 níveis.",
-   "link": "https://vicengenharia.gupy.io/job/eyJqb2JJZCI6MTMwNDkwNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Recepcionista",
-   "empresa": "Unimed CNU",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte"
-   ],
-   "resumo": "Contatar a Unimed de origem do paciente para liberação de atendimento quando o sistema estiver inoperante; Verificar documentação e exames pré-operatórios antes de abrir a ficha de internação; após confirmar a conformidade dos exames, proceder com a ficha de internação.",
-   "link": "https://unimedcnu.gupy.io/job/eyJqb2JJZCI6MTMwNDg5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "EXECUTIVO DE ATENDIMENTO AO CLIENTE JR",
-   "empresa": "Movida Aluguel de Carros",
-   "local_modelo": "Mogi das Cruzes/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "TotalPass"
-   ],
-   "resumo": "Realizar atendimento de pós-vendas, garantindo a satisfação e a fidelização dos clientes. Gerenciar e acompanhar ocorrências por meio de Workflows, assegurando a resolução das demandas dentro dos prazos estabelecidos.",
-   "link": "https://movida.gupy.io/job/eyJqb2JJZCI6MTMwMzE4NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar Administrativo - Secretaria (Vaga exclusiva para Pessoas com Deficiência e/ou reabilitados pelo INSS)",
-   "empresa": "Senac Minas",
-   "local_modelo": "Itajubá/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Auxílio-creche",
-    "Day off no aniversário"
-   ],
-   "resumo": "📢 Como Auxiliar Administrativo da Secretaria os seus principais desafios serão: Auxiliar a Secretaria Escolar em assuntos correlatos, subsidiando as decisões da área; Manter o arquivo atualizado, organizando-o por ordem alfabética, visando facilitar o controle e as consultas",
-   "link": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTMwNDg3OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Jovem Aprendiz",
-   "empresa": "Jovem aprendiz Mundial Logistics",
-   "local_modelo": "Guarulhos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "O que esperamos de você: Educação e Aprendizado Respeito aos Outros Iniciativa e Proatividade Trabalho em Equipe e Colaboração Comprometimento e Responsabilidade Criatividade e Inovação Busca por Resultados e Crescimento Contínuo Responsabilidades e atribuições",
-   "link": "https://jovemaprendizmundial.gupy.io/job/eyJqb2JJZCI6MTMwNDg0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO SEMINOVOS | AV ENG. CAETANO ÁLVARES - SP",
-   "empresa": "Localiza&Co",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "PLR",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Sabemos que juntos, todos vamos mais longe. É assim que conectamos a Localiza&Co com o futuro. O QUE VOCÊ IRÁ FAZER COMO ASSISTENTE ADMINISTRATIVO SEMINOVOS Faturamento de vendas; Controle de documentos; Gestão de pagamentos e recebimentos; Compra e controle de estoque de materiais; Serviços de Correio e banco",
-   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Programa Jovem Aprendiz - Loja Shopping Sobral - Sobral/CE",
-   "empresa": "TIM Brasil",
-   "local_modelo": "Sobral/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "O Programa Jovem Aprendiz tem como objetivo inspirar a próxima geração de talentos, oferecendo uma porta de entrada dinâmica para o mercado de trabalho.",
-   "link": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTMwNDI4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO SEMINOVOS | AV. JOAQUINA RAMALHO - VILA GUILHERME/SP",
-   "empresa": "Localiza&Co",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "PLR",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Sabemos que juntos, todos vamos mais longe. É assim que conectamos a Localiza&Co com o futuro. O QUE VOCÊ IRÁ FAZER COMO ASSISTENTE ADMINISTRATIVO SEMINOVOS Faturamento de vendas; Controle de documentos; Gestão de pagamentos e recebimentos; Compra e controle de estoque de materiais; Serviços de Correio e banco",
-   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Analista de Int. de Dados Sr.",
-   "empresa": "Porto",
-   "local_modelo": "Barueri/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Sênior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Gympass/Wellhub",
-    "Auxílio-creche",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Estratégia e; Estudos Analíticos: Idealizar, estruturar e conduzir estudos; qualitativos e quantitativos para otimizar processos, identificar oportunidades; de negócio e influenciar diretamente as decisões da gerência e do produto. ; Engenharia e; Estruturação de Dados: Extrair, manipular e estruturar bases de dados",
-   "link": "https://porto.gupy.io/job/eyJqb2JJZCI6MTMwNDY0MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Administrativo",
-   "empresa": "Lanlink Informática",
-   "local_modelo": "Fortaleza/CE – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "TotalPass"
-   ],
-   "resumo": "Solicitar BIDS para oportunidades de clientes; Efetuar negociações de clientes privados para comparação com diversas possibilidades de preços; Inserir as melhores condições de preços de custo para oportunidades de clientes",
-   "link": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNDExMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Analista de Dados e Excelência Operacional | Pleno",
-   "empresa": "ALE Combustíveis",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Pleno",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Coletar, organizar e tratar dados provenientes de diferentes sistemas e fontes. Desenvolver análises para identificar tendências, desvios, padrões e oportunidades. Criar dashboards, relatórios e indicadores de desempenho. Realizar análises estatísticas e identificar relações entre variáveis.",
-   "link": "https://oportunidadesale.gupy.io/job/eyJqb2JJZCI6MTMwMTUwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "APRENDIZ - AUXILIAR ADMINISTRATIVO - ELISEU",
-   "empresa": "Movida Aluguel de Carros",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "TotalPass"
-   ],
-   "resumo": "Ajudar; com projetos e rotinas administrativas; -; Organizar documentos e atualizar dados nos sistemas; -; Apoiar nos controles internos e organização dos carros; -; Apoiar no showroom e preparação de veículos; -; Organizar documentos para clientes e despachantes; -; Dar suporte para todo processo de venda de veículos.",
-   "link": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5MjUzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "APRENDIZ - AUXILIAR ADMINISTRATIVO - RECIFE IMBIRIBEIRA",
-   "empresa": "Movida Aluguel de Carros",
-   "local_modelo": "Recife/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "TotalPass"
-   ],
-   "resumo": "Ajudar; com projetos e rotinas administrativas; -; Organizar documentos e atualizar dados nos sistemas; -; Apoiar nos controles internos e organização dos carros; -; Apoiar no showroom e preparação de veículos; -; Organizar documentos para clientes e despachantes; -; Dar suporte para todo processo de venda de veículos.",
-   "link": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5NDY5MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Financeiro | Mercado de Energia | Corporativo RJ",
-   "empresa": "Rede D'Or",
-   "local_modelo": "Rio de Janeiro/RJ – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Apoiar as rotinas de planejamento e controles financeiros; Atualizar e acompanhar planilhas e bases de dados da área; Capturar as faturas de energia e água no site das respectivas concessionárias; Realizar o preenchimento da planilha de controle de pagamento; Abrir as",
-   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwNDg0MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-17T20:56-03:00",
    "cargo": "RECEPCIONISTA - OMODA VARGINHA",
@@ -13771,6 +13183,642 @@
    ],
    "resumo": "AUXILIAR LOGÍSTICO (temporário com chance de efetivação); Local: Alves Dias, São Bernardo do Campo - SP; Salário: R$ 2.110,00; Benefícios: Refeitório no local (a empresa oferece as refeições)VA: R$ 296,00Fretado para as regiões de São Bernardo do Campo, Diadema, Santo André, Riacho Grande ou Ribeirão Pires.",
    "link": "https://www.adzuna.com.br/details/6016115462?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de IA e Dados",
+   "empresa": "Empresa Confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Análise de dados para melhoria de processos, criação de dashboards em Power BI, trabalho com SQL, Python, bancos de dados e desenvolvimento de integrações via APIs. O foco é automação, eficiência e transformação digital.",
+   "link": "https://www.catho.com.br/vagas/analista-de-ia-e-dados/38701128/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de Dados",
+   "empresa": "KPMG",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Refeição",
+    "Vale Alimentação",
+    "Assistência Médica",
+    "Assistência Odontológica",
+    "Vale Transporte",
+    "Benefício Bem-estar (Academia)",
+    "Convênio Farmácia",
+    "Seguro de Vida",
+    "KPMG Prev",
+    "Auxílio Creche",
+    "Incentivo a Graduação",
+    "Incentivo à Idiomas",
+    "Subsídio de Órgão de Classe",
+    "Brinde Casamento",
+    "Brinde Nascimento",
+    "Licença Maternidade estendida",
+    "Jornada de Trabalho Flexível",
+    "Meu Tempo",
+    "PPL"
+   ],
+   "resumo": "A vaga exige atuação em engenharia e análise de dados, ETL, desenvolvimento de soluções com Power BI, Alteryx, Python e Databricks, além de formação superior em tecnologia e experiência técnica avançada em dados.",
+   "link": "https://kpmg.inhire.app/vagas/0d06818a-b38f-4092-9cbf-af707f80e9dc/analista-de-dados?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Data Analysis III",
+   "empresa": "Rock Encantech",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Sênior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica e odontológica",
+    "Seguro de vida",
+    "Vale alimentação/refeição flexível",
+    "Auxílio mobilidade",
+    "Convênio com academias",
+    "Credencial Sesc",
+    "Day off de aniversário",
+    "Programa de remuneração variável"
+   ],
+   "resumo": "A vaga busca um Analista de Dados Sênior para atuar como ponto focal de dados no time de Consultoria, transformando informações em insights estratégicos. Exige forte domínio técnico em SQL, Python, Databricks, modelagem estatística e visualização de dados, além de sólida comunicação consultiva.",
+   "link": "https://br.linkedin.com/jobs/view/data-analysis-iii-at-rock-encantech-4483810926?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de Banco de Dados",
+   "empresa": "ANIMA EDUCAÇÃO",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bolsas de Estudos",
+    "Programa de Bem-estar e Qualidade de Vida",
+    "Totalpass",
+    "Zenklub",
+    "Day-off no aniversário",
+    "Abono de meio-período no aniversário do(a) filho(a) com até 16 anos",
+    "Assistência Médica",
+    "Assistência Odontológica"
+   ],
+   "resumo": "A vaga exige superior em TI ou áreas correlatas e conhecimentos avançados em Excel, Power BI, SQL/MySQL e BI. As atividades envolvem tratamento de dados, criação de dashboards, suporte a consultas em bancos de dados e automação de processos.",
+   "link": "https://www.catho.com.br/vagas/analista-de-banco-de-dados/38950566/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Data Analyst Sr.",
+   "empresa": "Medway",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Sênior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência Médica e Odontológica",
+    "Seguro de vida",
+    "Cartão Flash",
+    "Wellhub",
+    "TotalPass",
+    "Starbem",
+    "Parcerias educacionais",
+    "SalaryFits",
+    "Onhappy",
+    "Snacks e Bebidas",
+    "Massagem uma vez por semana"
+   ],
+   "resumo": "A vaga exige nível Sênior para atuar com análise e engenharia de dados, criando relatórios de desempenho e pipelines de ETL. Os principais requisitos incluem domínio avançado em SQL, Python, PySpark, modelagem de dados e experiência prática com Inteligência Artificial e LLMs.",
+   "link": "https://br.linkedin.com/jobs/view/data-analyst-sr-at-medway-4471527445?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de Dados JR | Compliance Engineering",
+   "empresa": "BTG Pactual",
+   "local_modelo": "São Paulo, SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Participação nos Lucros e Resultados (PLR)",
+    "Auxílio Alimentação e Refeição",
+    "Plano Médico",
+    "Plano Odontológico",
+    "Auxílio Creche/Babá",
+    "Vale Transporte",
+    "WellHub",
+    "TotalPass",
+    "Programa de Apoio Pessoal (EAP)",
+    "Planos por adesão como Previdência Privada e Seguro de Vida",
+    "Desconto em Farmácia",
+    "Programa de Nutrição",
+    "Programa de Gestantes",
+    "Licença Maternidade e Paternidade Estendida"
+   ],
+   "resumo": "Atuação com análise, visualização e automatização de dados para o time de Compliance Engineering, com interações com áreas de negócio. Exige graduação em áreas exatas/dados, experiência sólida em Python, SQL e AWS, além de ferramentas de BI e ETL.",
+   "link": "https://eunobanco.com.br/vaga/analista-de-dados-jr-compliance-engineering-btg-pactual-sao-paulo-11286?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Auxiliar Administrativo - Recepção",
+   "empresa": "Instituto Social Mais Saúde",
+   "local_modelo": "Belém/PA – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Alimentação em refeitório local",
+    "Estacionamento próprio",
+    "Vale Transporte",
+    "Credencial SESC"
+   ],
+   "resumo": "Responsável por prestar suporte em rotinas administrativas e operacionais, controle de planilhas, organização de documentos, abertura de chamados e atendimento ao usuário e acompanhantes em ambiente hospitalar.",
+   "link": "https://institutomaissaude.gupy.io/job/eyJqb2JJZCI6MTMwMTE5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Auxiliar Administrativo",
+   "empresa": "APG GOV",
+   "local_modelo": "São José dos Pinhais - PR – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 1.831,01",
+   "beneficios": [
+    "Vale Alimentação de R$ 34,80 por dia",
+    "TotalPass",
+    "Apoio a Saúde Mental",
+    "Convênio +SESC PR"
+   ],
+   "resumo": "Operacionalizar processos de matrículas, organizar e arquivar documentos, verificar documentação acadêmica e prestar atendimento ao público presencial, por e-mail e telefone. Requer Ensino Médio completo e Pacote Office.",
+   "link": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTMwNzU3MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Administrativo (a) | Bancário",
+   "empresa": "QCA",
+   "local_modelo": "Recife/PE – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Realizar cadastro e atualização de sistemas internos, solicitar e organizar documentos, conferir informações, acompanhar solicitações e controlar prazos. Requer ensino superior em Administração, conhecimento do Pacote Office e habilidade com ferramentas digitais.",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNzU2NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Comercial Externo I",
+   "empresa": "Sabesp",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Vale-alimentação",
+    "Cesta de Natal",
+    "Programa Participação de Resultados (PPR)",
+    "Previdência privada",
+    "Assistência médica",
+    "TotalPass",
+    "DayOff de Aniversário",
+    "Auxílio-creche",
+    "Licenças maternidade e paternidade estendidas"
+   ],
+   "resumo": "Atuação porta a porta no combate à inadimplência, realizando cobranças, negociações de débitos e execução de cortes e religações de água. Exige ensino médio completo, CNH AB e forte foco em atendimento e comunicação em campo.",
+   "link": "https://vemprasabesp.gupy.io/job/eyJqb2JJZCI6MTMwNzU1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Supply - Estágio Técnico",
+   "empresa": "Ambev",
+   "local_modelo": "Cuiabá/MT – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Contribuir para a otimização dos serviços prestados mediante orientação e treinamento em rotinas operacionais. Requer estar matriculado em curso de aprendizagem, foco em resultado, dinamismo e organização.",
+   "link": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTMwNjU1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Programa de Estágio Sicredi Integração MT/AP/PA",
+   "empresa": "Sicredi",
+   "local_modelo": "Rondonópolis/MT – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bolsa-estágio",
+    "Plano de saúde",
+    "Wellhub (Gympass)",
+    "Vale-alimentação",
+    "Vale-transporte",
+    "Seguro de vida"
+   ],
+   "resumo": "Programa de estágio voltado para estudantes universitários de Administração e áreas correlatas para atuação presencial em Rondonópolis/MT, com jornada de 6 horas diárias, focado em desenvolvimento profissional e rotinas da cooperativa.",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNzU2MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Jovem Aprendiz - Santa Maria Emporio",
+   "empresa": "St. Marche Supermercados",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-Transporte",
+    "Assistência Médica Amil",
+    "Assistência Odontológica Amil",
+    "15% de desconto nas lojas",
+    "Seguro de Vida"
+   ],
+   "resumo": "Atuação em atendimento ao cliente, empacotamento e embalagem de produtos, abastecimento de insumos na frente de caixa e organização geral do setor em empório.",
+   "link": "https://stmarche.gupy.io/job/eyJqb2JJZCI6MTMwNzU2MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "Rede D'Or",
+   "local_modelo": "Recife/PE – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Refeitório no local",
+    "Clube de Parcerias Rede D'Or",
+    "Seguro de vida",
+    "Convênios com empresas parceiras",
+    "Acesso aos treinamentos da Academia Rede D'Or"
+   ],
+   "resumo": "Vaga para Jovem Aprendiz com atuação em áreas administrativas em ambiente hospitalar em Recife, focada no aprendizado prático e desenvolvimento profissional para o início de carreira.",
+   "link": "https://aprendizrededor.gupy.io/job/eyJqb2JJZCI6MTMwNzU2MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Administrativo | Exclusiva para PcD",
+   "empresa": "Bernhoeft GRT",
+   "local_modelo": "Recife/PE – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Cartão Swile benefícios (Alimentação e Refeição)",
+    "Plano de Saúde",
+    "Plano Odontológico",
+    "Seguro de Vida",
+    "Totalpass",
+    "Moodar (psicoterapia on-line)",
+    "Day Off de aniversário",
+    "Auxílio Mobilidade (Swile)",
+    "Auxílio home-office",
+    "Programas de capacitação e plano de carreira"
+   ],
+   "resumo": "Analisar e revisar documentações trabalhistas e de segurança do trabalho de fornecedores, registrar informações e controlar pendências no sistema, elaborar relatórios de não conformidade e prestar atendimento a fornecedores e gestores, com atuação em regime híbrido.",
+   "link": "https://vemserbern-grt.gupy.io/job/eyJqb2JJZCI6MTMwNzU1NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Auxiliar Administrativo (Recepção)",
+   "empresa": "Santa Casa",
+   "local_modelo": "Porto Alegre/RS – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Restaurante no local",
+    "Vale-Transporte / Estacionamento",
+    "Associação dos Funcionários (AFUSC)",
+    "Parceria na área da educação",
+    "Convênio médico e odontológico",
+    "Convênio creche",
+    "Convênio farmácia",
+    "Convênio TotalPass/Wellhub",
+    "Ações de promoção da qualidade de vida no trabalho"
+   ],
+   "resumo": "Auxiliar nas rotinas administrativas de operação, entrega de documentos, atendimento ao público e pacientes, cadastro de novos doadores e suporte geral no Centro de Diagnóstico por Imagem. Requer Ensino Médio Completo e informática básica, com escala presencial 6x1.",
+   "link": "https://santacasa.gupy.io/job/eyJqb2JJZCI6MTMwNzU1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de Crédito",
+   "empresa": "Sicredi",
+   "local_modelo": "Pato Branco/PR – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Refeição e/ou Vale Alimentação",
+    "Participação nos resultados",
+    "Plano de Saúde",
+    "Auxílio Odontológico",
+    "Auxílio Educação",
+    "Auxílio Creche",
+    "Auxílio Babá",
+    "Previdência Privada",
+    "Seguro de vida",
+    "WellHub"
+   ],
+   "resumo": "Avaliar solicitações de crédito, emitir pareceres sobre risco, capacidade de pagamento e garantias, conferir formalística e precificação, além de dar suporte às agências e monitorar carteiras de risco.",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNzU1NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Administrativo Financeiro",
+   "empresa": "Baterias Moura",
+   "local_modelo": "Patos de Minas/MG – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de Saúde",
+    "Conexa saúde online",
+    "Plano Odontológico",
+    "Ticket Alimentação",
+    "Programa de Participação nos Resultados Semestral",
+    "TotalPass",
+    "Allya - Clube de Descontos",
+    "Vale Transporte",
+    "Seguro de vida"
+   ],
+   "resumo": "Responsável por rotinas de faturamento, emissão de notas fiscais, conciliação de estoque físico e sistêmico, controle de documentos, logística reversa e acompanhamento de metas. Requer Ensino Superior cursando ou completo em Administração ou áreas correlatas e domínio do Pacote Office.",
+   "link": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwMzkxODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Administrativo",
+   "empresa": "Grupo Med+",
+   "local_modelo": "Brasília/DF – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação como assistente de departamento pessoal com foco em apoio às atividades de afastamento e ponto eletrônico. Contrato PJ com jornada de segunda a sexta, das 08:00 às 18:00, em Águas Claras, Brasília - DF.",
+   "link": "https://medmais.gupy.io/job/eyJqb2JJZCI6MTMwNzU0OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Jovem Aprendiz - Moema Pavão",
+   "empresa": "St. Marche Supermercados",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Competitivo com o mercado varejista",
+   "beneficios": [
+    "Vale-Transporte",
+    "Assistência Médica Amil",
+    "Assistência Odontológica Amil",
+    "15% de desconto nas nossas lojas",
+    "Seguro de Vida"
+   ],
+   "resumo": "Vaga para Jovem Aprendiz com foco em atendimento ao cliente, empacotamento de produtos, embalagem para presente, abastecimento de insumos e organização da frente de caixa.",
+   "link": "https://stmarche.gupy.io/job/eyJqb2JJZCI6MTMwNzU0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Estágio Obrigatório de Medicina Veterinária",
+   "empresa": "Mais Pet Planos Veterinários",
+   "local_modelo": "Belo Horizonte/MG – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale transporte",
+    "Seguro de vida",
+    "Descontos em produtos e serviços da +Pet"
+   ],
+   "resumo": "Vaga de estágio obrigatório para estudantes de Medicina Veterinária com foco em auxílio clínico, cirúrgico, coleta de sangue e monitoramento de parâmetros na estrutura hospitalar da empresa.",
+   "link": "https://vagasmaispetoficial.gupy.io/job/eyJqb2JJZCI6MTMwNzUzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Auxiliar de Logística Aprendiz",
+   "empresa": "Solar Coca-Cola",
+   "local_modelo": "Feira de Santana/BA – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde com condições especiais",
+    "Seguro de vida",
+    "Cesta natalina",
+    "Vale transporte"
+   ],
+   "resumo": "Atuação na expedição realizando controle de documentos, organização de planilhas e suporte em rotinas administrativas gerais. Requer ensino fundamental ou médio em curso e pacote Office básico.",
+   "link": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzI2MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Assistente Administrativo de Admissão",
+   "empresa": "Grupo Panvel",
+   "local_modelo": "Florianópolis/SC – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Transporte",
+    "Vale Alimentação"
+   ],
+   "resumo": "Responsável por conferir documentos admissionais, contatar candidatos, realizar cadastros no sistema HCM Senior, enviar dados para o e-Social e apoiar em rotinas administrativas de contratação. Exige ensino médio completo e facilidade com Pacote Office.",
+   "link": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTMwNzUyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "RECEPCIONISTA | MATER DEI SALVADOR",
+   "empresa": "Hospital Mater Dei S/a",
+   "local_modelo": "Salvador/BA – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "R$ 21,00",
+   "beneficios": [
+    "Vale-alimentação",
+    "Plano de saúde",
+    "Plano odontológico",
+    "PLR",
+    "Gympass/Wellhub",
+    "Bolsa de estudos"
+   ],
+   "resumo": "Atendimento e Orientação: Recepcionar pacientes, visitantes e acompanhantes (presencialmente e por telefone), informando horários agendados, tempo de espera e direcionando às áreas ou procedimentos corretos.",
+   "link": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwNzUyMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Estágio Recuperação de Crédito - Sede Rolante/RS - Sicredi Caminho das Águas",
+   "empresa": "Sicredi",
+   "local_modelo": "Rolante/RS – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 1.293,73",
+   "beneficios": [
+    "Vale-alimentação",
+    "Gympass/Wellhub"
+   ],
+   "resumo": "Atuar em atividades e projetos da área; Participar de trilhas de desenvolvimento e ações de capacitação; Contribuir em projetos, desafios e soluções para desafios reais do negócio; Vivenciar temas relacionados à inovação, transformação digital e inteligência artificial",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNzQyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "JOVEM APRENDIZ- PRODUÇÃO INCUBATORIO",
+   "empresa": "Cialne",
+   "local_modelo": "Paracuru/CE – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Day off no aniversário"
+   ],
+   "resumo": "Classificação de ovos por peso; Organização dos lotes de pintos para os clientes; Outras atividades inerentes ao cargo e setor.",
+   "link": "https://cialne.gupy.io/job/eyJqb2JJZCI6MTMwNDI5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista Administrativo Júnior | Folha de Pagamento | Matriz",
+   "empresa": "Castrolanda Cooperativa Agroindustrial",
+   "local_modelo": "Castro/PR – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde",
+    "Plano odontológico",
+    "Seguro de vida",
+    "Gympass/Wellhub",
+    "Auxílio-creche"
+   ],
+   "resumo": "Atender cooperado e colaborador de cooperado; Orientar cooperado em relação a legislação trabalhista e previdenciária; Realizar o processo admissional/processo demissional; Apurar ponto eletrônico e manual; Calcular folha de pagamento mensal; Enviar o; ESOCIAL; / DCTFWEB; Efetuar pagamentos via banco",
+   "link": "https://castrolanda.gupy.io/job/eyJqb2JJZCI6MTMwNzUwNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Atendimento ao Cliente para Coleta de Dados - Garavelo/GO (200h) Temporário",
+   "empresa": "Montreal | Tecnologia e Inovação",
+   "local_modelo": "Aparecida de Goiânia/GO – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Plano de saúde",
+    "Plano odontológico",
+    "Seguro de vida",
+    "Gympass/Wellhub",
+    "Auxílio-creche"
+   ],
+   "resumo": "Atendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital. Verificação dos dados pessoais do cliente cidadão no início do atendimento. Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos. Orientação sobre as próximas etapas do processo ao cliente.",
+   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNzQ5ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "RECEPCIONISTA PÓS VENDAS | CARBEL VW SAVASSI",
+   "empresa": "Grupo Carbel",
+   "local_modelo": "Belo Horizonte/MG – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Plano de saúde",
+    "Seguro de vida",
+    "Gympass/Wellhub",
+    "Day off no aniversário"
+   ],
+   "resumo": "Recepcionar e direcionar clientes e visitantes; Realizar atendimento presencial e telefônico; Identificar as necessidades dos clientes e encaminhá-los aos setores responsáveis; Apoiar no controle e na organização do fluxo de atendimento; Realizar cadastros e atualizar informações nos sistemas internos",
+   "link": "https://grupocarbel.gupy.io/job/eyJqb2JJZCI6MTMwNTkxMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Analista de Suporte Técnico De Segurança Eletrônica - Diurno",
+   "empresa": "Grupo Pro Security",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "R$ 3.000,00",
+   "beneficios": [
+    "Vale-refeição"
+   ],
+   "resumo": "Estamos em busca de profissionais para integrar nossa equipe de Sistemas Eletrônicos - Manutenção, atuando no suporte técnico remoto aos sistemas de segurança eletrônica e infraestrutura, contribuindo para a disponibilidade, eficiência e qualidade das operações. Vagas disponíveis; Escala 12x36 - Período diurno.",
+   "link": "https://www.catho.com.br/vagas/analista-de-suporte-tecnico-de-seguranca-eletronica-diurno/39799195?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Auxiliar Tecnico em Rede - SP",
+   "empresa": "Edc engenharia",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde",
+    "Seguro de vida",
+    "PLR",
+    "Gympass/Wellhub",
+    "Auxílio-creche"
+   ],
+   "resumo": "ALGAR TELECOM Vaga 1121739 AUXILIAR TECNICO EM REDE Presencial CLT São Paulo-SP Sobre a vaga Responsável por apoiar as atividades de instalação, manutenção e operação da infraestrutura de telecomunicações, contribuindo para a qualidade e disponibilidade dos serviços prestados aos clientes.",
+   "link": "https://br.talent.com/view?id=651559031989144809&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Especialista em Atendimento (Suporte para Notebooks) - Unidade Santana",
+   "empresa": "Atento",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Especialista",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Vale-alimentação",
+    "Plano odontológico",
+    "Seguro de vida",
+    "Auxílio-creche",
+    "Home office"
+   ],
+   "resumo": "Atendimento por voz/chat a clientes que possuem equipamentos notebooks, prestando suporte em configurações, utilização e solução de dúvidas técnicas. O especialista precisará identificar a necessidade do cliente e trazer uma solução prática e objetiva, conforme procedimento do produto e/ou serviço",
+   "link": "https://br.linkedin.com/jobs/view/especialista-em-atendimento-suporte-para-notebooks-unidade-santana-at-atento-4505947927?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Técnico de Suporte - Help Desk",
+   "empresa": "SONDA IT",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Procuramos Técnico de Suporte Help Desk que queira aprender e transformar sua carreira! Modalidade: Remoto (Teletrabalho). Horário: Escala 5x2, de sexta-feira a terça-feira, das 14h08 às 23h00, com 1 hora de intervalo. Esta oportunidade é extensiva a pessoas com deficiência (PcD) e reabilitados do INSS.",
+   "link": "https://www.catho.com.br/vagas/tecnico-de-suporte-help-desk/39793718/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T13:56-03:00",
+   "cargo": "Técnico de Suporte - Pleno (São Paulo)",
+   "empresa": "Lanlink",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Ser agente de desenvolvimento dos demais colaboradores do setor de Tecnologia da Informação, capacitando e apoiando em casos de dúvidas, visando a padronização dos processos e a qualidade da entrega.",
+   "link": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
