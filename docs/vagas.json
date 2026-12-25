@@ -1,189 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-24T13:56-03:00",
+ "atualizado_em": "2026-12-24T21:45-03:00",
  "vagas": [
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "RECEPCIONISTA - OMODA VARGINHA",
-   "empresa": "Grupo Germânica",
-   "local_modelo": "Varginha/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Você é apaixonado por inovação, excelência no atendimento e quer crescer junto com um dos maiores grupos automotivos do interior de SP? Então essa oportunidade de Recepcionista pode ser sua!Informações adicionais Cuidar de quem está com a gente faz parte do nosso jeito de ser.",
-   "link": "https://germanica.gupy.io/job/eyJqb2JJZCI6MTMwMzU2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Administrativo de Transporte",
-   "empresa": "Grupo Vila Nova",
-   "local_modelo": "Poços de Caldas/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Cadastro de motoristas e veículos; Emissão de CTe e MDFe Escala de carretas; Acerto de pastas e motoristas (Vila Nova / Exportação); Suporte ao motorista; Emissão de Ordem de Coleta; Espelhamento de veículos; Lançamento de dados no sistema - Controle de frota; Envio de comando (ONIX).",
-   "link": "https://vilanova.gupy.io/job/eyJqb2JJZCI6MTI5Njc4MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "AUXILIAR DE OPERAÇÕES LOGÍSTICAS",
-   "empresa": "ArcelorMittal Tuper",
-   "local_modelo": "São Bento do Sul/SC – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "R$2784,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Seguro de vida",
-    "PLR"
-   ],
-   "resumo": "Auxiliar nas atividades relativas aos processos logísticos e inerentes ao recebimento. Movimentação interna e expedição de produtos acabados. Conferência e armazenagem. Auxiliar na conferencia de materiais e cargas. Auxiliar na identificação de produtos de acordo com a programação de carga a ser carregada.",
-   "link": "https://tuper.gupy.io/job/eyJqb2JJZCI6MTMwNDgyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "PESSOA TÉCNICA DE SUPORTE II (ONSHORE e OFFSHORE)",
-   "empresa": "Nexa Vagas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Registrar escalonar chamadas na central Service-Desk; Prestar suporte a incidentes relacionados a hardware, sistemas operacionais aplicações do cliente, dentro de prazos pré-determinados; Verificar, elaborar e atualizar soluções para base de conhecimento",
-   "link": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMjQxNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "13003405- TÉCNICO DE SUPORTE PLENO",
-   "empresa": "Quality Digital",
-   "local_modelo": "Curitiba/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Pleno",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Auxílio-creche"
-   ],
-   "resumo": "O que buscamos? Uma pessoa proativa, comprometida e com bom relacionamento interpessoal para atuar no nosso time de Suporte Técnico. Como será o seu dia a dia: Registrar e gerenciar chamados, deparando-se com demandas de 1º e 2º nível",
-   "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDM0MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Auxiliar Administrativo | Tesouraria | DF STAR",
-   "empresa": "Rede D'Or",
-   "local_modelo": "Brasília/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Efetuar a montagem, o recebimento e conferência dos prontuários de pacientes com alta ou contas parciais, por meio de relatório emitido por sistema próprio, bem como organizar e conferir toda documentação pertinente, a fim de garantir que este documento seja entregue para etapa seguinte do processo",
-   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwNDgwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Assistente Administrativo I - Gestão de Leitos - HSL",
-   "empresa": "Santa Casa BH",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "R$2438,90",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Auxílio-creche"
-   ],
-   "resumo": "- Conferir os documentos pessoais do paciente, tais como: C. I e CPF, carteira do plano de saúde, guia/relatório, autorização conforme o procedimento, bem como os dados pessoais do responsável;- Preencher todos os campos da ficha de atendimento, esclarecer sobre os termos de consentimento e identificar o paciente com…",
-   "link": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTMwMjcyMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Analista de Dados Sênior – Data Intelligence",
-   "empresa": "ClickBus",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Sênior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Gympass/Wellhub",
-    "Auxílio-creche",
-    "Day off no aniversário",
-    "Home office",
-    "Estacionamento"
-   ],
-   "resumo": "Você Irá: (Responsabilidades)Governança e semântica: estruturar glossário de negócio, definição de métricas, donos de dados, certificação e classificação de dados sensíveis. Fonte única da verdade: pacificar indicadores corporativos com as áreas de negócio, para que cada pergunta tenha uma resposta oficial.",
-   "link": "https://clickbus.gupy.io/job/eyJqb2JJZCI6MTMwNDU2MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Estagiário(a) Jurídico - Contencioso Massa Cível",
-   "empresa": "YAMIN FERNANDES E NARCIZO SOCIEDADE DE ADVOGADOS",
-   "local_modelo": "Brasil",
-   "modelo": "nao_informado",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Buscamos Estagiário(a) Jurídico para integrar a equipe de Contencioso Massa Cível, atuando no suporte à gestão de prazos e agendas em carteira de alto volume. Atividades: Acompanhar prazos processuais; Organizar e gerir agendas para cumprimento de prazos e compromissos; Elaborar e-mails comunicando decisões",
-   "link": "https://br.indeed.com/viewjob?jk=ec0397b39ec7b265&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-17T20:56-03:00",
-   "cargo": "Estágio em Projetos (PMO)",
-   "empresa": "SiDi",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Estacionamento"
-   ],
-   "resumo": "Auxiliar o Gerente de projetos(PM) e/ou analista de projetos(PA) na realização das cerimônias do projeto. Auxiliar PMs e PAs na aderência do projeto ao processo (escrita de documentos, extração de métricas, entre outras responsabilidades).",
-   "link": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTMwNDI4MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-17T20:56-03:00",
    "cargo": "Aprendiz - Sales Enablement",
@@ -13819,6 +13637,169 @@
    ],
    "resumo": "Ser agente de desenvolvimento dos demais colaboradores do setor de Tecnologia da Informação, capacitando e apoiando em casos de dúvidas, visando a padronização dos processos e a qualidade da entrega.",
    "link": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Programa de Estágio - Câmara Municipal de São Paulo",
+   "empresa": "Mais Estágios",
+   "local_modelo": "São Paulo, SP – Não informado",
+   "modelo": "nao_informado",
+   "nivel": "Estágio",
+   "salario": "R$ 1.146,47 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Banco de talentos para programa de estágio na Câmara Municipal de São Paulo, voltado para estudantes que desejam atuar no setor público com atividades administrativas e operacionais.",
+   "link": "https://app.talentbrand.com.br/jobs/mais-estagios-camara-municipal-de-sao-paulo-programa-de-estagio-cadastro-reserva-10-2026-a1f4?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Estágio Administrativo ensino médio",
+   "empresa": "Rede Cidada: Estágio",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Transporte",
+    "Cesta básica",
+    "Seguro de Vida"
+   ],
+   "resumo": "Oportunidade para estudantes do ensino médio atuarem com atendimento ao cliente, organização de produtos, suporte ao caixa e divulgação de produtos financeiros.",
+   "link": "https://www.indeed.com/viewjob?jk=585a05fc49a0a00e&from=explorer-jobcards-BR&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Programa Jovem Aprendiz",
+   "empresa": "Nubank",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Oportunidade de aprendizado e crescimento",
+    "Acompanhamento próximo",
+    "Ambiente que valoriza quem está começando"
+   ],
+   "resumo": "Programa voltado para jovens no início da carreira que buscam imersão no dia a dia de tecnologia e finanças, atuando em áreas como RH, Marketing, Jurídico, Finanças e Tecnologia com acompanhamento próximo.",
+   "link": "https://talent.corredigital.ong.br/oportunidades/programa-jovem-aprendiz-nubank-i-sao-paulo-sp-vagas-externas-crawler-sao-paulo?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "Espro / Adidas Do Brasil Ltda",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 1.326 por mês",
+   "beneficios": [
+    "Registro em Carteira de Trabalho",
+    "Férias",
+    "Décimo terceiro salário",
+    "Treinamentos"
+   ],
+   "resumo": "Oportunidade de Jovem Aprendiz para trabalhar na Adidas do Brasil através do Espro, oferecendo registro em carteira, benefícios trabalhistas e treinamentos de capacitação.",
+   "link": "https://higen.io/vaga/jovem-aprendiz-adidas-do-brasil-ltda-comercio-atacado-sao-pa-sao-paulo-sp-6af3da9d8ee9799fa6b51f76?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Analista Administrativo Financeiro Executivo",
+   "empresa": "Carreiras SoftExpert",
+   "local_modelo": "Joinville - SC – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de Saúde Unimed",
+    "PLR",
+    "Vale-Refeição ou Vale-Alimentação",
+    "Auxílio Educação",
+    "TotalPass e Wellhub",
+    "Plano Odontológico",
+    "Seguro de Vida",
+    "Convênio Farmácia",
+    "Convênio Pet"
+   ],
+   "resumo": "Apoiar rotinas administrativas e financeiras, controle de pagamentos, atualização de planilhas e contratos, gestão de fornecedores e suporte executivo.",
+   "link": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwNzU3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Jovem Aprendiz (Suporte)",
+   "empresa": "Carreiras SoftExpert",
+   "local_modelo": "Joinville/SC – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bônus Anual",
+    "Vale-Refeição ou Vale-Alimentação",
+    "Plano Odontológico",
+    "Indicação Premiada",
+    "Cursos Online Gratuitos",
+    "Capacitações Internas e Externas",
+    "Convênio Farmácia",
+    "Seguro de Vida",
+    "Convênio Pet"
+   ],
+   "resumo": "Vaga para Jovem Aprendiz com foco em suporte de TI, incluindo atendimento a usuários, manutenção de computadores, controle de ativos e registro de chamados em ambiente presencial.",
+   "link": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwNDgzNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Estágio em Hospital Veterinário",
+   "empresa": "HOSPITAL PRIME",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 2 mil por mês",
+   "beneficios": [
+    "Folga fixa semanal"
+   ],
+   "resumo": "Vaga de estágio direcionada a estudantes de Medicina Veterinária a partir do 4º semestre para atuação em hospital veterinário na Zona Leste de São Paulo.",
+   "link": "https://www.catho.com.br/vagas/estagio-em-hospital-veterinario/39805526?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Estágio em Direito",
+   "empresa": "Caderno Nacional",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "A combinar",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Vaga de estágio direcionada a estudantes do curso de Direito, sem exigência de experiência prévia.",
+   "link": "https://br.indeed.com/viewjob?jk=626a83d65f383021&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Programa de Aprendizagem Santa Marcelina Saúde 2027 - Jovem Aprendiz",
+   "empresa": "HOSPITAL SANTA MARCELINA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Vaga de Jovem Aprendiz voltada para jovens de 18 a 22 anos para suporte em rotinas administrativas, elaboração de planilhas, atendimento a clientes e arquivamento de documentos no Hospital Santa Marcelina.",
+   "link": "https://www.catho.com.br/vagas/programa-de-aprendizagem-santa-marcelina-saude-2027-jovem-aprendiz/39797221/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-24T21:45-03:00",
+   "cargo": "Jovem Aprendiz - Leroy Merlin - Marginal Tietê",
+   "empresa": "O Espro",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Vaga voltada para o programa de socioaprendizagem (Lei do Aprendiz) direcionada a jovens de 14 a 21 anos, com atividades de apoio no varejo, atendimento ao cliente, organização de mercadorias e rotinas comerciais.",
+   "link": "https://emprego.proa.org.br/vaga/jovem-aprendiz/10659/119204-jovem-aprendiz-leroy-merlin-marginal-tiete-sao-paulo-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
