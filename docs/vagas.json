@@ -1,158 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-25T13:53-03:00",
+ "atualizado_em": "2026-12-25T21:35-03:00",
  "vagas": [
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Assistente Administrativo - Júnior",
-   "empresa": "Claro",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Jornada Flexível",
-    "Vale-Refeição e Alimentação",
-    "Assistência Médica e Odontológica",
-    "Auxílio para patologias graves",
-    "Auxílio ao dependente com deficiência",
-    "Benefício Farmácia",
-    "Auxílio Creche/Babá",
-    "Programa de Apoio Pessoal",
-    "Claro Running",
-    "Previdência Privada",
-    "Seguro de Vida",
-    "Combo Colaborador",
-    "Wellhub (Gympass)",
-    "Meu Pet Club",
-    "Convênios e Parcerias",
-    "Programa de Reconhecimento por tempo de casa"
-   ],
-   "resumo": "Atuar no suporte às atividades administrativas da área de Rede Externa, realizando controles, acompanhamento de solicitações e elaboração de relatórios. Requer ensino superior cursando ou completo, conhecimento em rotinas administrativas e Excel intermediário.",
-   "link": "https://vempraclaro.gupy.io/job/eyJqb2JJZCI6MTI4MTY1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Jovem Aprendiz",
-   "empresa": "Limppano",
-   "local_modelo": "Guarulhos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Salário compatível com o mercado",
-    "Vale transporte",
-    "Wellhub",
-    "Dayoff"
-   ],
-   "resumo": "Vaga voltada para o Programa de Aprendizagem, exigindo idade entre 14 e 24 anos incompletos (ou sem limite de idade para PCD), ensino médio cursando ou completo e disponibilidade para 4 horas diárias presenciais em Guarulhos/SP. As atividades envolvem apoio em operações logísticas, suprimentos, transporte, estoques e elaboração de relatórios.",
-   "link": "https://grupolimppano.gupy.io/job/eyJqb2JJZCI6MTMwNTYyNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio em Operações Comerciais",
-   "empresa": "Alvorada Produtos Agropecuários",
-   "local_modelo": "Campo Grande/MS – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "R$ 1.100,00 a R$ 1.600,00",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Auxiliar na extração e organização de dados, apoiar atualização de relatórios e dashboards, acompanhar campanhas e metas, e atualizar cadastros de produtos. Requer ensino superior em andamento em áreas afins, disponibilidade para 30h semanais em Campo Grande/MS e Excel básico/intermediário.",
-   "link": "https://vemseralvorada.gupy.io/job/eyJqb2JJZCI6MTMwNTU3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Recepcionista",
-   "empresa": "GRUPO MC",
-   "local_modelo": "Salvador/BA – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale alimentação ou refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de Vida",
-    "Nutricash",
-    "Gympass/Wellhub",
-    "Plataforma de Saúde Mental"
-   ],
-   "resumo": "Responsável por recepcionar clientes e visitantes, realizar atendimento presencial e telefônico, direcionar para consultores de vendas, controlar fluxo de atendimento e test drives, e manter a organização do showroom na concessionária.",
-   "link": "https://grupomc.gupy.io/job/eyJqb2JJZCI6MTMwNTYxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio | Jurídico - Capitalização",
-   "empresa": "CAPEMISA Seguradora e CAPEMISA Capitalização",
-   "local_modelo": "Remoto",
-   "modelo": "remoto",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Bolsa auxílio",
-    "Assistência médica",
-    "Assistência odontológica",
-    "Assessoria psicológica e jurídica",
-    "GymPass",
-    "Vale Refeição",
-    "Day-off no aniversário",
-    "Auxílio home office"
-   ],
-   "resumo": "Vaga de estágio em modalidade 100% remota voltada para a área jurídica, exigindo graduação em Direito a partir do 4º período. Atividades incluem elaboração de subsídios, análise de conformidade legal e revisão de contratos.",
-   "link": "https://capemisa.gupy.io/job/eyJqb2JJZCI6MTMwMzEwNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio em Robótica",
-   "empresa": "Maple Bear Escolas",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Auxílio-Transporte",
-    "Oportunidade de desenvolvimento profissional contínuo por meio de formações internas"
-   ],
-   "resumo": "Auxiliar no planejamento e desenvolvimento de atividades de robótica e tecnologia educacional para crianças, apoiando projetos práticos, lógica e organização de materiais. Requer boa comunicação, interesse por tecnologia e afinidade com o público infantil.",
-   "link": "https://maplebearescolas.gupy.io/job/eyJqb2JJZCI6MTMwNTYwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI)",
-   "empresa": "Programa Cultiva 3tentos",
-   "local_modelo": "Santa Maria/RS – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-Alimentação",
-    "Vale-Transporte",
-    "Seguro de vida"
-   ],
-   "resumo": "Vaga de estágio em Pesquisa, Desenvolvimento e Inovação para estudantes de Agronomia, focada no apoio a experimentos agronômicos, análises e projetos no Centro Tecnológico.",
-   "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDc2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "RECEPCIONISTA",
-   "empresa": "Central de Carreiras",
-   "local_modelo": "Guarulhos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Atender demandas de serviços internos, recepção, copa, conservação, infraestrutura ou chamados prediais Organizar agendas, salas, recursos, controles, documentos e suporte a usuários internos Interagir com operação, segurança, compras, manutenção e áreas administrativas Propor melhorias para conforto, funcionalidade,…",
-   "link": "https://centraldecarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNTU5NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-18T20:58-03:00",
    "cargo": "Auxiliar de Logística I Eldorado do Sul",
@@ -13746,6 +13595,148 @@
    ],
    "resumo": "Emissão, conferência e organização de documentos de transporte como CTe, MDFe e notas fiscais. Suporte a motoristas, rotinas integradas com os times financeiro e comercial, e acompanhamento de demandas operacionais em regime 100% home office.",
    "link": "https://www.glassdoor.com.br/job-listing/auxiliar-administrativo-temporario-rh-maior-consulting-JV_IC2480063_KO0,34_KE35,54.htm?jl=1010301763939&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Administrativo de Vendas",
+   "empresa": "RENATA PRADO CAMARGO MOYA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "R$ 4.001 a R$ 5.000 por mês",
+   "beneficios": [
+    "Plano de saúde Intermédica",
+    "Plano Odontológico",
+    "VA ou VR R$ 945,00/ mês",
+    "Seguro de Vida"
+   ],
+   "resumo": "Apoio às rotinas administrativas da área comercial, atendimento a clientes, elaboração de propostas, acompanhamento de pedidos e organização de documentos e planilhas.",
+   "link": "https://www.catho.com.br/vagas/analista-administrativo-de-vendas/39230385/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Administrativo",
+   "empresa": "Marko Sistemas Metálicos",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Responsável pela gestão e controle das rotinas administrativas com ênfase em Departamento Pessoal em ambiente de obras, controle de documentos, ponto eletrônico, folha e interface com RH.",
+   "link": "https://br.linkedin.com/jobs/view/analista-administativo-at-marko-sistemas-met%C3%A1licos-4390805155?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Especialista de Backoffice I Inovação e Excelência Operacional",
+   "empresa": "Banco Toyota",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Especialista",
+   "salario": "Não informado",
+   "beneficios": [
+    "Tíquete refeição",
+    "Tíquete alimentação",
+    "Previdência Privada",
+    "Seguro de vida",
+    "Assistência médica",
+    "Assistência odontológica",
+    "PLR",
+    "Regime híbrido flexível",
+    "Dress code casual",
+    "Day-off no mês do Aniversário",
+    "Vale-transporte ou Estacionamento",
+    "Desconto em produtos Toyota, Banco, Consórcio ou Seguros",
+    "Gympass",
+    "Políticas de desenvolvimento (Pós-graduação e MBA), Idiomas ou Certificações"
+   ],
+   "resumo": "Atuação na gestão de pós-venda de produtos financeiros, mapeamento e automação de processos, criação de indicadores estratégicos (KPIs) e dashboards. Requer domínio de automação, Excel avançado, Power BI, Python, RPA e gestão de projetos.",
+   "link": "https://br.indeed.com/viewjob?jk=8039d6bb7d375323&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Back Office Sênior - Gás",
+   "empresa": "Selpe Vagas",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Sênior",
+   "salario": "Não informado",
+   "beneficios": [
+    "AM/AO",
+    "vale refeição",
+    "vale alimentação",
+    "seguro de vida"
+   ],
+   "resumo": "A vaga exige gestão de contratos complexos de gás natural, análise de riscos, faturas e indicadores de performance na posição sênior. Requer ensino superior em Engenharia, Economia ou Administração, além de Excel avançado e forte vivência no setor energético.",
+   "link": "https://br.linkedin.com/jobs/view/analista-back-office-s%C3%AAnior-g%C3%A1s-at-selpe-vagas-4454143149?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Administrativo de Vendas Junior",
+   "empresa": "Gi Group",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 4.000 a R$ 4.704 por mês",
+   "beneficios": [
+    "VA R$ 450,00",
+    "Plano saúde e odonto",
+    "VT",
+    "TotalPass",
+    "Refeição no local"
+   ],
+   "resumo": "Responsável por cadastrar e acompanhar pedidos de venda, conferir preços e condições comerciais, apoiar a equipe de vendas com relatórios e planilhas, e interagir com áreas como logística e financeiro. Requer ensino superior completo e Excel intermediário.",
+   "link": "https://www.adzuna.com.br/details/6021086258?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Administrativo | Suprimentos",
+   "empresa": "ALPHA SECURE",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "VR: R$ 42,00 por dia",
+    "VA: R$ 208,00 por mês",
+    "VT: R$ 21,42 por dia"
+   ],
+   "resumo": "Responsável por rotinas administrativas e financeiras, incluindo recebimento e conferência de notas fiscais em alto volume, controle de boletos, contas a pagar e lançamentos em sistemas e planilhas. Requer experiência prévia com notas fiscais, conhecimento em Excel e disponibilidade para modelo 100% presencial na Barra Funda.",
+   "link": "https://cazvid.com/pt/vaga/analista-administrativo-suprimentos-f4a9f98b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Analista Administrativo Financeiro",
+   "empresa": "Empresa com segmento em engenharia e inspeção",
+   "local_modelo": "São Paulo/SP – Não informado",
+   "modelo": "nao_informado",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A vaga busca um profissional para atuar em rotinas administrativas e financeiras em um ambiente dinâmico e colaborativo na cidade de São Paulo, focando em qualidade e inovação.",
+   "link": "https://atracaodetalentos.totvs.app/vagasareaengenhariainspecao/228/analista-administrativo-financeiro-vaga-para-sao-paulo-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-25T21:35-03:00",
+   "cargo": "Atendimento e Backoffice",
+   "empresa": "Concentrix",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.084 + variável de até R$ 1.100 após 60 dias",
+   "beneficios": [
+    "VA ou VR",
+    "Vale-transporte",
+    "Plano de saúde e odontológico",
+    "Seguro de vida",
+    "Wellhub",
+    "Descontos em empresas parceiras"
+   ],
+   "resumo": "Atendimento a casos críticos e complexos de clientes de uma imobiliária digital, mediando soluções com áreas internas. A vaga exige perfil analítico, organizado, boa comunicação e facilidade com sistemas, sendo o backoffice considerado um diferencial.",
+   "link": "https://br.linkedin.com/jobs/view/atendimento-e-backoffice-imobili%C3%A1ria-digital-s%C3%A3o-paulo-at-concentrix-4503814080?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
