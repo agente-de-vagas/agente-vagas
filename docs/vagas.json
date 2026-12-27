@@ -1,143 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-26T21:01-03:00",
+ "atualizado_em": "2026-12-27T13:39-03:00",
  "vagas": [
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "ANIMALE | Assistente Administrativo de Loja | São José do Rio Preto",
-   "empresa": "ANIMALE",
-   "local_modelo": "São José do Rio Preto/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Abrir e fechar o caixa da loja, diariamente, conferindo os valores lançados em todas as formas de pagamento, garantindo a correta contabilização das vendas diárias e o armazenamento correto e seguro nos valores em espécie.",
-   "link": "https://animale.gupy.io/job/eyJqb2JJZCI6MTMwNDc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Analista de Suporte Técnico PL",
-   "empresa": "Grupo Moura",
-   "local_modelo": "Belo Jardim/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Pleno",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico"
-   ],
-   "resumo": "Como será seu dia a dia na Moura: Realizar atendimento de primeiro e segundo nível nos serviços de infraestrutura utilizados pelo Grupo Moura, atuando em operações de maior complexidade",
-   "link": "https://grupomoura.gupy.io/job/eyJqb2JJZCI6MTI4NDk0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio em Product Strategy - NIDEC FIR",
-   "empresa": "Nidec Global Appliance (Brasil)",
-   "local_modelo": "Joinville/SC – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Mapear e analisar criticamente as regulamentações de mercado; Mapear os principais players do mercado, seu portfólio de aplicações e especificações de motores; Sintetizar as necessidades do mercado em requisitos técnicos; Suportar a definição escopos de projetos",
-   "link": "https://nidecga-br.gupy.io/job/eyJqb2JJZCI6MTMwNTU2MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO DAE (DP) | GOIÂNIA-GO",
-   "empresa": "Venha construir o futuro com a gente!",
-   "local_modelo": "Goiânia/GO – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico"
-   ],
-   "resumo": "Vai atuar com rotinas administrativas de mão de; obra própria e suporte a mão de obra terceirizada; Atendimento humanizado à mão de obra própria e; terceirizada; Atuação direta e exclusiva nos canteiros das; obras, cujas localidades e regiões dentro da cidade de atuação, serão definidos",
-   "link": "https://vagas-mrveco.gupy.io/job/eyJqb2JJZCI6MTI5NDA2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "MURANO | AUXILIAR ADMINISTRATIVO III - GARANTIA",
-   "empresa": "Grupo Simões",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Fazer análise das peças listadas no orçamento e valor da mão de obra na ordem de serviço; Emitir notas fiscais de peças e serviços executados na oficina e arquivar documentos no arquivo morto",
-   "link": "https://gruposimoes.gupy.io/job/eyJqb2JJZCI6MTMwNTU0MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Operador(a) de Atendimento ao Cliente | Cobrança",
-   "empresa": "Brisanet",
-   "local_modelo": "Pereiro/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Vivenciar a identidade organizacional do Grupo Brisanet; Preparar relatórios, formulários ou planilhas, conforme solicitações; Alimentar indicadores da área, quando necessário; Participar ativamente das reuniões e compromissos da organização, quando solicitado",
-   "link": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwMzQwNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Estágio Nível Superior em Enfermagem - Unidades de Transplantes",
-   "empresa": "Santa Casa BH",
-   "local_modelo": "Belo Horizonte/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "R$1.000,00",
-   "beneficios": [
-    "Vale-transporte",
-    "Seguro de vida"
-   ],
-   "resumo": "'A atuação do Estagiário, orientado e acompanhado pelo profissional responsável, envolve:- Analise das condições operacionais, ocorrências e pendências, bem como organização do trabalho de forma adequada ao número de pacientes e conforme prioridades;- Orientação e acompanhamento das atividades de enfermagem, bem como…",
-   "link": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTMwMjU3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Assistente Administrativo Comercial - Recife/PE (vaga exclusiva para PDC)",
-   "empresa": "Magnum Tires",
-   "local_modelo": "Recife/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Ensino superior em andamento/cursando; Conhecimento básico no Pacote Office; Boa comunicação e facilidade de relacionamento; Interesse em aprendizado e desenvolvimento contínuo; Perfil analítico e organizado, com atenção aos detalhes; Proatividade, senso de responsabilidade e boa gestão de prioridades.",
-   "link": "https://magnumtires.gupy.io/job/eyJqb2JJZCI6MTMwMDI5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-18T20:58-03:00",
    "cargo": "Auxiliar Administrativo I",
@@ -13741,6 +13605,148 @@
    ],
    "resumo": "A vaga exige atendimento presencial a clientes para serviços de pós-vendas automotivo, agendamentos, registro de solicitações em sistemas e acompanhamento de fluxos. Requer experiência prévia com atendimento ao público, boa comunicação e organização.",
    "link": "https://br.indeed.com/viewjob?jk=380b59408afde2ac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente Comercial I SDR I Presencial",
+   "empresa": "CUP BOUTIQUE DE RECURSOS HUMANOS",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "2252,00",
+   "beneficios": [
+    "PLR",
+    "Assistência médica e odontológica para colaboradores e dependentes",
+    "Vale-refeição ou alimentação",
+    "Wellhub e TotalPass",
+    "Programas de saúde mental e alimentação saudável",
+    "Day Off de aniversário",
+    "Programas de apoio à família",
+    "Programas internos de desenvolvimento",
+    "Vale-transporte"
+   ],
+   "resumo": "Atuar na área de Pré-Vendas (SDR/Inside Sales) apoiando a equipe comercial na identificação de oportunidades e soluções para clientes. Requer ensino superior completo, experiência de 6 meses, boa comunicação, Excel e ferramentas de CRM.",
+   "link": "https://www.catho.com.br/vagas/assistente-comercial-i-sdr-i-presencial/39341219/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente Comercial – Primeiro Emprego",
+   "empresa": "Empresa confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Café da manhã gratuito",
+    "Treinamento e Capacitação",
+    "Comissionamento atrativo",
+    "Premiações por atingimento de metas",
+    "Plano de carreira estruturado"
+   ],
+   "resumo": "A vaga é focada em atendimento a clientes, suporte à equipe comercial e prospecção de novos clientes para primeiro emprego, sem exigência de experiência anterior e em período parcial.",
+   "link": "https://www.curriculum.com.br/vagas/vaga/1303192/de-Assistente-Comercial-Primeiro-Emprego-Zona-Sul/em-SP/em-Sao-Paulo?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente Comercial",
+   "empresa": "ROYALBLUE AGRONEGOCIOS LTDA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Realizar atendimento a clientes, elaborar propostas comerciais, cadastrar clientes em sistema, acompanhar pedidos e pós-venda, organizar contratos e elaborar relatórios e indicadores de desempenho.",
+   "link": "https://royalblue.vagas.solides.com.br/vaga/897711?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente Comercial e Atendimento",
+   "empresa": "Eventos",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento a clientes por multicanais, elaboração de orçamentos e propostas comerciais no Excel e Word, acompanhamento de negociações, suporte à coordenação comercial e gestão de prazos.",
+   "link": "https://www.catho.com.br/vagas/assistente-comercial-e-atendimento/38869158/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente de Marketing (Social Media & Tráfego Pago)",
+   "empresa": "MPK Consultoria e Solucões de RH",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Planejamento e gestão de redes sociais, criação de conteúdo visual, edição de vídeos e gerenciamento de campanhas de tráfego pago (Meta Ads e Google Ads) para escritório de advocacia de forma 100% presencial em São Paulo.",
+   "link": "https://www.catho.com.br/vagas/assistente-de-marketing-social-media-trafego-pago/39225896/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente de Marketing l DECO",
+   "empresa": "BRAMPORT COMERCIO LTDA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Café da manhã",
+    "Almoço na empresa",
+    "Benefício academia após o período de experiência"
+   ],
+   "resumo": "Apoio nas demandas de marketing da marca, incluindo campanhas, relacionamento com influenciadores, eventos, organização de cronogramas e elaboração de relatórios, exigindo organização, pacote Office e afinidade com redes sociais.",
+   "link": "https://deco.vagas.solides.com.br/vaga/909856?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente de Trade Marketing - (Foco Operacional em Agência)",
+   "empresa": "Agencia Cinco",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2 mil por mês",
+   "beneficios": [
+    "Orienta",
+    "Wellhub",
+    "Campanha de Incentivo",
+    "Day off",
+    "Sesc",
+    "Odontológico",
+    "Cesta básica",
+    "Seguro de vida",
+    "Vale Refeição",
+    "Estacionamento",
+    "Vale Transporte (sem desconto)"
+   ],
+   "resumo": "Profissional para atuar no suporte operacional às contas de trade marketing, acompanhando campanhas, controle de cronogramas, relatórios e atualização de planilhas. Requer ensino superior em andamento ou completo em Marketing, Administração ou áreas afins, além de Excel intermediário e organização.",
+   "link": "https://www.adzuna.com.br/details/6018651746?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T13:39-03:00",
+   "cargo": "Assistente Comercial / SDR",
+   "empresa": "Divulga Vagas - Consultoria",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-alimentação",
+    "Vale-refeição",
+    "Vale-transporte",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Seguro de vida"
+   ],
+   "resumo": "Responsável por realizar atendimento presencial e digital, gerenciar conversas no WhatsApp, apoiar rotinas administrativas e comerciais, elaborar relatórios e controlar documentos. Requer ensino superior em áreas correlatas, experiência em atendimento ou suporte e pacote Office intermediário.",
+   "link": "https://br.talent.com/view?id=651558995295210729&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
