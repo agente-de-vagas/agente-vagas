@@ -1,61 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-26T12:56-03:00",
+ "atualizado_em": "2026-12-26T21:01-03:00",
  "vagas": [
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Jovem Aprendiz - Estratégia Comercial - Go To Market",
-   "empresa": "Alpargatas",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Day off no aniversário",
-    "Home office"
-   ],
-   "resumo": "Pagamento de clientes e fornecedores, desde a abertura de pedidos até o lançamento de notas fiscais, garantindo a organização do processo e alinhamento com todas as áreas envolvidas. Cadastro de fornecedores e novos clientes na companhia. Atualização dos materiais de treinamento de novos distribuidores.",
-   "link": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTMwMDUzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "RECEPCIONISTA - AME PSIQUIATRIA",
-   "empresa": "AME Psiquiatria Dra. Jandira Masur - SPDM Afiliadas",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Recepcionar pacientes na unidade que realizarão exames; Cadastrar e agendar pacientes no sistema; Arquivar exames e solicitações de exames; Orientar os clientes a outros setores; Manter o setor organizado; Desenvolver outras atividades conforme necessidades ou a critério do superior.",
-   "link": "https://amepq.gupy.io/job/eyJqb2JJZCI6MTMwNTU3MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "0703 - Assistente de BI - Sede Administrativa - Guarapuava/PR",
-   "empresa": "Sicredi",
-   "local_modelo": "Guarapuava/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Gestão e Tratamento de Dados: Apoiar a execução de processos de ETL, realizando extração, transformação, organização e validação de dados para garantir a qualidade e confiabilidade das informações.",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNTU0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-18T20:58-03:00",
    "cargo": "ANIMALE | Assistente Administrativo de Loja | São José do Rio Preto",
@@ -13741,6 +13687,60 @@
    ],
    "resumo": "Responsável por recepcionar pacientes e profissionais, controlar sistemas de agendamentos e cadastros, além de emitir guias de convênio médico. A vaga exige trabalho presencial em horários específicos incluindo sábados alternados.",
    "link": "https://br.indeed.com/viewjob?jk=64e85aff873117a8&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-26T21:01-03:00",
+   "cargo": "Agente Atendimento ao Cliente",
+   "empresa": "Trivia Trens S.A",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica e Odontológica (Sulámerica)",
+    "VR: R$ 1.205,00",
+    "Vale transporte",
+    "PLR",
+    "Gympass"
+   ],
+   "resumo": "Realizar atendimento aos passageiros por múltiplos canais (telefone, WhatsApp), esclarecer dúvidas, registrar manifestações e direcionar demandas. Exige ensino superior cursando ou completo, boa comunicação e disponibilidade para atuar em escala.",
+   "link": "https://triviatrens.gupy.io/jobs/13075979?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-26T21:01-03:00",
+   "cargo": "Prestador(a) de Serviço Atendimento Sala VIP",
+   "empresa": "Viação vera cruz",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "A combinar",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento e acolhimento de clientes na Sala VIP do Terminal Rodoviário Tietê, orientação a passageiros, suporte em dúvidas de passagens, controle de estoque de suprimentos e comercialização de créditos de acesso.",
+   "link": "https://br.talent.com/view?id=651558997689502953&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-26T21:01-03:00",
+   "cargo": "Recepcionista de Pós-Vendas Chevrolet",
+   "empresa": "GRUPO CARRERA",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Wellhub (Gympass)",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Convênio farmácia",
+    "Desconto em Universidades",
+    "Pluxee Cuida",
+    "Cartão Flex (VR ou VA)",
+    "Vale-transporte",
+    "Parceria com o SESC"
+   ],
+   "resumo": "A vaga exige atendimento presencial a clientes para serviços de pós-vendas automotivo, agendamentos, registro de solicitações em sistemas e acompanhamento de fluxos. Requer experiência prévia com atendimento ao público, boa comunicação e organização.",
+   "link": "https://br.indeed.com/viewjob?jk=380b59408afde2ac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
