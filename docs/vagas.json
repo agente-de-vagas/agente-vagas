@@ -1,175 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-27T13:39-03:00",
+ "atualizado_em": "2026-12-27T21:17-03:00",
  "vagas": [
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Auxiliar Administrativo I",
-   "empresa": "Concrejato Engenharia",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Seguro de vida"
-   ],
-   "resumo": "Como Auxiliara Administrativo, você focará em: Apoiar a execução das rotinas administrativas de administrativo. Organizar e manter atualizados documentos, planilhas e arquivos da área. Realizar lançamentos, conferências e controles administrativos. Dar suporte no atendimento a demandas internas e externas.",
-   "link": "https://concrejato.gupy.io/job/eyJqb2JJZCI6MTMwMDkzODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Assistente Administrativo - Juriti",
-   "empresa": "Trabalhe Conosco Unimed Goiânia",
-   "local_modelo": "Aparecida de Goiânia/GO – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Descrição Sumária: Realizar atividades de suporte aos processos de natureza administrativa, em todas as áreas da organização, contemplando atividades de naturezas diversas, tais como: acompanhamentos, registro de entrada e saída de documentos, contatos e atendimentos telefônicos, atendimento a fornecedores, público e…",
-   "link": "https://unimedgoiania.gupy.io/job/eyJqb2JJZCI6MTI5OTQxODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Auxiliar de Entregas/Logística - Patos de Minas/MG",
-   "empresa": "Baterias Moura",
-   "local_modelo": "Patos de Minas/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Como será seu dia a dia na Moura: QUANDO NA FUNÇÃO DE AUXILIAR DE ENTREGA:o Recebe e confere pedidos, descarrega produto, endereça materiais e encaminha para armazenagem, através de contagem padrão para garantir a acuracidade dos produtos que deram entrada no estoque.o Confere se o lacre do caminhão não está violado,…",
-   "link": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNTU0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Assistente Administrativo - Recife/PE (vaga exclusiva para PDC)",
-   "empresa": "Magnum Tires",
-   "local_modelo": "Recife/PE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Realizar atividades administrativas e dar suporte às demandas dos setores da empresa; Organizar, controlar e arquivar documentos; Elaborar e atualizar planilhas, relatórios e controles internos; Realizar lançamentos e conferências de informações em sistemas",
-   "link": "https://magnumtires.gupy.io/job/eyJqb2JJZCI6MTMwMDMwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Jovem Aprendiz - Santos",
-   "empresa": "St. Marche Supermercados",
-   "local_modelo": "Santos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Excelência no atendimento; Empacotar produtos por tipo e manter a integridade deles; Embalar os produtos para presente, conforme solicitação do cliente; Abastecer os insumos frente de caixa; Sinalizar as rupturas e estoques baixos dos insumos e produtos check stand",
-   "link": "https://stmarche.gupy.io/job/eyJqb2JJZCI6MTMwNTUzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Assistente Administrativo Comercial - Brasília/DF (Recanto das Emas)",
-   "empresa": "ORTHODONTIC BRASIL",
-   "local_modelo": "Brasília/DF – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Realizar atendimento aos pacientes presencialmente e por telefone/Whats App. Auxiliar nas rotinas administrativas e comerciais da clínica. Realizar organização e atualização de cadastros e informações no sistema. Apoiar a equipe no acompanhamento de pacientes. Auxiliar no agendamento e confirmação de consultas.",
-   "link": "https://orthodontic.gupy.io/job/eyJqb2JJZCI6MTMwNTQxOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "JOVEM APRENDIZ",
-   "empresa": "Transportes Della Volpe",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Plano de saúde",
-    "PLR"
-   ],
-   "resumo": "Atendimento telefônico; Arquivo de documentos; Apoio administrativo ao setor.",
-   "link": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTMwNTUyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "Jovem Aprendiz",
-   "empresa": "ONCOIMUNO",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 964,08",
-   "beneficios": [
-    "Vale-transporte"
-   ],
-   "resumo": "Auxiliar na realização de processos e tarefas de apoio da área; Atualizar planilhas e realizar controles pertinentes; Manter organizados e atualizados os arquivos da área.",
-   "link": "https://oncoimuno.gupy.io/job/eyJqb2JJZCI6MTMwMDM1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO(A) ( TABAJARAS - UBERLANDIA/MG)",
-   "empresa": "McDonald's Restaurante - Arcos Dorados",
-   "local_modelo": "Uberlândia/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Como será o seu dia a dia (spoiler: gerar muitos sorrisos faz parte do pacote)!Auxiliar o Gerente de Unidade de Negócios no fechamento das marcações de ponto, tratando todas as irregularidades quando necessário",
-   "link": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwNTUzMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-18T20:58-03:00",
-   "cargo": "ANALISTA ADMINISTRATIVO JR - Exclusivo PCD (Fortaleza-Ceará)",
-   "empresa": "Página de Carreira",
-   "local_modelo": "Fortaleza/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "TotalPass",
-    "Auxílio-creche"
-   ],
-   "resumo": "Realizar atividades administrativas, garantindo a organização e o andamento dos processos internos. Elaborar, atualizar e analisar planilhas, relatórios e indicadores administrativos. Acompanhar e controlar demandas, prazos e procedimentos do setor.",
-   "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTMwNTUxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-18T20:58-03:00",
    "cargo": "JOVEM APRENDIZ - CAMAMU",
@@ -13747,6 +13579,180 @@
    ],
    "resumo": "Responsável por realizar atendimento presencial e digital, gerenciar conversas no WhatsApp, apoiar rotinas administrativas e comerciais, elaborar relatórios e controlar documentos. Requer ensino superior em áreas correlatas, experiência em atendimento ou suporte e pacote Office intermediário.",
    "link": "https://br.talent.com/view?id=651558995295210729&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Auxiliar de Logística Operacional",
+   "empresa": "Empresa Confidencial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.100,00",
+   "beneficios": [
+    "Bônus de resultado de R$ 300,00",
+    "Vale-Refeição de R$ 20,00 por dia, sem desconto",
+    "Vale-Transporte",
+    "Uniforme e EPIs fornecidos pela empresa"
+   ],
+   "resumo": "Atuação presencial em rotinas operacionais de logística, incluindo separação, conferência, movimentação de mercadorias, organização de estoque e embalagem de pedidos. Requer ensino médio completo, disposição física para movimentação de cargas e início imediato.",
+   "link": "https://www.catho.com.br/vagas/auxiliar-de-logistica-operacional-r-2.100-bonus-de-r-300-clt/38701352/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Auxiliar de Logística",
+   "empresa": "SHOPPER",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 2,1 mil a R$ 2,2 mil por mês",
+   "beneficios": [
+    "TotalPass",
+    "Refeição no local",
+    "Convênio médico da Amil",
+    "VT",
+    "Cesta básica",
+    "Bônus Performance",
+    "Bônus Assiduidade"
+   ],
+   "resumo": "A vaga de Auxiliar de Logística na Shopper exige ensino fundamental completo e envolve o recebimento, conferência, armazenamento, separação e embalagem de produtos, além de controle de estoque e manutenção da organização do setor.",
+   "link": "https://br.indeed.com/viewjob?jk=62da7c2813827e20&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Auxiliar de Logística",
+   "empresa": "LUANDRE SERVICOS TEMPORARIOS LTDA. (C-I)",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.070 por mês",
+   "beneficios": [
+    "VA: R$ 150,00",
+    "VR: R$ 35,50/dia",
+    "VT",
+    "Voucher Uber",
+    "Auxílio Combustível"
+   ],
+   "resumo": "Vaga temporária para Auxiliar de Logística na Vila Guilherme, São Paulo/SP. Requer Ensino Fundamental completo e disponibilidade para turnos variados. Contrato inicial de 180 dias com chance de efetivação.",
+   "link": "https://luandreservicostemporariosltdac-i.pandape.com.br/Detail/2990638?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Estagiário de Suporte Técnico",
+   "empresa": "INVENZI TECNOLOGIA LTDA.",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A vaga exige estar cursando Engenharia de Software, Sistemas de Informação ou áreas relacionadas para atuar com atendimento de chamados, suporte técnico a clientes e monitoramento de SLAs em modelo híbrido em São Paulo.",
+   "link": "https://br.indeed.com/viewjob?jk=4ae76dc7461c37d1&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Agente de Atendimento - Suporte Técnico de Produtos Digitais",
+   "empresa": "Teleperformance",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento receptivo com foco em suporte técnico de produtos e serviços, além de apoio em vendas e esclarecimento de dúvidas dos clientes.",
+   "link": "https://www.catho.com.br/vagas/agente-de-atendimento-suporte-tecnico-de-produtos-digitais-5x2/38517013/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Auxiliar De Logística Digital E-Commerce",
+   "empresa": "Confidencial",
+   "local_modelo": "Qualquer lugar – Remoto",
+   "modelo": "remoto",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Contratação CLT",
+    "Trabalho 100% Home Office",
+    "Vale-refeição ou vale-alimentação",
+    "Auxílio-internet",
+    "Assistência médica e odontológica",
+    "Seguro de vida",
+    "Programa de desenvolvimento profissional",
+    "Possibilidade de crescimento e oportunidades internas"
+   ],
+   "resumo": "Acompanhamento de processos logísticos digitais, controle de informações, monitoramento de pedidos e suporte às operações de e-commerce em modelo 100% home office. O cargo exige ensino médio completo, conhecimentos básicos de informática e organização, sem exigência de experiência anterior.",
+   "link": "https://br.trabajo.org/emprego-5234-920e196913cea38e8fc059e08999ec75?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Auxiliar De Logística",
+   "empresa": "Frigelar",
+   "local_modelo": "São Bernardo do Campo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Auxiliar nas operações de recebimento, armazenamento, separação e expedição de mercadorias, além de participar de inventários e organização de estoque. Requer ensino médio completo e vivência em rotinas de logística.",
+   "link": "https://www.adzuna.com.br/details/6021048801?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Técnico de Suporte Jr (Gestão de Acessos)",
+   "empresa": "Positivo S+",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Convênios médico e odontológico",
+    "Seguro de Vida",
+    "Vale Alimentação/Vale Refeição",
+    "Vale Transporte",
+    "Clube de Descontos",
+    "Acesso ao Wellhub (academias) e Mente Tranquila",
+    "Desconto nos produtos Positivo",
+    "Parceria com Universidade"
+   ],
+   "resumo": "Apoio no atendimento, suporte técnico, gestão de acessos, senhas e permissões de usuários em sistemas corporativos, garantindo o cumprimento de SLAs e processos de segurança da informação.",
+   "link": "https://www.catho.com.br/vagas/tecnico-de-suporte-jr/39225614/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Assistente de Logística II",
+   "empresa": "JSL S.A.",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Clube de benefícios",
+    "Ligado em você (suporte psicológico, social, financeiro e jurídico)",
+    "Licença Maternidade e Paternidade estendidas",
+    "Kit nascimento",
+    "Auxílio material escolar",
+    "Universidade JSL",
+    "Totalpass",
+    "Pet Love"
+   ],
+   "resumo": "Apoiar o planejamento, controle e acompanhamento das operações logísticas, elaborando relatórios, controlando documentos e prestando suporte administrativo e operacional na área de transporte e distribuição.",
+   "link": "https://br.linkedin.com/jobs/view/assistente-de-logistica-ii-at-jsl-s-a-4503832467?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-27T21:17-03:00",
+   "cargo": "Analista de Suporte Técnico Pleno | Varejo",
+   "empresa": "TOTVS",
+   "local_modelo": "São Paulo/SP – Não informado",
+   "modelo": "nao_informado",
+   "nivel": "Pleno",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento técnico a clientes que usam integrações em pedidos digitais, condução de incidentes complexos de ponta a ponta, análise de recorrência, melhoria de processos e atuação consultiva junto a produto, engenharia e P&D.",
+   "link": "https://atracaodetalentos.totvs.app/vempratotvs/13507/suporte-analista-de-suporte-tecnico-pleno-varejo?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
