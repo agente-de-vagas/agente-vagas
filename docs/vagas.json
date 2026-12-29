@@ -1,534 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-28T17:24-03:00",
+ "atualizado_em": "2026-12-29T00:20-03:00",
  "vagas": [
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Assistente Administrativo/Financeiro",
-   "empresa": "Recruta Simples",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Salário competitivo",
-    "Oportunidades de crescimento e desenvolvimento profissional"
-   ],
-   "resumo": "Apoiar operações administrativas e financeiras diárias, incluindo contas a pagar e receber, emissão de notas fiscais, atendimento, elaboração de relatórios e controle de agenda. Requer experiência administrativa/financeira e Pacote Office, sendo diferencial Excel avançado e Power BI.",
-   "link": "https://br.indeed.com/viewjob?jk=babb0a2033f33285&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Auxiliar Administrativo(a) | Caixa",
-   "empresa": "Fortbras",
-   "local_modelo": "Serra/ES – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Responsável por atendimento ao cliente, operação financeira do caixa de loja e suporte às rotinas administrativas e financeiras. Requer ensino médio completo, Pacote Office e experiência anterior com rotinas administrativas e de caixa.",
-   "link": "https://fortbras.gupy.io/job/eyJqb2JJZCI6MTMwNDM1MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Analista Backoffice Jr.",
-   "empresa": "Unidas",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Convênio Médico",
-    "Convênio Odontológico",
-    "Seguro de Vida",
-    "Vale Transporte",
-    "Vale Refeição e/ou Alimentação",
-    "Cartão Farmácia",
-    "WellHub",
-    "Clube de Vantagens",
-    "Cartão flex",
-    "Programa de Lucros e Resultados"
-   ],
-   "resumo": "Foco no atendimento do cliente de carro por assinatura, realizando a gestão de contratos nas etapas pós-assinatura até o recebimento do veículo. Requer experiência com atendimento, resolução de problemas, Excel e boa comunicação.",
-   "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTMwNTcyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Assistente de Atendimento B2B e Marketing Digital",
-   "empresa": "PAULIMAR CONFECCOES LTDA",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "A partir de R$ 2.500,00",
-   "beneficios": [
-    "Vale transporte",
-    "Café da manhã"
-   ],
-   "resumo": "Realizar atendimento a clientes B2B via WhatsApp, acompanhar demandas comerciais, responder dúvidas e apoiar ações de marketing digital e comunicação de produtos. Requer boa comunicação escrita, organização e noções de marketing digital.",
-   "link": "https://vaga-ja.com/vagas/paulimar-confeccoes-ltda/assistente-de-atendimento-b2b-e-marketing-digital?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Assistente Financeiro",
-   "empresa": "Grupo DNR",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Day Off Aniversário",
-    "Plano de saúde",
-    "Plano odontológico",
-    "TotalPass",
-    "Vale Refeição",
-    "Plataforma de assistência jurídica e psicológica",
-    "Parcerias com instituições de ensino"
-   ],
-   "resumo": "Apoio às rotinas financeiras, acompanhamento de fluxo de caixa, programação de pagamentos, conciliação bancária e contas a pagar e receber. Requer ensino superior em andamento e experiência prévia na área financeira.",
-   "link": "https://br.indeed.com/viewjob?jk=075216477edbaf1a&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Assistente de RH Operacional",
-   "empresa": "Malka Gestão de Pessoas",
-   "local_modelo": "Caieiras/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atuação com rotinas de recursos humanos, incluindo recrutamento e seleção, departamento pessoal, treinamento, capacitação e integrações. Requer domínio do Pacote Office e forte comunicação.",
-   "link": "https://vagas.rhmax.com.br/1D64?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T12:12-03:00",
-   "cargo": "Assistente de Recursos Humanos - Departamento Pessoal",
-   "empresa": "Ecológica Equipamentos",
-   "local_modelo": "Osasco/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 2.001 a R$ 3.000 por mês",
-   "beneficios": [
-    "Plano de saúde",
-    "Plano odontológico",
-    "Vale-transporte",
-    "Vale-refeição/alimentação"
-   ],
-   "resumo": "A vaga exige atuação em rotinas de Recrutamento e Seleção, Departamento Pessoal, controle de ponto, benefícios e atendimento interno. Requer ensino superior completo ou cursando e experiência prévia em rotinas de DP.",
-   "link": "https://br.linkedin.com/jobs/view/assistente-de-recursos-humanos-departamento-pessoal-at-ecol%C3%B3gica-equipamentos-4503040953?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Administrativo Financeiro",
-   "empresa": "Empresa Confidencial",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 2.001 a R$ 3.000 por mês",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atuação em rotinas administrativas e financeiras, controle de documentos, apoio em contas a pagar e receber, e atualização de sistemas. Requer Ensino Médio completo e conhecimento em Pacote Office, com diferencial para Ensino Superior e experiência prévia.",
-   "link": "https://www.catho.com.br/vagas/assistente-administrativo-financeiro-republica-sao-paulo-sp/38516797/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente de BPO Financeiro",
-   "empresa": "SKZ OBERLE SERVICOS LTDA",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "A vaga exige atividades de contas a pagar e receber, faturamento, conciliação bancária, extração de relatórios e atendimento ao cliente. Os pré-requisitos incluem graduação em Administração ou áreas afins, habilidade em Excel, experiência mínima de 2 anos e conhecimento desejável no sistema Omie.",
-   "link": "https://br.indeed.com/viewjob?jk=e44d54ec94bde068&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Financeiro BPO",
-   "empresa": "Confidencial",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "R$ 2.700,00 a R$ 3.500,00",
-   "beneficios": [
-    "Assistência médica",
-    "Assistência odontológica",
-    "Seguro de vida",
-    "Day Off no mês do aniversário",
-    "TotalPass",
-    "Auxílio creche/babá",
-    "Vale-refeição no cartão Swile no valor de R$ 704.00 mês"
-   ],
-   "resumo": "Vaga para Assistente Financeiro BPO com foco em contas a pagar, contas a receber, conciliação bancária, atendimento a múltiplos clientes e manuseio de planilhas com grande volume de dados. Requer experiência prévia em BPO financeiro.",
-   "link": "https://contalents.com.br/vaga/163521-assistente-financeiro-bpo-zona-oeste-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente de Recursos Humanos",
-   "empresa": "GIGROUP",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale Refeição: R$ 31,00/dia",
-    "Vale Alimentação: R$ 174,10/mensal",
-    "Assistência médica",
-    "Vale Transporte"
-   ],
-   "resumo": "Apoio a rotinas administrativas e de RH, controle de ponto e apontamentos, atualização de planilhas e atendimento a clientes e colaboradores. Vaga em modelo híbrido na Zona Oeste de São Paulo.",
-   "link": "https://www.catho.com.br/vagas/assistente-de-recursos-humanos-zona-oestesp/39314153/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Administrativo - Facilities",
-   "empresa": "Vibra Foods",
-   "local_modelo": "Sete Lagoas/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Apoiar nas rotinas de facilities, incluindo preparação para auditorias, organização de traslados, locação de veículos, requisições de compras e notas fiscais no sistema SAP, e controle de materiais. Requer Ensino Médio completo, Pacote Office intermediário e CNH B.",
-   "link": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTMwNTU5NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Financeiro (Hotel)",
-   "empresa": "Hotéis",
-   "local_modelo": "Itu/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Apoiar rotinas de contas a pagar e receber, lançamentos e conciliações bancárias, conferência de notas fiscais, organização de documentos e elaboração de relatórios financeiros.",
-   "link": "https://cacaushow-hoteis.gupy.io/job/eyJqb2JJZCI6MTMwNTc4NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Administrativo (Hotel)",
-   "empresa": "Hotéis",
-   "local_modelo": "Itu/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atuação nas rotinas administrativas da área financeira de hotéis, com foco em contas a receber, conferência de documentos, atualização de planilhas e controle de recebimentos, garantindo a organização e a eficiência dos processos.",
-   "link": "https://cacaushow-hoteis.gupy.io/job/eyJqb2JJZCI6MTMwNTc4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Analista Administrativo (Hotel) | Cacau Park",
-   "empresa": "Parques",
-   "local_modelo": "Itu/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
-   ],
-   "resumo": "Apoio nas rotinas administrativas da área de Rides, controle de documentos, elaboração de planilhas e relatórios, acompanhamento de cronogramas e interface com fornecedores nacionais e internacionais.",
-   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Administrativo (Hotel) | Cacau Park",
-   "empresa": "Parques",
-   "local_modelo": "Itu/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
-   ],
-   "resumo": "Atuar nas rotinas administrativas da área financeira dos hotéis, com foco em contas a receber, controle de documentos, conferência de boletos, atualização de planilhas e acompanhamento de pendências. Requer ensino médio completo, vivência em rotinas administrativas e conhecimentos de Excel.",
-   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-19T20:30-03:00",
-   "cargo": "Assistente Financeiro",
-   "empresa": "Parques",
-   "local_modelo": "Itu/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Pacote de benefícios atrativo divulgado durante o processo seletivo"
-   ],
-   "resumo": "Apoiar rotinas administrativas e financeiras de hotéis, incluindo contas a pagar/receber, conciliação bancária, lançamentos em sistemas e planilhas, controle de despesas e conferência de documentos.",
-   "link": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTc3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Auxiliar de Logística",
-   "empresa": "Irene",
-   "local_modelo": "São Paulo, SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Responsável por auxiliar nas atividades de recebimento, armazenamento, separação e expedição de produtos, além de controle de estoque e carga/descarga de mercadorias.",
-   "link": "https://br.indeed.com/viewjob?jk=0b4afa891774efc1&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Auxiliar de Operações de Logística Júnior",
-   "empresa": "Hosplog Logística",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 1.812,88",
-   "beneficios": [
-    "Insalubridade: R$ 324,20",
-    "VR: R$ 37,80",
-    "VA: R$ 71,50"
-   ],
-   "resumo": "Auxiliar nas operações de logística em ambiente hospitalar (Hospital HSPM), em escala 12x36, com exigência de Ensino Médio completo. Vaga exclusiva para PCD.",
-   "link": "https://br.linkedin.com/jobs/view/auxiliar-de-opera%C3%A7%C3%B5es-de-logistica-junior-%E2%99%BF-vaga-exclusiva-para-pcd-centro-de-s%C3%A3o-paulo-at-grupo-unihealth-4471583418?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Agente de Suporte Técnico",
-   "empresa": "Telehelp",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Atendimento mensal com nutricionista",
-    "Seguro de Vida",
-    "Assistência médica",
-    "Assistência odontológica",
-    "Orientação médica por telefone",
-    "TotalPass",
-    "TotalMind",
-    "Programa de apoio psicológico, jurídico, financeiro e social",
-    "Vale-refeição ou vale-alimentação",
-    "Programa de descontos em farmácias",
-    "Day off no aniversário",
-    "Instalação do serviço Telehelp para familiares"
-   ],
-   "resumo": "A vaga de Assistente de Suporte Técnico envolve atendimento ativo e receptivo a clientes para orientações de manutenção, reparo remoto de programação de equipamentos, suporte a clientes internos e navegação em aplicativo da empresa.",
-   "link": "https://www.infojobs.com.br/vaga-de-agente-atendimento-suporte-tecnico-em-sao-paulo__12235569.aspx?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Analista de Suporte Técnico Júnior",
-   "empresa": "Carreiras Eletromidia",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Assistência médica e odontológica",
-    "Seguro de vida",
-    "Cartão flexível (Refeição/Alimentação)",
-    "Vale Transporte",
-    "PLR anual",
-    "Total Pass",
-    "Day Off no seu aniversário",
-    "Sorteios de ingressos para diversas experiências",
-    "Clube de Descontos Samsung",
-    "Parcerias educacionais",
-    "Convênio +Sesc"
-   ],
-   "resumo": "Monitorar status de terminais, atuar em chamados N1/N2 solucionando falhas de forma remota, coordenar atendimentos presenciais de campo respeitando SLA e operar o CMS para programação de conteúdos.",
-   "link": "https://eletromidia.gupy.io/jobs/12733473?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Técnico de Suporte I Field",
-   "empresa": "TIVIT",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale Refeição ou Alimentação",
-    "Assistência médica e Odontológica",
-    "Convênio Farmácia",
-    "Seguro de Vida",
-    "TIVIT Club",
-    "Programa de aceleração de carreira",
-    "Programa de certificações",
-    "MOBIFLIX"
-   ],
-   "resumo": "Atuação em regime de urgência no Aeroporto de Congonhas com suporte técnico de campo, microinformática, redes, cabeamento, gerenciamento de chamados e atendimento a usuários.",
-   "link": "https://www.catho.com.br/vagas/tecnico-de-suporte-i-field/38740290/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Jovem Aprendiz",
-   "empresa": "Lojas Renner",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atendimento ao cliente, reposição e organização de produtos, auxílio em etiquetas e manutenção dos padrões de merchandising na loja física.",
-   "link": "https://lojasrenner.gupy.io/job/eyJqb2JJZCI6MTMwNTgwNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Auxiliar de Logística - Shopee",
-   "empresa": "RANDSTAD SP",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 2.001 a R$ 3.000 por mês",
-   "beneficios": [
-    "Refeição no local",
-    "fretado ou auxilio mobilidade",
-    "seguro de vida",
-    "telemedicina",
-    "Vale alimentação"
-   ],
-   "resumo": "Vaga temporária para auxiliar de logística na Shopee com foco em receber, movimentar, conferir e expedir produtos, além de preencher planilhas e monitorar indicadores operacionais. Exige ensino fundamental e residência em regiões específicas de São Paulo.",
-   "link": "https://www.catho.com.br/vagas/auxiliar-de-logistica-shopee-inicio-imediato/39745508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Auxiliar de Logística 5x2",
-   "empresa": "RANDSTAD SP",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 2.220,00 por mês",
-   "beneficios": [
-    "Refeitório no Local",
-    "Transporte Fretado",
-    "Telemedicina Dr. Randstad",
-    "Seguro de Vida"
-   ],
-   "resumo": "Responsável pelo controle de entrada e saída de mercadorias, coleta, conferência e separação de produtos, carga e descarga, armazenamento e controle de estoque. Requer ensino fundamental completo e é desejável experiência em logística.",
-   "link": "https://www.catho.com.br/vagas/auxiliar-de-logistica-5x2/39747454/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Analista de Suporte Técnico I | Afirmativa PCD",
-   "empresa": "LWSA (Locaweb)",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Auxílio Creche",
-    "Vale-Refeição iFood Benefícios",
-    "Vale-Transporte",
-    "Assistência Médica SulAmérica",
-    "Assistência Odontológica SulAmérica",
-    "Seguro de Vida MetLife",
-    "Wellhub (Antigo Gympass)",
-    "Zenklub",
-    "Credencial SESC",
-    "Day Off no mês do aniversário",
-    "OnHappy",
-    "Plano de saúde pet Flockr",
-    "Programa de Participação nos Resultados (PPR)"
-   ],
-   "resumo": "Realizar atendimento e suporte técnico (N1) via telefone e chat para clientes de produtos de hospedagem e e-mail, diagnosticando falhas e mantendo foco no atingimento de KPIs de qualidade.",
-   "link": "https://www.glassdoor.com.br/job-listing/jv?jl=1010358259821&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Auxiliar De Logística",
-   "empresa": "WeCanBR",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 2.000 a R$ 2.180 por mês",
-   "beneficios": [
-    "VR de R$ 38,00 por dia trabalhado",
-    "Voucher Uber",
-    "VT ou ajuda de custo de R$ 440,00"
-   ],
-   "resumo": "Vaga temporária de auxiliar de logística para atuar no Parque da Mooca em São Paulo/SP. Atividades incluem rotinas operacionais no horário das 23:00 às 07:41 de terça a sábado, com contrato inicial de 180 dias e chances de efetivação.",
-   "link": "https://www.adzuna.com.br/details/6006957973?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T12:29-03:00",
-   "cargo": "Atendente de Suporte Técnico",
-   "empresa": "Tech mahindra",
-   "local_modelo": "Remoto – Trabalho de casa",
-   "modelo": "remoto",
-   "nivel": "Júnior",
-   "salario": "R$ 2.325,00 por mês",
-   "beneficios": [
-    "Auxílio Home Office R$ 186,00",
-    "Vale Refeição ou Alimentação R$ 301,05",
-    "Gympass Well hub",
-    "Seguro de Vida",
-    "Telemedicina",
-    "Auxílio Creche",
-    "Plataforma de cursos com certificação gratuita",
-    "Plano de Carreira"
-   ],
-   "resumo": "Atendimento e suporte a redes de concessionárias e operações internas, gerenciamento de pedidos e entregas, resolução de solicitações via chamados e controle de SLA.",
-   "link": "https://br.indeed.com/viewjob?jk=163f8f83fce65281&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T20:52-03:00",
-   "cargo": "Auxiliar de operações logísticas",
-   "empresa": "Randstad Brasil",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "R$ 1.880,00",
-   "beneficios": [
-    "Transporte Fretado",
-    "Refeição no Local",
-    "Telemedicina Randstad"
-   ],
-   "resumo": "Vaga para auxiliar nas operações logísticas da SHEIN em Guarulhos. Não exige experiência anterior, requer apenas Ensino Fundamental Completo e contrato inicial temporário.",
-   "link": "https://www.randstad.com.br/vagas/auxiliar-de-operacoes-logisticas-shein-grucumbica_jardim-guarulhos_47637389/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T20:52-03:00",
-   "cargo": "Técnico de Suporte N1",
-   "empresa": "Digisystem",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atuação como ponto único de contato de TI, registro e acompanhamento de chamados, suporte remoto N1, diagnóstico de incidentes, orientação a usuários e reporte de problemas críticos.",
-   "link": "https://br.linkedin.com/jobs/view/t%C3%A9cnico-de-suporte-n1-at-digisystem-it-solutions-4491029508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
-  },
-  {
-   "data": "2026-12-20T20:52-03:00",
-   "cargo": "Recepcionista Jr",
-   "empresa": "Lab Vagas",
-   "local_modelo": "Araraquara/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "R$ 1.289,07",
-   "beneficios": [
-    "Gympass",
-    "Day Off de Aniversário",
-    "Vale Alimentação de R$ 265,00",
-    "Norden Coparticipativo",
-    "Uniodonto"
-   ],
-   "resumo": "Responsável por realizar cadastro de exames laboratoriais, atendimento telefônico, orientação a pacientes, execução de autorizações junto a convênios e entrega de resultados. Requer ensino médio completo, bom relacionamento interpessoal e facilidade com atendimento ao cliente.",
-   "link": "https://laboratoriobuainain.gupy.io/job/eyJqb2JJZCI6MTMwNTgyNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-20T20:52-03:00",
    "cargo": "Estágio Administrativo | Controladoria Jurídica",
@@ -13890,6 +13363,620 @@
    ],
    "resumo": "🎯 No dia a dia você irá:﻿; Acompanhar as demandas, os prazos e as atividades operacionais relacionadas à gestão de grupos de consórcio, por meio do monitoramento de sistemas, controles internos e atualização de informações, visando assegurar o cumprimento dos prazos estabelecidos, a organização das rotinas e a…",
    "link": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjE1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Jovem Aprendiz - Administrativo",
+   "empresa": "Ser Especial",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 810,50 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuação na área administrativa, organização de documentos e planilhas em regime de meio período (8h às 12h), com um dia de curso de capacitação por semana.",
+   "link": "https://app.talentbrand.com.br/jobs/ser-especial-jovem-aprendiz-administrativo-zona-norte-jardim-maristela-sao-paulo-sp-c1a1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo I Vila Nova Star",
+   "empresa": "Rede D´Or",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica (extensivo a dependentes)",
+    "Assistência odontológica (extensivo a dependentes)",
+    "Vale Refeição ou Refeitório no local",
+    "Clube de Parcerias Rede D'Or",
+    "Seguro de vida",
+    "Convênios com empresas parceiras",
+    "Acesso aos treinamentos da Academia Rede D'Or",
+    "Bônus por resultados"
+   ],
+   "resumo": "Responsável por análise de contas particulares de internados, SADT e pronto-socorro, além de análise de dados e vivência com Power BI. Exige Ensino Médio Completo e experiência na função.",
+   "link": "https://saudevagas.com.br/vaga/assistente-administrativo-i-vila-nova-star-rede-d-or-sao-paulo-sp-17106?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo",
+   "empresa": "RH Grandes Talentos",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A vaga é para atuação na Central Administrativa com recepção, suporte direto à diretoria, gestão de agendas, elaboração de planilhas e relatórios em Excel, além de organização de documentos e interfaces internas. Requer Excel intermediário e experiência administrativa.",
+   "link": "https://jobs.quickin.io/rhgrandestalentos/jobs/69e97ab8a211270013f3026e?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo Remoto",
+   "empresa": "SUPERMERCADO CURITIBA",
+   "local_modelo": "Qualquer lugar – Remoto",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "R$ 2.500 – R$ 3.200",
+   "beneficios": [
+    "Ajuda de custo para internet",
+    "Kit de equipamentos (notebook e celular)",
+    "Oportunidade de efetivação e crescimento"
+   ],
+   "resumo": "Apoio nas rotinas administrativas diárias, controle de planilhas e relatórios, suporte a demandas internas e organização de fluxos de trabalho em formato 100% remoto.",
+   "link": "https://bebee.com/br/jobs/assistente-administrativo-remoto-home-office-atencao-enviar-cv-para-e-mail-na-descricao-da-vaga-supe--techmap_br_55048232902?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Administrativo",
+   "empresa": "Sampali",
+   "local_modelo": "Remoto – Home Office",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde e odontológico 100% pagos",
+    "Vale-Refeição diário",
+    "Bônus por produtividade",
+    "Day off de aniversário",
+    "Parceria com wellhub/gympass",
+    "Descontos educacionais"
+   ],
+   "resumo": "Responsável por cadastro de clientes e informações em sistemas internos, conferência de documentos, atendimento ao cliente via WhatsApp, e-mail e telefone, acompanhamento de pendências e atualização de planilhas de controle.",
+   "link": "https://www.bne.com.br/vaga-de-emprego-na-area-administrativo-em-niteroi-rj/auxiliar-administrativo/5766286?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo - Corretora de Seguros",
+   "empresa": "Unicred BR",
+   "local_modelo": "Belo Horizonte/MG – Remoto",
+   "modelo": "remoto",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Alimentação/Refeição",
+    "Seguro de Vida",
+    "Participação nos Resultados (PPR)",
+    "Plano de Saúde da Unimed Coparticipativo",
+    "Plano Odontológico",
+    "Previdência Privada"
+   ],
+   "resumo": "A vaga exige realização de cotações, transmissão de propostas, gestão de cooperados, emissão de documentos e atendimento a demandas operacionais de seguros. Os principais requisitos incluem Excel intermediário e experiência com atendimento ao público.",
+   "link": "https://eunobanco.com.br/vaga/assistente-administrativo-corretora-de-seguros-belo-horizontemg-unicred-br-4983?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Administrativo | SSMA",
+   "empresa": "Rede D'Or",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica (extensivo a dependentes)",
+    "Assistência odontológica (extensivo a dependentes)",
+    "Refeitório no local",
+    "Clube de Parcerias Rede D'Or",
+    "Seguro de vida",
+    "Convênios com empresas parceiras",
+    "Academia Rede D'Or",
+    "Bônus por resultados"
+   ],
+   "resumo": "Executar atividades administrativas de apoio à área de Saúde, Segurança e Meio Ambiente (SSMA), envolvendo controle de documentos, atualização de planilhas e indicadores, cotações, suporte a compras, notas fiscais, gestão da Brigada de Incêndio e organização de treinamentos e campanhas preventivas.",
+   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwODEzMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "GRUPO M.CASSAB",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 2.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Acompanhar atividades diárias, auxiliar em eventos e promoções, participar de treinamentos, contribuir com atendimento ao cliente e realizar tarefas administrativas de suporte. Requer pacote Office, boa comunicação e organização.",
+   "link": "https://www.catho.com.br/vagas/jovem-aprendiz-spicy-gabriel-monteiro-da-silva/39864880?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Recepcionista - GWM Ribeirão Preto",
+   "empresa": "Grupo Germânica",
+   "local_modelo": "Ribeirão Preto/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde e Plano Odontológico",
+    "Vale Transporte",
+    "Alimentação no local",
+    "Seguro de vida em grupo",
+    "Wellhub",
+    "Trilha de Treinamentos pela montadora"
+   ],
+   "resumo": "Atuação na recepção de concessionária automotiva, sendo o primeiro ponto de contato com clientes, fornecedores e visitantes. Responsável pelo atendimento telefônico e presencial, direcionamento para áreas de vendas e pós-vendas, apoio em agendamentos e controle de fluxo de visitantes.",
+   "link": "https://germanica.gupy.io/job/eyJqb2JJZCI6MTMwNjg4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo",
+   "empresa": "Emergent Cold LatAm",
+   "local_modelo": "Nova Santa Rita/RS – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Refeição",
+    "Vale Alimentação",
+    "Assistência Médica",
+    "Assistência Odontológica",
+    "Convênio com Farmácia",
+    "Transporte",
+    "Seguro de Vida",
+    "Telemedicina Fleury",
+    "Universidade Corporativa"
+   ],
+   "resumo": "Realizar suporte administrativo geral, incluindo controle de entrada e saída de documentos, atendimento a fornecedores e colaboradores, elaboração de relatórios e planilhas, com exigência de ensino médio completo e conhecimento intermediário no pacote Office.",
+   "link": "https://emergentcoldlatam.gupy.io/job/eyJqb2JJZCI6MTMwNjMzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Estagiário Nível Superior - Jurídico",
+   "empresa": "Energisa Estágio",
+   "local_modelo": "Porto Velho/RO – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Desenvolvimento de Carreira",
+    "Mentoria",
+    "Participação em projetos",
+    "Visão sistêmica do negócio",
+    "Bolsa auxílio compatível com o mercado",
+    "Vale transporte",
+    "Seguro de Vida"
+   ],
+   "resumo": "Vaga de estágio presencial para estudantes de Direito a partir do 4º semestre. Responsável por elaborar planilhas em Excel para gestão de processos judiciais, classificação de DDDs, encerramento de processos no WebSijur e controle de subsídios.",
+   "link": "https://estagioenergisa.gupy.io/job/eyJqb2JJZCI6MTMwODExOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Logístico",
+   "empresa": "Grupo J.Sleiman",
+   "local_modelo": "Fortaleza/CE – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde",
+    "Plano odontológico",
+    "Refeição na empresa",
+    "Vale transporte",
+    "Kit Natalino",
+    "Kit Bebê",
+    "Total Pass",
+    "Cesta básica",
+    "Seguro de Acidentes Pessoais",
+    "Seguro de Vida",
+    "Programa de Qualidade de Vida",
+    "Convênio com Instituições de Ensino"
+   ],
+   "resumo": "Responsável por realizar o abastecimento de mercadorias, organização e limpeza do ambiente de trabalho, além de atividades de endereçamento de produtos na área de logística. Exige Ensino Médio completo e disponibilidade para trabalho presencial.",
+   "link": "https://dag.gupy.io/job/eyJqb2JJZCI6MTMwODExNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Atendimento ao cliente- Recepção CDI",
+   "empresa": "Unimed Maceió",
+   "local_modelo": "Maceió/AL – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Plano de saúde e odontológico",
+    "Totalpass",
+    "Programa equilíbrio",
+    "Ações de endomarketing",
+    "Day off no aniversário",
+    "Vale alimentação",
+    "Auxílio creche",
+    "Vale transporte reduzido",
+    "Seguro de vida",
+    "Incentivo à educação",
+    "Treinamentos técnicos e comportamentais",
+    "Clube de vantagens"
+   ],
+   "resumo": "Realizar atendimento a beneficiários presencialmente ou por ligação, cadastro e autorização de exames, acompanhamento da jornada do paciente e rotinas administrativas de suporte ao setor de diagnóstico por imagem.",
+   "link": "https://unimedmaceio.gupy.io/job/eyJqb2JJZCI6MTI5NjUzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Recepcionista",
+   "empresa": "QCA",
+   "local_modelo": "Recife/PE – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Responsável por recepcionar clientes e visitantes, realizar atendimento telefônico e eletrônico, organizar reuniões, controlar documentos e prestar suporte às rotinas administrativas do escritório. Requer ensino médio completo, experiência com atendimento e rotinas administrativas, além de conhecimento no Pacote Office.",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwODA5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo Financeiro I",
+   "empresa": "CRIS BARROS",
+   "local_modelo": "Belo Horizonte/MG – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuar em atividades administrativas e financeiras, gerenciar caixa, conferências diárias, controle de estoque e mercadorias, suporte a processos de vendas e organização de documentos.",
+   "link": "https://crisbarros.gupy.io/job/eyJqb2JJZCI6MTMwODA3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Analista de Governança de Dados Jr",
+   "empresa": "Rumo Logística",
+   "local_modelo": "Indaiatuba/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Alimentação",
+    "Vale Refeição",
+    "Vale Transporte",
+    "Programa de Participação nos Resultados (PPR)",
+    "Bônus de Segurança Ferroviária",
+    "Previdência Privada",
+    "Cooperativa de Crédito",
+    "Empréstimo Consignado",
+    "Wellhub",
+    "Plano de Saúde",
+    "Plano Odontológica",
+    "Instrumentação Cirúrgica",
+    "Auxílio Farmácia",
+    "Seguro de Vida",
+    "Auxílio Funeral",
+    "Programa Assistencial da gestação até o pós-parto",
+    "Licença Parental Estendida",
+    "Material Escolar",
+    "Auxílio Creche",
+    "Brinquedo de Natal",
+    "Kit de Natal",
+    "Programa de Assistência Psicológica, Jurídica e Financeira",
+    "Clube de Vantagens e Descontos",
+    "Universidade Corporativa"
+   ],
+   "resumo": "Administrar plataforma de catálogo de dados, mapear linhagem, apoiar gestão de acessos e políticas de segurança, além de monitorar regras de qualidade de dados e elaborar relatórios gerenciais.",
+   "link": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwODA2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Estágio em T.I",
+   "empresa": "Unimed Araruama",
+   "local_modelo": "Araruama/RJ – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bolsa Auxílio",
+    "VT"
+   ],
+   "resumo": "Atuação em suporte técnico a usuários, manutenção de hardware e software, auxílio em banco de dados e testes de sistemas. Requer ensino superior em andamento em cursos de T.I. e conhecimentos básicos do Pacote Office.",
+   "link": "https://unimed-araruama.gupy.io/job/eyJqb2JJZCI6OTYzNTc3NCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Recepcionista",
+   "empresa": "São Lucas Hospital",
+   "local_modelo": "Ribeirão Preto/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-alimentação ou refeição",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Vale Transporte",
+    "Auxílio-creche",
+    "Seguro de vida",
+    "Empréstimo consignado",
+    "Programa Bem me Care",
+    "Wellhub (Gympass)",
+    "PPR – Programa de Participação nos Resultados"
+   ],
+   "resumo": "A vaga de Recepcionista exige atendimento ao público, direcionamento de pacientes, preenchimento de guias, autorização de exames e suporte administrativo no hospital, com exigência de Ensino Médio completo e disponibilidade para escala 12x36.",
+   "link": "https://saolucashospital.gupy.io/job/eyJqb2JJZCI6MTMwNDk3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Estagiário(a) Medicina Veterinária",
+   "empresa": "Special Dog Company",
+   "local_modelo": "Santa Cruz do Rio Pardo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Ticket alimentação de R$626,00",
+    "Estacionamento gratuito",
+    "Refeição gratuita no restaurante da empresa",
+    "Treinamentos internos"
+   ],
+   "resumo": "Vaga de estágio obrigatório e não remunerado para estudantes do 9º ou 10º semestre de Medicina Veterinária. O estagiário atuará no desenvolvimento de produtos, tabulação de laudos, apresentações técnicas e acompanhamento de testes industriais e do Centro de Pesquisas.",
+   "link": "https://specialdogcompany.gupy.io/job/eyJqb2JJZCI6MTMwODA2NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Administrativo",
+   "empresa": "Microset Tecnologia",
+   "local_modelo": "Ribeirão Preto/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Convênio Médico - Unimed",
+    "Convênio Odontológico - Uniodonto",
+    "Vale Transporte",
+    "Seguro de Vida"
+   ],
+   "resumo": "Atuação em processos de integração de colaboradores próprios e terceiros, validação de documentação de SST, controle de prazos e planilhas, além de suporte administrativo ao departamento de projetos e equipes técnicas.",
+   "link": "https://vagasmicroset.gupy.io/job/eyJqb2JJZCI6MTMwODAzNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Recepcionista",
+   "empresa": "Rede D'Or",
+   "local_modelo": "Rio de Janeiro/RJ – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica (extensivo a dependentes)",
+    "Assistência odontológica (extensivo a dependentes)",
+    "Refeitório no local",
+    "Clube de Parcerias Rede D'Or",
+    "Seguro de vida",
+    "Convênios com empresas parceiras",
+    "Treinamentos da Academia Rede D'Or",
+    "Bônus por resultados"
+   ],
+   "resumo": "Atuar no atendimento ao público como primeiro ponto de contato com pacientes e visitantes, realizar cadastros em sistema, controlar acessos, emitir crachás e direcionar fluxos. Requer ensino médio completo e experiência prévia com atendimento ao público em modelo presencial.",
+   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwODA2NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Recepcionista - Hospitalar",
+   "empresa": "São Lucas Hospital",
+   "local_modelo": "Ribeirão Preto/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-alimentação ou refeição",
+    "Assistência médica",
+    "Assistência odontológica",
+    "Vale Transporte",
+    "Auxílio-creche",
+    "Seguro de vida",
+    "Empréstimo consignado",
+    "Programa Bem me Care",
+    "Wellhub (Gympass)",
+    "PPR"
+   ],
+   "resumo": "Atendimento a clientes internos e externos, controle de acesso e identificação de pacientes no hospital. Requer Ensino Médio completo, disponibilidade para escala 12x36 (07:00 às 19:00), boa comunicação e facilidade com rotinas administrativas.",
+   "link": "https://saolucashospital.gupy.io/job/eyJqb2JJZCI6MTMwMzY5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "Grupo Ignição Digital",
+   "local_modelo": "Brasília/DF – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 761,55",
+   "beneficios": [
+    "Plano de saúde e odontológico integrais",
+    "Vale transporte",
+    "Day off no mês do seu aniversário",
+    "Auxílio creche para crianças de até 6 anos de idade",
+    "Verba anual para treinamentos",
+    "Convênio com SESC",
+    "IGDcard para resgate de lanchinhos na nossa snack machine"
+   ],
+   "resumo": "Vaga de Jovem Aprendiz para atuação presencial em Brasília/DF, com carga horária de 20h semanais. As atividades envolvem suporte em atendimento a clientes, rotinas administrativas e preenchimento de planilhas de controle.",
+   "link": "https://ignicaodigital.gupy.io/job/eyJqb2JJZCI6MTMwODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Analista Administrativo de Vendas Sr I",
+   "empresa": "Elgin",
+   "local_modelo": "Diadema/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Sênior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência médica completa",
+    "Assistência odontológica (opcional)",
+    "Refeitório na empresa",
+    "Wellhub (antigo Gympass)",
+    "Descontos exclusivos em produtos Elgin",
+    "Seguro de vida"
+   ],
+   "resumo": "Responsável pela gestão de processos de backoffice, acompanhamento de pedidos de venda e faturamento, análise de indicadores (KPIs), suporte entre as áreas comercial, fiscal, financeira e logística. Requer graduação completa em Administração, Excel Avançado e conhecimento obrigatório em ERP TOTVS/Protheus.",
+   "link": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo (Compras)",
+   "empresa": "Cresol Oficial",
+   "local_modelo": "Guarapuava/PR – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Adicional por Tempo de Serviço",
+    "Auxílio Pós-Graduação",
+    "Descontos Educacionais",
+    "Universidade Corporativa Cresol",
+    "Day Off de Aniversário",
+    "Bônus Papai e Mamãe",
+    "Kit do Bebê",
+    "Auxílio Casamento",
+    "Auxílio Natal",
+    "Plano de Saúde",
+    "Plano Odontológico",
+    "Incentivo à Atividade Física",
+    "Ginástica Laboral",
+    "Incentivo à Doação de Sangue",
+    "Cresol Acolhe",
+    "Seguro de Vida",
+    "Cresol Longevidade",
+    "Previdência Privada",
+    "Prêmio de Reconhecimento",
+    "PPR (Programa de Participação nos Resultados)",
+    "Vale Alimentação e/ou Refeição",
+    "Auxílio Creche",
+    "Auxílio Material Escolar",
+    "Vale Transporte",
+    "Férias Flexíveis",
+    "Licença Pet",
+    "Licença Maternidade Estendida",
+    "Licença Paternidade Estendida",
+    "Auxílio acolhimento especial",
+    "Ausência Justificada",
+    "Auxílio Falecimento",
+    "Auxílio Funeral",
+    "Licença Luto",
+    "Uniforme"
+   ],
+   "resumo": "Apoiar os processos de compras de bens e contratação de serviços, gerenciar o cadastro e homologação de fornecedores, cuidar da logística de recebimento e envio, além de realizar controles administrativos relacionados ao impacto tributário e geração de informações gerenciais.",
+   "link": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNTI4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Administrativo(a) | Ribeirão Preto/SP",
+   "empresa": "Rh.Vet",
+   "local_modelo": "Ribeirão Preto/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-alimentação",
+    "Seguro de vida",
+    "Gympass/Wellhub",
+    "Day off no aniversário"
+   ],
+   "resumo": "Realizar a auditoria de contas e faturas, garantindo que todos os processos estejam corretos; Verificar e assegurar que os procedimentos clínicos e administrativos estejam sendo seguidos corretamente; Identificar e reportar riscos operacionais e financeiros que possam impactar a qualidade dos serviços",
+   "link": "https://rhvet.gupy.io/job/eyJqb2JJZCI6MTMwNzk1MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo / Recepção",
+   "empresa": "MICROMEDICAL IMPLANTES DO BRASIL LTDA",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "A empresa busca uma pessoa para atuar como Assistente Administrativo / Recepção, contribuindo para a organização das rotinas administrativas, atendimento aos visitantes e suporte às demandas corporativas, garantindo um ambiente organizado e um atendimento acolhedor e profissional. Responsabilidades",
+   "link": "https://br.indeed.com/viewjob?jk=55c0adda15d745f4&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo JR | Agua Branca | SP",
+   "empresa": "Grupo Protege",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "O que o profissional realizará: Controles, conferência e análise de documentação em geral; Análise, conferência e integração de notas fiscais; Interação com o sistema de folha de pagamento para demandas de informações extraídas e geradas do sistema. Cadastro de informações no sistema.",
+   "link": "https://www.glassdoor.com.br/job-listing/jv?jl=1010308420984&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Auxiliar Administrativo - Clínica Odontológica (Parelheiros)",
+   "empresa": "Clínica Landim Odontologia",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Plano odontológico"
+   ],
+   "resumo": "Clínica Landim Odontologia (Somente aceitando CVs de pessoas que residam na zona sul de São Paulo próxima a região da Clínica). Av. Professor Hermógenes de Freitas Leitão Filho, 67 - Parelheiros, São Paulo - SP,",
+   "link": "https://www.jobijoba.com.br/oferta/97/bc60e1ef5b0dd60735dc395acde507c8?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "Assistente Administrativo operacional - Perus",
+   "empresa": "Confidencial",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Consultoria contrata Assistente Administrativo, para atuar com suporte ao DP e ao recrutamento. Atuará no ramo logístico, entrega de EPIs, realizando a ponte entre os colaboradores e o RH da Consultoria, tirando dúvidas referente a marcação de ponto, atestados, pagamentos, Recrutamento e Seleção de candidatos para…",
+   "link": "https://www.empregos.com.br/vaga/12117963/assistente-administrativo-operacional-perus-em-sao-paulo-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-29T00:20-03:00",
+   "cargo": "2026-174 Assistente Administrativo (Facilities & Pagamentos)",
+   "empresa": "ATECH – NEGÓCIOS EM TECNOLOGIAS S/A",
+   "local_modelo": "Brasil",
+   "modelo": "nao_informado",
+   "nivel": "Não informado",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale-transporte",
+    "Vale-refeição",
+    "Vale-alimentação",
+    "Plano de saúde",
+    "Seguro de vida",
+    "PLR",
+    "Gympass/Wellhub",
+    "Auxílio-creche",
+    "Day off no aniversário"
+   ],
+   "resumo": "Efetuar a abertura e o acompanhamento de FRS (solicitações de pagamento), garantindo cumprimento de prazos e procedimentos internos. Apoiar o planejamento e a organização de eventos corporativos, cuidando de alinhamentos e requisitos operacionais.",
+   "link": "https://br.linkedin.com/jobs/view/2026-174-assistente-administrativo-facilities-pagamentos-at-atech-%E2%80%93-neg%C3%B3cios-em-tecnologias-s-a-4504058660?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
