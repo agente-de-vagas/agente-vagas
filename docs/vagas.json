@@ -1,147 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-31T14:34-03:00",
+ "atualizado_em": "2026-12-31T22:40-03:00",
  "vagas": [
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Analista de Suporte Técnico N2 | Timbó",
-   "empresa": "Unifique Telecomunicações",
-   "local_modelo": "Timbó/SC – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atender clientes através dos canais de comunicação; Gerar e informar nº de protocolo de atendimento ao cliente; Identificar e buscar resolução da demanda; Fazer testes básicos com os clientes para diagnóstico de problemas; Buscar ajuda de Analistas Nível 3 quando precisar",
-   "link": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTMwNTYyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Assistente Administrativo(a) -TIMS - Serra/ES",
-   "empresa": "Fortbras",
-   "local_modelo": "Serra/ES – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Executar rotinas administrativas e financeiras. Realizar cadastros e atualizações de clientes e fornecedores. Controlar e organizar documentos, contratos e relatórios. Elaborar planilhas e relatórios de controle. Atendimento a clientes internos; Outras rotinas pertinentes ao cargo",
-   "link": "https://fortbras.gupy.io/job/eyJqb2JJZCI6MTI5Njc1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Ensino Médio - Secretaria Clinica Psicologia",
-   "empresa": "Unifeob",
-   "local_modelo": "São João da Boa Vista/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Queremos que você realize atividades que lhe proporcionem aprendizado, apoiem o seu desenvolvimento profissional e que sejam compatíveis com o seu curso superior, apoiando nas seguintes atividades: Realizar o agendamento de consultas; Organizar prontuários de atendimento; Organizar materiais psicológicos.",
-   "link": "https://unifeob.gupy.io/job/eyJqb2JJZCI6MTMwNjgxMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Jovem Aprendiz - Campo Magro",
-   "empresa": "Impulso Educação",
-   "local_modelo": "Campo Magro - Pr/PR – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte"
-   ],
-   "resumo": "Prestar suporte ao setor administrativo das unidades escolares, com a organização de documentos físicos e digitais, preenchimento de planilhas, dentre outras atividades.",
-   "link": "https://impulso-educacao.gupy.io/job/eyJqb2JJZCI6MTMwNjgxMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Auxiliar Administrativo - Manaus",
-   "empresa": "ÓTICA MABE",
-   "local_modelo": "Manaus/AM – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano odontológico"
-   ],
-   "resumo": "Realizar atividades administrativas e dar suporte às rotinas dos setores da empresa; Organizar, conferir e arquivar documentos físicos e digitais; Realizar lançamentos e conferências de informações administrativas; Auxiliar no controle de documentos, notas fiscais e processos internos",
-   "link": "https://oticamabe.gupy.io/job/eyJqb2JJZCI6MTMwNjc5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio em Consultoria de Incentivos Fiscais | Lei do Bem",
-   "empresa": "Galapos",
-   "local_modelo": "Porto Alegre/RS – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Gympass/Wellhub",
-    "Day off no aniversário"
-   ],
-   "resumo": "Oferecer suporte ao time na elaboração de cálculos relacionados aos incentivos fiscais; Organizar e manter atualizados os arquivos quantitativos na rede (Drive); Preparar e formatar arquivos e documentos em diferentes formatos",
-   "link": "https://galapos.gupy.io/job/eyJqb2JJZCI6MTMwNjYwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio em Direito - Fortaleza/CE",
-   "empresa": "Sicredi",
-   "local_modelo": "Fortaleza/CE – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Apoiar as rotinas administrativas e operacionais da área Jurídica; Auxiliar na organização, análise preliminar e controle de documentos jurídicos; Apoiar o acompanhamento de processos judiciais e administrativos, mantendo controles e informações atualizados",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNjc4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Pessoa Auxiliar Administrativo Jurídico (Vaga exclusiva para PcD)",
-   "empresa": "Cury Construtora",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "PLR",
-    "TotalPass"
-   ],
-   "resumo": "Lançamento e acompanhamento de pagamentos; organização de comprovantes; Cadastro e atualização de processos; Busca de documentos, informações e subsídios para apoiar as advogadas; Acompanhamento de pendências e alçadas de aprovação; Organização de documentos e controles administrativos",
-   "link": "https://cury.gupy.io/job/eyJqb2JJZCI6MTMwNjc4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Tijuca Saens Pena",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc5NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-22T21:49-03:00",
    "cargo": "Jovem Aprendiz (Produção) | Alhandra-PB",
@@ -14013,6 +13873,173 @@
    ],
    "resumo": "-> SÓ SE CANDIDATAR DE ACEITAR ATUAR DAS 13H40 AS 22H <- Empresa: ANJUN ENFOK CONTRATA AUXILIAR DE LOGÍSTICA, ETIQUETAGEM, SACAS, CARGA & DESCARGA, CONFERENCIA, SEPRAÇÃO EM PERUS (ANJUN) SE CANDIDATAR APENAS QUEM AINDA NÂO PARTICIPOU TEMPORÁRIO PARA EFETIVAÇÂO VAGAS MASCULINAS E FEMININAS VAGA TEMPORÁRIA PARA…",
    "link": "https://www.empregos.com.br/vaga/12118140/auxiliar-logistico-perus-13h40-as-22h-com-fretado-em-sao-paulo-sp?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Técnico de Suporte I",
+   "empresa": "TIVIT",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento e suporte presencial a usuários finais no Aeroporto de Congonhas, gestão de chamados via ITSM, controle de inventário de equipamentos e manutenção de hardware e software.",
+   "link": "https://br.indeed.com/viewjob?jk=d8cb06345006b732&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Analista Técnico de Suporte Field Jr. – Matriz Campo Belo (SP)",
+   "empresa": "FindUP",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.233,61",
+   "beneficios": [
+    "Vale Refeição/Alimentação: Benefício flexível no cartão Caju, no valor de R$858 mensais",
+    "Plano de Saúde: Amil",
+    "Plano Odontológico: Amil",
+    "Vale Transporte",
+    "Auxílio Creche",
+    "WellHub (Gympass)",
+    "Sesc São Paulo",
+    "Parceria com o Veneza Water Park em Recife",
+    "Parceria educacionais: com Alura, Cesar School e Open English"
+   ],
+   "resumo": "A vaga exige suporte técnico presencial N1 e N2, manutenção de hardware e software, redes corporativas e atendimento em campo na região de Campo Belo em São Paulo, exigindo formação ou graduação na área de TI.",
+   "link": "https://br.linkedin.com/jobs/view/analista-t%C3%A9cnico-de-suporte-field-jr-%E2%80%93-matriz-campo-belo-sp-at-findup-technology-4480265214?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Técnico de Suporte de TI (PCD)",
+   "empresa": "TECNOCOMP",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento técnico presencial relacionado a hardware, software e redes, manutenção preventiva e corretiva em estações de trabalho e suporte a usuários locais. Requer experiência prévia em suporte técnico de TI e disponibilidade para trabalho presencial e residente.",
+   "link": "https://www.catho.com.br/vagas/tecnico-de-suporte-de-ti-pcd/39138577/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "JOVEM APRENDIZ - ADMINISTRATIVO",
+   "empresa": "VERO",
+   "local_modelo": "Barueri/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Vale Transporte",
+    "Day Off (Um dia de folga no mês do seu aniversário)",
+    "Universidade Corporativa"
+   ],
+   "resumo": "Atividades administrativas como cadastro de colaboradores e clientes, acompanhamento de envios de chip e chamados. Exige conhecimento no Pacote Office e modalidade presencial.",
+   "link": "https://vero.gupy.io/job/eyJqb2JJZCI6MTMwOTA5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Data Consultant - Real-Time CDP",
+   "empresa": "GUT São Paulo",
+   "local_modelo": "Qualquer lugar – Remoto",
+   "modelo": "remoto",
+   "nivel": "Sênior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atuar como consultor de dados com foco em Adobe Real-Time CDP, conectando necessidades de negócios a soluções baseadas em dados. Requer pelo menos 3 anos de experiência em consultoria de dados, conhecimento prático obrigatório em Adobe Real-Time CDP e inglês intermediário.",
+   "link": "https://br.linkedin.com/jobs/view/data-consultant-real-time-cdp-at-gut-s%C3%A3o-paulo-4505758220?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Técnico(A) De Suporte Residente I",
+   "empresa": "Cuprh",
+   "local_modelo": "Bela Vista, São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.167,94 por mês",
+   "beneficios": [
+    "Vale-refeição",
+    "Vale-transporte",
+    "Participação nos Resultados (PLR)",
+    "Assistência médica e odontológica para colaboradores e dependentes",
+    "Telemedicina sem coparticipação",
+    "Programas de saúde mental e alimentação saudável",
+    "Wellhub",
+    "Day Off de aniversário",
+    "Universidade corporativa",
+    "Parcerias educacionais",
+    "Programa de Indicações"
+   ],
+   "resumo": "Vaga presencial na Bela Vista (SP) para suporte técnico, manutenção preventiva e corretiva de hardware, impressoras e computadores, atendimento a chamados e suporte aos usuários. Exige curso técnico completo de 340h em TI/Eletrônica ou superior na área, além de CNH B ativa.",
+   "link": "https://www.adzuna.com.br/details/6025824295?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Suporte TI Junior WMS",
+   "empresa": "REFRIO",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.786,44 + R$324,00 de insalubridade",
+   "beneficios": [
+    "Refeição no local",
+    "VT ou auxílio combustível no valor de R$300,00 (mensal)",
+    "Seguro de vida",
+    "Cesta básica",
+    "Convênio médico",
+    "Convênio odontológico",
+    "Wellhub",
+    "SESC"
+   ],
+   "resumo": "Prestar suporte técnico N1 aos usuários da operação logística, atendendo chamados relacionados ao WMS, impressoras térmicas e coletores de dados. Exige ensino superior em andamento na área de TI, Excel intermediário e disponibilidade para atuar no 3º turno.",
+   "link": "https://www.catho.com.br/vagas/suporte-ti-junior-wms/39890938?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Analista de Dados Jr",
+   "empresa": "GNX GROUP",
+   "local_modelo": "São Paulo/SP – Não informado",
+   "modelo": "nao_informado",
+   "nivel": "Júnior",
+   "salario": "R$ 4,5 mil por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Desenvolver e manter dashboards, criar relatórios gerenciais, acompanhar KPIs e realizar análises de dados. Exige ensino superior em áreas correlatas, BI (Power BI/Tableau), Excel intermediário e SQL.",
+   "link": "https://www.infojobs.com.br/vaga-de-sao-paulosp-analista-dados-jr-em-sao-paulo__12339639.aspx?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2026-12-31T22:40-03:00",
+   "cargo": "Técnico Suporte",
+   "empresa": "Einstein Hospital Israelita",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Programa Cuidar",
+    "Clínicas Einstein",
+    "Telemedicina",
+    "Convênio Farmácia",
+    "Convênio Médico",
+    "Assistência Odontológica",
+    "Gympass",
+    "Seguro de Vida",
+    "Auxílio Creche",
+    "Previdência Privada",
+    "Vale Alimentação",
+    "Vale Refeição ou Refeitório no local",
+    "Vale Transporte",
+    "Fretado",
+    "Estacionamento"
+   ],
+   "resumo": "O profissional será responsável por oferecer suporte ao Call Center e infraestrutura, monitorando filas, realizando instalação e configuração de computadores e telefonia, além de prestar atendimento local e remoto aos usuários.",
+   "link": "https://br.linkedin.com/jobs/view/oportunidades-de-carreira-t%C3%A9cnico-suporte-suporte-t%C3%A9cnico-morumbi-1319977-at-einstein-hospital-israelita-4506519502?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
