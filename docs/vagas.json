@@ -1,87 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2026-12-31T22:40-03:00",
+ "atualizado_em": "2027-01-01T14:42-03:00",
  "vagas": [
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Jovem Aprendiz (Produção) | Alhandra-PB",
-   "empresa": "Indústrias Rocha",
-   "local_modelo": "Alhandra/PB – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte"
-   ],
-   "resumo": "O que você vai fazer: Acompanhar e auxiliar as equipes de produção e manutenção; Auxiliar nas atividades de produção, montagem, embalagem e etiquetagem de produtos; Auxiliar no controle de qualidade dos produtos e serviços; Manter a área de produção limpa e organizada",
-   "link": "https://industriasrocha.gupy.io/job/eyJqb2JJZCI6MTMwNjQ4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Sepetiba",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc5MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "ASSISTENTE ADMINISTRATIVO - REGIÃO BUTANTÃ",
-   "empresa": "Rede Assistencial da Supervisão Técnica de Saúde Butantã - SPDM Afiliadas",
-   "local_modelo": "São Paulo/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Não informados"
-   ],
-   "resumo": "Atender ligações telefônicas destinadas à área, identificando o assunto, filtrando a demanda e encaminhando a chamada ao profissional responsável ou registrando recado quando necessário, para assegurar a comunicação adequada e tempestiva entre usuários, áreas internas e contatos externos.",
-   "link": "https://rastsbutanta.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Jovem Aprendiz | Tecon Santa Clara",
-   "empresa": "Wilson Sons",
-   "local_modelo": "Triunfo/RS – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Seguro de vida"
-   ],
-   "resumo": "Você será responsável por: Conferência de cargas; Estufagem de container; Inserção de dados no sistema.",
-   "link": "https://wilsonsons.gupy.io/job/eyJqb2JJZCI6MTMwMzcwMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio em Marketing - São Paulo",
-   "empresa": "Vigor Alimentos",
-   "local_modelo": "São Paulo/SP – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida",
-    "Gympass/Wellhub",
-    "Home office"
-   ],
-   "resumo": "Nesta posição, você terá a oportunidade de acompanhar de perto a rotina da categoria, apoiando o time em análises de mercado, campanhas, projetos e ações de comunicação, além de se relacionar com diferentes áreas, agências e parceiros. Apoio na coleta e organização de dados de mercado",
-   "link": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-22T21:49-03:00",
    "cargo": "Estágio Pedagógico - Santa Cruz",
@@ -14040,6 +13960,84 @@
    ],
    "resumo": "O profissional será responsável por oferecer suporte ao Call Center e infraestrutura, monitorando filas, realizando instalação e configuração de computadores e telefonia, além de prestar atendimento local e remoto aos usuários.",
    "link": "https://br.linkedin.com/jobs/view/oportunidades-de-carreira-t%C3%A9cnico-suporte-suporte-t%C3%A9cnico-morumbi-1319977-at-einstein-hospital-israelita-4506519502?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T14:42-03:00",
+   "cargo": "Estágio em Atendimento Comercial",
+   "empresa": "abler Vagas",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 1 mil por mês",
+   "beneficios": [
+    "Seguro de Vida",
+    "Ajuda de custo de R$ 200,00",
+    "Vale transporte"
+   ],
+   "resumo": "Vaga de estágio focada em atendimento comercial, suporte ao cliente, controle e movimentação de mercadorias, conferência e suporte administrativo em ponto de coleta. Exige ensino médio completo e não estar cursando ensino superior.",
+   "link": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-atendimento-comercial-at-abler-vagas-4465886288?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T14:42-03:00",
+   "cargo": "Estágio Operação Seletiva",
+   "empresa": "Grupo Solví",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Competitivo",
+   "beneficios": [
+    "Vale-refeição",
+    "Vale-transporte",
+    "Assistência odontológica",
+    "Totalpass",
+    "Programa de vantagens (parcerias)"
+   ],
+   "resumo": "Apoio nas rotinas de operação seletiva, controle de indicadores operacionais, elaboração de planilhas e relatórios, e suporte administrativo. Requer estar cursando Engenharia Civil ou Engenharia de Produção no penúltimo ou último ano.",
+   "link": "https://programaestagiosolvi.gupy.io/jobs/12842797?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T14:42-03:00",
+   "cargo": "Estágio Comercial",
+   "empresa": "Unicred BR",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Bolsa",
+    "Vale refeição",
+    "Auxílio transporte"
+   ],
+   "resumo": "Vaga de estágio para atendimento a cooperados, rotinas administrativas e apoio comercial na agência Pátio Paulista em São Paulo.",
+   "link": "https://eunobanco.com.br/vaga/estagio-comercial-agencia-patio-paulista-unicred-br-sao-paulo-sp-16024?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T14:42-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "G4S",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Oportunidade de primeira experiência profissional para Jovem Aprendiz em São Paulo/SP. Mutirão de emprego presencial na Rua Rui Barbosa, 191 - Bela Vista.",
+   "link": "https://www.adzuna.com.br/details/5858356822?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T14:42-03:00",
+   "cargo": "Jovem Aprendiz",
+   "empresa": "Camicado",
+   "local_modelo": "Brasília/DF – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento ao cliente, reposição e organização de produtos e vitrines em loja física.",
+   "link": "https://camicadocarreiras.gupy.io/job/eyJqb2JJZCI6MTMwOTEyMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   }
  ]
 }
