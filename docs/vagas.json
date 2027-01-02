@@ -1,173 +1,7 @@
 {
  "repositorio": "agente-de-vagas/agente-vagas",
- "atualizado_em": "2027-01-01T14:42-03:00",
+ "atualizado_em": "2027-01-01T22:39-03:00",
  "vagas": [
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Santa Cruz",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc4NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "AUXILIAR ADMINISTRATIVO DE ALA - AGENDAMENTO CIRURGICO",
-   "empresa": "Unimed Guarulhos",
-   "local_modelo": "Guarulhos/SP – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Gympass/Wellhub",
-    "Auxílio-creche"
-   ],
-   "resumo": "Atuar na realização do agendamento cirúrgico, na confecção e em todos os processos inerentes e co- relacionados com a agenda cirúrgica. Incluindo os setores de Centro Cirúrgico e Centro Obstétrico",
-   "link": "https://unimedguarulhos.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Paciência",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Rio de Janeiro/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Assistente Administrativo Comercial -Porto Alegre/RS",
-   "empresa": "Grupo GSH",
-   "local_modelo": "Porto Alegre/RS – Híbrido",
-   "modelo": "hibrido",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "Buscar; permanentemente melhorias da sua área de atuação, visando manter os; processos atualizados e competitivos. Prestar; orientações técnicas relacionadas à sua área de atuação, sendo referência; para realização das atividades. Estabelecer; ações comerciais / relacionamento com clientes, que visem o atingimento",
-   "link": "https://grupogsh.gupy.io/job/eyJqb2JJZCI6MTI5NzA1NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Mesquita Vila Emil",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Mesquita/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "AUXILIAR ADMINISTRATIVO - AFIRMATIVA PCD",
-   "empresa": "Grupo Roma Brasil",
-   "local_modelo": "Contagem/MG – Presencial",
-   "modelo": "presencial",
-   "nivel": "Não informado",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Plano de saúde",
-    "Plano odontológico",
-    "Seguro de vida"
-   ],
-   "resumo": "Auxiliar os processos de vendas de veículos; Organizar os arquivos e documentos de veículos; Executar outras tarefas correlatadas que lhe forem atribuídas pela gerência imediata.",
-   "link": "https://gruporomabrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio em SSO",
-   "empresa": "GrupoSC Distribuidora de Medicamentos",
-   "local_modelo": "Serra/ES – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-refeição",
-    "Vale-alimentação",
-    "Seguro de vida"
-   ],
-   "resumo": "Arquivar e controlar documentações da área de SSO; Acompanhar indicadores da área de SSO; Realizar Inspeção de Segurança e emissão de relatórios; Analisar as causas de acidente/incidente, como propor ações de melhorias; Auxiliar no controle dos programas (PPRA, PCMSO e AET)",
-   "link": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTMwNjc3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Programa Jovem Aprendiz - Loja Teresina - Teresina/PI",
-   "empresa": "TIM Brasil",
-   "local_modelo": "Teresina/PI – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Plano de saúde",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "O Programa Jovem Aprendiz tem como objetivo inspirar a próxima geração de talentos, oferecendo uma porta de entrada dinâmica para o mercado de trabalho.",
-   "link": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTMwNTQ2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Estágio Pedagógico - Mesquita",
-   "empresa": "CNA Idiomas",
-   "local_modelo": "Mesquita/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Estágio",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Bolsa de estudos"
-   ],
-   "resumo": "Apoiar o planejamento e preparo das aulas, substituindo, eventualmente, professores; Ministrar aulas a pelo menos uma turma por semestre; Apoiar as atividades pedagógicas e administrativas da coordenação; Auxiliar na aplicação de testes de nivelamento",
-   "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjc3NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
-  {
-   "data": "2026-12-22T21:49-03:00",
-   "cargo": "Jovem Aprendiz - Planejamento",
-   "empresa": "Ambev",
-   "local_modelo": "Petrópolis/RJ – Presencial",
-   "modelo": "presencial",
-   "nivel": "Júnior",
-   "salario": "Não informado",
-   "beneficios": [
-    "Vale-transporte",
-    "Vale-alimentação",
-    "Seguro de vida",
-    "Gympass/Wellhub"
-   ],
-   "resumo": "- Auxiliar no planejamento e programação de atividades de manutenção, garantindo que sejam realizadas dentro dos prazos estabelecidos e ajudando na coordenação das atividades.- Auxiliar na documentação e registro de manutenções, mantendo registros detalhados das atividades de manutenção realizadas, incluindo…",
-   "link": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTMwNjc3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-  },
   {
    "data": "2026-12-22T21:49-03:00",
    "cargo": "Programa Jovem Aprendiz - Loja Plaza Sul - São Paulo/SP",
@@ -14038,6 +13872,168 @@
    ],
    "resumo": "Atendimento ao cliente, reposição e organização de produtos e vitrines em loja física.",
    "link": "https://camicadocarreiras.gupy.io/job/eyJqb2JJZCI6MTMwOTEyMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Assistente Administrativo/Secretária",
+   "empresa": "abler Vagas",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "R$ 4 mil por mês",
+   "beneficios": [
+    "Vale transporte",
+    "Almoço: pago pela empresa em restaurantes parceiros da região"
+   ],
+   "resumo": "Apoio em rotinas administrativas, gerenciamento de agenda, organização de documentos, preenchimento de planilhas em Excel e atendimento a clientes em empresa de arquitetura.",
+   "link": "https://br.linkedin.com/jobs/view/assistente-administrativo-secret%C3%A1ria-at-abler-vagas-4368157013?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Assistente Administrativo",
+   "empresa": "Caderno Nacional",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.517,72",
+   "beneficios": [
+    "vale-transporte",
+    "vale-refeição"
+   ],
+   "resumo": "Atuar como assistente administrativo prestando apoio em rotinas de organização, controle e atendimento. Exige Excel básico a intermediário, boa comunicação, responsabilidade com prazos e atenção aos detalhes.",
+   "link": "https://br.indeed.com/viewjob?jk=280f388a39a717ae&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Auxiliar Administrativo Pronto Socorro Jaçanã",
+   "empresa": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE SAO PAULO",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.001 a R$ 3.000 por mês",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Atendimento ao público e telefônico, cadastros em sistemas de saúde (SIGA, SIRIESP, cartão SUS) e controle de informações em planilhas Excel. Vaga em escala 5x2 das 13:00 às 22:00, incluindo finais de semana e feriados.",
+   "link": "https://www.catho.com.br/vagas/auxiliar-administrativo-pronto-socorro-jacana/39891115?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Assistente Administrativo Junior",
+   "empresa": "Grupo Maroni",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "VR de R$ 39,20 por dia",
+    "Cartão cesta básica",
+    "PLR anual",
+    "TotalPass",
+    "Zenklub",
+    "Assistência odontológica",
+    "Vale-transporte ou auxílio combustível"
+   ],
+   "resumo": "Atendimento e suporte a clientes e motoristas por telefone e chat, acompanhamento de rastreamento de veículos e atualização de informações em planilhas e sistemas internos.",
+   "link": "https://www.kangoovagas.com.br/vaga.php?id=33809&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "AUXILIAR ADMINISTRATIVO - Bela Vista",
+   "empresa": "Jobbol",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Estágio",
+   "salario": "R$ 2.140 por mês",
+   "beneficios": [
+    "Plano de saúde",
+    "Plano odontológico",
+    "Seguro de Vida",
+    "Vale Refeição",
+    "Vale Transporte"
+   ],
+   "resumo": "A vaga exige suporte às rotinas administrativas do escritório, serviços externos em cartórios e órgãos públicos, organização e digitalização de documentos, e atualização de planilhas e controles internos. A atuação é presencial em São Paulo (Bela Vista), de segunda a sexta-feira.",
+   "link": "https://br.indeed.com/viewjob?jk=c4dc19e90ba69f4c&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Assistente Técnico (a) Administrativo (a)",
+   "empresa": "FACISLITO",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 2.500,00 mensais",
+   "beneficios": [
+    "Vale transporte",
+    "Vale refeição de R$ 28,00 por dia"
+   ],
+   "resumo": "Atividades administrativas no departamento de assistência técnica, incluindo envio de e-mails, elaboração de planilhas, atendimento ao cliente (SAC), abertura de chamados e acompanhamento de ordens de serviço. Requer ensino médio completo e conhecimentos em informática.",
+   "link": "https://www.catho.com.br/vagas/assistente-tecnico-a-administrativo-a/39875616?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Assistente Administrativo / Recepção",
+   "empresa": "MICROMEDICAL DO BRASIL SP",
+   "local_modelo": "São Paulo, SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Assistência Médica e Odontológica",
+    "VR/VA Flexível",
+    "Vale-Transporte (VT)",
+    "Wellhub",
+    "Day Off de Aniversário",
+    "Crédito-presente de Aniversário"
+   ],
+   "resumo": "Atuar na organização das rotinas administrativas, suporte a compras, controle de suprimentos e viagens corporativas, além de atendimento a visitantes e gestão de documentos.",
+   "link": "https://br.indeed.com/viewjob?jk=debe07178b90a8b3&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Auxiliar Administrativo - Central de Atendimento ao Fornecedor",
+   "empresa": "PDG IT Soluções em Tecnologia",
+   "local_modelo": "São Paulo/SP – Híbrido",
+   "modelo": "hibrido",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Refeitório no local (café da manhã e almoço)",
+    "Sexta-feira em Home Office"
+   ],
+   "resumo": "Atendimento a fornecedores e parceiros via telefone e chamados, suporte em processos administrativos e financeiros, orientação sobre Notas Fiscais e suporte no acesso a plataformas internas.",
+   "link": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-central-de-atendimento-ao-fornecedor-at-pdg-it-solu%C3%A7%C3%B5es-em-tecnologia-ltda-4506847318?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Auxiliar Administrativo / Recepcionista",
+   "empresa": "Newland Payment Tecnologia Do Brasil Ltda.",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "R$ 3 mil a R$ 5 mil por mês",
+   "beneficios": [
+    "Assistência médica",
+    "Assistência odontológica",
+    "Seguro de vida",
+    "Vale-refeição"
+   ],
+   "resumo": "Atuar nas atividades administrativas e de recepção do escritório, recepcionando clientes e fornecedores, controlando agendas, organizando documentos e prestando suporte aos demais departamentos.",
+   "link": "https://www.glassdoor.com.br/job-listing/auxiliar-administrativo-recepcionista-newland-payment-tecnologia-do-brasil-ltda-JV_IC2479061_KO0,37_KE38,79.htm?jl=1010365887750&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "data": "2027-01-01T22:39-03:00",
+   "cargo": "Auxiliar Administrativo Financeiro",
+   "empresa": "Caderno Nacional",
+   "local_modelo": "São Paulo/SP – Presencial",
+   "modelo": "presencial",
+   "nivel": "Júnior",
+   "salario": "Não informado",
+   "beneficios": [
+    "Não informados"
+   ],
+   "resumo": "Realizar rotinas de contas a pagar e receber, emissão de boletos, apoio em análises de crédito, lançamentos financeiros e suporte administrativo geral. Requisitos incluem ensino médio ou superior, experiência administrativa ou financeira e Excel intermediário.",
+   "link": "https://br.indeed.com/viewjob?jk=d8dae6f7a307074f&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
